@@ -9,6 +9,7 @@
 - **형태:** 6인 팀, 서비스 기획
 - **결과물:** 41쪽 기획서
 - **콘셉트:** Chore Less, Care More
+- **기획서:** [LIVON_proposal.pdf](LIVON_proposal.pdf) (41쪽)
 
 ## 내가 맡은 일
 
