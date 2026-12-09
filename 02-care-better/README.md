@@ -10,7 +10,7 @@
 - **결과:** LG전자 AX School 고객경험 디자인 프로젝트 장려상
 - **사용자:** 가전 구독 서비스를 관리하는 케어 관리자
 - **최종 제안서:** [CareBetter_proposal.pdf](CareBetter_proposal.pdf) (41쪽, PDF)
-- **최종 발표자료:** [CareBetter_final_presentation.pptx](CareBetter_final_presentation.pptx) (50장, 시연 영상 6개 포함, 용량 때문에 이미지 압축)
+- **최종 발표자료:** [PDF로 바로 보기](CareBetter_final_presentation.pdf) (50장) · [원본 pptx 내려받기](CareBetter_final_presentation.pptx) (시연 영상 6개 포함, 용량 때문에 이미지 압축)
 - **시연 영상:** [Google Drive](https://drive.google.com/drive/folders/1Uprx1FnY2IN7EllxQ9N-yjYUDbpX_1Z1)
 - **구현 코드:** [code/](code/) (FastAPI 백엔드, AI Agent, 케어 관리자 화면)
 
