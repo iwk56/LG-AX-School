@@ -13,7 +13,7 @@
 - **시연 영상:** [Google Drive](https://drive.google.com/drive/folders/1Uprx1FnY2IN7EllxQ9N-yjYUDbpX_1Z1)
 - **구현 코드:** [code/](code/) (FastAPI 백엔드, AI Agent, 케어 관리자 화면)
 
-## 내가 맡은 일
+## 나의 역할과 기여
 
 1. **고객이 실제로 쓰는 말로 수집 키워드를 짰습니다**
    - LG 구독, 가전 구독, 렌탈·케어, 해지·불만, 제품별의 다섯 묶음으로 나눴습니다.
