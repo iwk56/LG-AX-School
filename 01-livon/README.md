@@ -80,6 +80,20 @@
 - LIV:ON이 어린이집을 "가정 밖 생활·건강 데이터"를 얻는 실증 공간으로 본 가설과 같은 방향입니다.
 - 다만 이 사업의 주체는 LG전자가 아니라 계열사 LG유플러스입니다.
 
+### 참고 기사
+
+**뉴욕 보육 위기 (아이디어 출발점)**
+- [As NYC expands free child care, CUNY tries to grow its teacher pipeline](https://www.chalkbeat.org/newyork/2026/03/17/cuny-boosts-pipeline-early-childhood-educators-to-meet-demand/) · Chalkbeat New York, 2026.03.17
+- [Child Care From Age 2: New York City's Plan to Improve Student Outcomes](https://www.edweek.org/teaching-learning/child-care-from-age-2-one-citys-plan-to-improve-student-outcomes/2026/03) · Education Week, 2026.03.09
+- [NYC 2-K Childcare Race Might Outpace Planning](https://patch.com/new-york/new-york-city/nyc-2-k-race-might-outpace-logistics-rollout) · Patch (교사 부족과 임금 격차)
+- [시의회 청문회: 보육교사 인력 위기 경고](https://council.nyc.gov/jennifer-gutierrez/2026/04/16/city-council-holds-hearing-on-early-childhood-educator-pipeline-warns-of-looming-staffing-crisis-without-coordinated-workforce-plan/) · New York City Council, 2026.04.16
+
+**LG유플러스의 요양원 진출**
+- [LG유플러스, AI 건물관리 솔루션 'AI빌딩넷' 출시](https://news.mtn.co.kr/news-detail/2026082009203280212) · 머니투데이방송, 2026.08.20
+- [AI 기반 건물 관리 솔루션 'AI빌딩넷 by ixi' 출시](https://www.lg.co.kr/media/release/30473) · LG 보도자료, 2026.08.20
+- [LGU+, 하남 요양원에 센서·로봇·돌봄 플랫폼 적용](https://www.koreancenter.or.kr/news/articleView.html?idxno=1432808) · 연합뉴스 기사 전재, 2026.11
+- [Fall detection, sleep management and care handoffs integrated into one platform](https://biz.heraldcorp.com/article/10921553) · The Herald Business, 2026.11.01
+
 ## 1. 문제
 
 **교사가 꼭 해야 할 돌봄(Care)과 기술이 대신할 수 있는 잡무(Chore)가 한 사람에게 섞여 있습니다.**
