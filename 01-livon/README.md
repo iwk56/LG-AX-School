@@ -37,9 +37,14 @@
 
 ## 기획 의도
 
-**돌봄을 자동화하는 것이 아니라, 돌봄 이외의 노동을 자동화하려 했습니다.**
-- 출발점은 미국의 보육 인력 부족 문제였습니다.
-- 처음에는 로봇이 부족한 인력을 채울 수 있다고 봤지만, 질문을 바꿨습니다. "교사가 아이를 돌보지 못하게 만드는 업무는 무엇인가?"
+**출발점은 뉴욕의 보육 위기였습니다. 교사가 부족해 아이를 맡길 곳이 없고, 보육료는 계속 오르는 문제입니다.**
+- 2026년 4월 뉴욕시의회는 무상 보육 확대를 앞두고 보육교사 인력 위기를 경고하는 청문회를 열었습니다. ([NYC Council](https://council.nyc.gov/jennifer-gutierrez/2026/04/16/city-council-holds-hearing-on-early-childhood-educator-pipeline-warns-of-looming-staffing-crisis-without-coordinated-workforce-plan/))
+- 같은 청문회 증언에 따르면 뉴욕시는 5세 미만 아동의 절반도 정규 보육 시설에서 돌보지 못하고, 교사 결원이 계속되고 있습니다. ([NYCETC 증언](https://nycetc.org/2026/04/new-york-city-council-oversight-hearing-early-childhood-educator-workforce-development-and-pipeline/))
+- 영아 가정 보육비는 2024년 연 18,200달러로, 2019년보다 79% 올랐습니다. ([Education Week](https://www.edweek.org/teaching-learning/child-care-from-age-2-one-citys-plan-to-improve-student-outcomes/2026/03))
+
+**그래서 "돌봄을 자동화하는 것이 아니라, 돌봄 이외의 노동을 자동화한다"로 문제를 다시 정했습니다.**
+- 처음에는 로봇이 부족한 교사를 채울 수 있다고 봤습니다.
+- 질문을 "교사가 아이를 돌보지 못하게 만드는 업무는 무엇인가?"로 바꿨습니다.
 
 **"이걸 왜 LG가 해야 하나?"에 답하는 데 가장 공을 들였습니다.**
 - 사회적으로 좋은 아이디어라는 것만으로는 기업이 사업을 할 이유가 되지 않는다고 봤습니다.
@@ -53,10 +58,25 @@
 | 4. 실증 | 어린이집을 Living Lab으로 삼아 기술 수용성, 고객 경험, 운영 효율을 검증 |
 | 5. 확장 | Care Ecosystem: 요양시설, 시니어 주거, 재택 돌봄, 헬스케어 |
 
-**어린이집은 최종 목적지가 아니라, 새 돌봄 사업을 검증하는 첫 실증 공간으로 봤습니다.**
+**어린이집은 최종 목적지가 아니라, 가정 밖 돌봄 공간의 생활·건강 데이터를 확보하는 첫 실증 공간으로 봤습니다.**
 - 가정 안 가전 사용 데이터에서 가정 밖 생활 데이터로, 제품 단위에서 공간 단위 고객 경험으로 넓히는 가설입니다.
 - 판매 방식도 B2C에서 B2B, B2B2C로 넓어집니다.
 - 단, 아동 정보는 민감 정보라 보호자 동의와 최소 수집이 먼저입니다.
+
+### 프로젝트 기간(2026년 8월)에 LG가 실제로 발표한 것
+
+**같은 시기 LG는 "반복 업무는 AI·로봇에게, 사람은 중요한 일에"라는 방향과, 돌봄 현장의 건강 데이터 확보에 힘을 싣고 있었습니다.**
+
+| 날짜 | 발표 | LIV:ON과 맞닿는 점 |
+|---|---|---|
+| 8월 12일 | LG전자 2026 Life's Good 캠페인 "Free up your mind" ([보도자료](https://en.prnasia.com/releases/apac/lg-electronics-launches-2026-life-s-good-campaign-to-free-up-people-s-minds-for-what-truly-matters-543832.shtml)) | AI가 일상의 반복 업무를 맡아 중요한 일에 집중하게 한다는 메시지 = Chore Less, Care More |
+| 8월 18일 | LG전자, NVIDIA와 로봇 협력 가속 ([보도자료](https://www.aap.com.au/aapreleases/cision20260818ae28483/)) | 집과 같은 환경에서 로봇이 청소 같은 집안일을 배우게 함 = 잡무를 맡는 CLOi |
+| 8월 20일 | LG유플러스 'AI빌딩넷 by ixi'와 요양시설용 '웰니스 노트' 출시 ([LG 보도자료](https://www.lg.co.kr/media/release/30473)) | 센서로 입소자 건강을 상시 모니터링하고, 개인별 생활 패턴을 AI로 분석 = 돌봄 공간의 건강 데이터 |
+
+**특히 LG유플러스는 돌봄 과정에서 쌓이는 생활·건강 데이터를 사업의 핵심으로 봅니다.**
+- 이후 요양원 현장 기사에서도 움직임·수면·식사·건강 정보를 모아 입소자별 맞춤 돌봄으로 고도화하겠다고 밝혔습니다. ([관련 기사](https://www.koreancenter.or.kr/news/articleView.html?idxno=1432808))
+- LIV:ON이 어린이집을 "가정 밖 생활·건강 데이터"를 얻는 실증 공간으로 본 가설과 같은 방향입니다.
+- 다만 이 사업의 주체는 LG전자가 아니라 계열사 LG유플러스입니다.
 
 ## 1. 문제
 
@@ -143,12 +163,10 @@ flowchart LR
 
 **목표 수치는 기획서에 없어서 비워 두었습니다.** 지표는 기획서의 기대효과와 시나리오를 바탕으로 이 페이지에서 새로 정리한 것입니다. 다시 한다면 한 반에서 도입 전 수치를 먼저 재고 목표를 정하겠습니다.
 
-## 6. 비슷한 실제 사례: LG유플러스 요양원 돌봄 플랫폼
+## 6. 비슷한 실제 사례 비교: LG유플러스 요양원 돌봄 플랫폼
 
-**같은 해 LG유플러스가 요양원에서 비슷한 방향의 사업을 시작해, 제안 방향이 시장에서도 검토되는 방향임을 확인했습니다.**
-- 2026년 8월 20일, LG유플러스가 시니어 케어시설·레지던스·오피스용 AI 건물 관리 솔루션 'AI빌딩넷 by ixi'를 출시했습니다. ([LG 보도자료](https://www.lg.co.kr/media/release/30473))
-- 하남의 한 요양원에 적용해 낙상 위험 감지, 건강 상태, 식사 기록, 출입 관리를 한 플랫폼으로 묶었습니다. ([관련 기사](https://www.koreancenter.or.kr/news/articleView.html?idxno=1432808))
-- 이 기사는 기술이 요양보호사를 대체하기보다, 어르신 한 명 한 명에게 더 집중하도록 돕는다는 철학을 소개합니다. LIV:ON의 "Chore Less, Care More"와 같은 방향입니다.
+**대상만 다를 뿐, 문제 정의와 해결 방식이 LIV:ON과 같은 구조입니다.**
+- 현장 기사는 기술이 요양보호사를 대체하기보다 어르신 한 명 한 명에게 더 집중하도록 돕는다는 철학을 소개합니다. ([관련 기사](https://www.koreancenter.or.kr/news/articleView.html?idxno=1432808))
 
 | 구분 | LIV:ON (1차 제안) | LG유플러스 AI빌딩넷 |
 |---|---|---|
