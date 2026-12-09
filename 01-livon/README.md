@@ -37,6 +37,8 @@
 
 ## 기획 의도
 
+> 어린이집 주제를 처음 제안하고 기획한 사람으로서, 기획 당시의 의도를 팀 기획서와 별도로 직접 정리했습니다. 근거 자료는 공개 자료로 다시 확인해 링크를 달았습니다.
+
 **출발점은 뉴욕의 보육 위기였습니다. 교사가 부족해 아이를 맡길 곳이 없고, 보육료는 계속 오르는 문제입니다.**
 - 2026년 4월 뉴욕시의회는 무상 보육 확대를 앞두고 보육교사 인력 위기를 경고하는 청문회를 열었습니다. ([NYC Council](https://council.nyc.gov/jennifer-gutierrez/2026/04/16/city-council-holds-hearing-on-early-childhood-educator-pipeline-warns-of-looming-staffing-crisis-without-coordinated-workforce-plan/))
 - 같은 청문회 증언에 따르면 뉴욕시는 5세 미만 아동의 절반도 정규 보육 시설에서 돌보지 못하고, 교사 결원이 계속되고 있습니다. ([NYCETC 증언](https://nycetc.org/2026/04/new-york-city-council-oversight-hearing-early-childhood-educator-workforce-development-and-pipeline/))
