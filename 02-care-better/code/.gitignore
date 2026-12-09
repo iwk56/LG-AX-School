@@ -1,0 +1,6 @@
+.env
+churn.db
+__pycache__/
+.venv/
+data_in/*.csv
+data_in/*.parquet
