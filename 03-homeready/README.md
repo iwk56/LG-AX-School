@@ -26,7 +26,7 @@
 
 ## 나의 역할과 기여
 
-### ![문제 정의](https://img.shields.io/badge/문제_정의-EA4335?style=flat-square&labelColor=EA4335&color=EA4335) 넓은 아이디어를 하나의 핵심 Pain Point로 좁혔습니다
+### ![문제 정의](https://img.shields.io/badge/문제_정의-F8D7DA?style=flat-square&labelColor=F8D7DA&color=F8D7DA) 넓은 아이디어를 하나의 핵심 Pain Point로 좁혔습니다
 
 초기에는 도면 한 장을 활용해 가전·가구 구성부터 배치, 구매, 설치까지 지원하는 입주 서비스를 기획했습니다. 하지만 범위가 넓어질수록 **어떤 고객 문제를 가장 중요하게 해결하려는 서비스인지 명확하게 설명하기 어려웠습니다.**
 
@@ -36,7 +36,7 @@
 
 최종적으로 공간 배치, 반입·운반, 급수·급배수, 전력·전압 조건을 제품 규격과 집의 조건에 대조해 구매 전에 적합성을 확인하는 **HomeReady**로 기획 방향을 구체화했습니다.
 
-### ![시장 선정](https://img.shields.io/badge/시장_선정-F57C00?style=flat-square&labelColor=F57C00&color=F57C00) 고객 문제와 LG의 사업 조건을 함께 고려했습니다
+### ![시장 선정](https://img.shields.io/badge/시장_선정-FFE5CC?style=flat-square&labelColor=FFE5CC&color=FFE5CC) 고객 문제와 LG의 사업 조건을 함께 고려했습니다
 
 HomeReady의 타깃 페르소나를 구체화하면서 **이사·입주 과정에서 가전의 구매와 설치 문제를 겪을 가능성이 높은 고객이 있는 시장**을 찾았습니다. 동시에 고객의 문제만 보는 것이 아니라, **LG가 이미 사업적으로 집중하고 있거나 전략적으로 중요하게 보는 시장인지**도 함께 고려했습니다.
 
@@ -49,7 +49,7 @@ LG의 주요 시장과 각 국가의 배송·반품 환경, 고객 VOC, 서비�
 - **첫 검증 시장:** 인도
 - **확장 검토 시장:** 브라질 — 전압 조건 반영 후 확장 가능성 검토
 
-### ![사업성 검토](https://img.shields.io/badge/사업성_검토-1976D2?style=flat-square&labelColor=1976D2&color=1976D2) LG가 이 서비스를 해야 하는 이유를 수치화했습니다
+### ![사업성 검토](https://img.shields.io/badge/사업성_검토-D6E9FF?style=flat-square&labelColor=D6E9FF&color=D6E9FF) LG가 이 서비스를 해야 하는 이유를 수치화했습니다
 
 좋은 고객 경험을 제안하는 것만으로는 LG가 HomeReady를 직접 운영해야 하는 이유를 충분히 설명하기 어렵다고 생각했습니다. 그래서 **서비스가 LG에 어떤 경제적 가치를 만들 수 있는지 수치로 보여주는 사업성 모델**을 설계했습니다.
 
@@ -74,7 +74,7 @@ HomeReady는 이사 과정에서 고객에게 적합한 LG 제품을 연결해 �
 
 현직자 멘토링에서도 제가 직접 **“실무에서는 기획안을 볼 때 무엇을 중점적으로 보는가?”**를 질문했습니다. 멘토링과 실제 프로젝트 수정 과정을 거치며 좋은 기획은 크게 다음 세 가지 기준으로 설명할 수 있다고 정리했습니다.
 
-#### 🔗 스토리텔링 | 기획 전체가 하나의 논리로 이어져야 한다
+#### ![스토리텔링](https://img.shields.io/badge/스토리텔링-E8E0F7?style=flat-square&labelColor=E8E0F7&color=E8E0F7) 기획 전체가 하나의 논리로 이어져야 한다
 
 기획의 각 요소가 따로 존재하는 것이 아니라 **고객 → Pain Point → 원인 → 해결 기능 → 기대 효과**가 자연스럽게 이어지며, **기획 전체가 하나의 일관된 스토리로 연결되어야 한다**는 점을 배웠습니다.
 
@@ -95,7 +95,7 @@ HomeReady를 기획할 당시에는 인도가 성장성이 높은 시장이고, 
 
 이 경험을 통해 **기획에서는 내가 당연하다고 생각하는 전제도 근거 없이 넘어가서는 안 되며, ‘왜 이 시장인가 → 왜 이 문제인가 → 왜 이 해결책인가 → 왜 우리 회사가 해야 하는가’가 하나의 스토리로 이어져야 상대방을 설득할 수 있다는 점**을 배웠습니다.
 
-#### 💰 사업적 가치 | 고객 가치가 회사의 가치로 이어져야 한다
+#### ![사업적 가치](https://img.shields.io/badge/사업적_가치-DDF3E4?style=flat-square&labelColor=DDF3E4&color=DDF3E4) 고객 가치가 회사의 가치로 이어져야 한다
 
 처음에는 서비스의 사업성을 보여주기 위해 새로운 매출 모델을 만들어야 한다고 생각했습니다. 그러나 멘토링을 통해 **새로운 수익을 만드는 것뿐 아니라 기존 과정에서 발생하는 비용과 비효율을 줄이는 것 역시 명확한 사업 가치**가 될 수 있다는 관점을 얻었습니다.
 
@@ -105,7 +105,7 @@ HomeReady를 기획할 당시에는 인도가 성장성이 높은 시장이고, 
 
 이를 바탕으로 확인 가능한 자료와 가정을 구분하고, 설치 실패 방어에 따른 비용 절감과 추가 판매 가능성을 시나리오로 모델링했습니다. 이를 통해 **기획은 좋은 고객 경험을 제안하는 데서 끝나는 것이 아니라, 그것이 기업의 경제적 가치로 어떻게 이어지는지 설명해야 한다**는 것을 배웠습니다.
 
-#### 🛠️ 현실성 | 좋은 아이디어보다 실제로 검증할 수 있어야 한다
+#### ![현실성](https://img.shields.io/badge/현실성-FFF0C7?style=flat-square&labelColor=FFF0C7&color=FFF0C7) 좋은 아이디어보다 실제로 검증할 수 있어야 한다
 
 프로젝트 초반에는 기능을 추가할수록 서비스가 더 완성도 있어 보일 것이라고 생각했습니다. 배치, 구매, 설치뿐 아니라 설치 이후의 문제까지 해결하는 방향도 검토했습니다.
 
@@ -142,7 +142,7 @@ HomeReady를 기획할 당시에는 인도가 성장성이 높은 시장이고, 
 
 ---
 
-## ![01](https://img.shields.io/badge/01-EA4335?style=flat-square) 문제 정의
+## ![01](https://img.shields.io/badge/01-F8D7DA?style=flat-square&labelColor=F8D7DA&color=F8D7DA) 문제 정의
 
 ### 우리는 처음에 무엇을 문제라고 생각했나?
 
@@ -170,7 +170,7 @@ HomeReady는 여기서 출발했습니다.
 
 ---
 
-## ![02](https://img.shields.io/badge/02-EA4335?style=flat-square) 가설 설정
+## ![02](https://img.shields.io/badge/02-F8D7DA?style=flat-square&labelColor=F8D7DA&color=F8D7DA) 가설 설정
 
 ### 어떤 가설을 세웠나?
 
@@ -190,7 +190,7 @@ HomeReady는 여기서 출발했습니다.
 
 ---
 
-## ![03](https://img.shields.io/badge/03-EA4335?style=flat-square) 데이터 검증
+## ![03](https://img.shields.io/badge/03-F8D7DA?style=flat-square&labelColor=F8D7DA&color=F8D7DA) 데이터 검증
 
 ### 무엇을 조사해서 확인했나?
 
@@ -221,7 +221,7 @@ LDA 토픽 모델링 결과와 실제 VOC의 해석 가능성을 함께 검토�
 
 ---
 
-## ![04](https://img.shields.io/badge/04-EA4335?style=flat-square) 기획 수정
+## ![04](https://img.shields.io/badge/04-F8D7DA?style=flat-square&labelColor=F8D7DA&color=F8D7DA) 기획 수정
 
 ### 조사 결과 무엇을 바꿨나?
 
@@ -245,7 +245,7 @@ LDA 토픽 모델링 결과와 실제 VOC의 해석 가능성을 함께 검토�
 
 ---
 
-## ![05](https://img.shields.io/badge/05-EA4335?style=flat-square) 서비스 구현
+## ![05](https://img.shields.io/badge/05-F8D7DA?style=flat-square&labelColor=F8D7DA&color=F8D7DA) 서비스 구현
 
 ### 그래서 어떤 서비스를 만들었나?
 
@@ -290,7 +290,7 @@ AI 입주 매니저는 FIT CHECK 결과를 바꾸는 것이 아니라 판정 이
 
 ---
 
-## ![06](https://img.shields.io/badge/06-EA4335?style=flat-square) 사업적 가치
+## ![06](https://img.shields.io/badge/06-F8D7DA?style=flat-square&labelColor=F8D7DA&color=F8D7DA) 사업적 가치
 
 ### LG에는 어떤 가치가 있나?
 
@@ -332,7 +332,7 @@ LG의 실제 설치 실패율과 재배송 비용 등 내부 데이터가 없었
 
 ---
 
-## ![07](https://img.shields.io/badge/07-EA4335?style=flat-square) 한계
+## ![07](https://img.shields.io/badge/07-F8D7DA?style=flat-square&labelColor=F8D7DA&color=F8D7DA) 한계
 
 ### 아직 무엇을 모르는가?
 
@@ -361,7 +361,7 @@ LG의 실제 설치 실패율과 재배송 비용 등 내부 데이터가 없었
 
 ---
 
-## ![08](https://img.shields.io/badge/08-EA4335?style=flat-square) 다음 검증
+## ![08](https://img.shields.io/badge/08-F8D7DA?style=flat-square&labelColor=F8D7DA&color=F8D7DA) 다음 검증
 
 ### 다음에는 무엇으로 검증할 것인가?
 
