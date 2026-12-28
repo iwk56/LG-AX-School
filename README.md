@@ -78,7 +78,9 @@ LG전자가 운영하는 <strong>AI 엔지니어 양성 과정(1기)</strong>에
 
 ## 얻은 것
 
-- <strong>수상:</strong> Care Better — LG전자 AX School 고객경험 디자인 프로젝트 장려상 (2026.10) · HomeReady — LG전자 AX School 고객경험 에이전트 프로젝트 최우수상 (2026.12)
+- <strong>수상:</strong>
+  - **Care Better** — LG전자 AX School 고객경험 디자인 프로젝트 장려상 (2026.10)
+  - **HomeReady** — LG전자 AX School 고객경험 에이전트 프로젝트 최우수상 (2026.12)
 - <strong>기획:</strong> 아이디어 중심에서 <strong>문제 정의 → 근거 검증 → 고객 가치 → 사업 가치 → 실행 가능성</strong>을 연결하는 방식으로 발전
 - <strong>데이터:</strong> 공개 자료를 단순히 수집하는 것을 넘어 VOC와 커뮤니티 데이터를 직접 수집·정제하고, 가설 검증에 필요한 근거로 활용
 - <strong>AI:</strong> 생성형 AI를 사용하는 경험에서 나아가 <strong>규칙·AI·사람의 역할과 검증 범위를 구분하는 서비스 설계</strong> 경험
