@@ -20,6 +20,16 @@ section{padding:32px 0;border-bottom:1px solid var(--edge);scroll-margin-top:24p
 .report{position:relative;display:block;padding:20px 44px 20px 20px;background:var(--paper);border:1px solid var(--edge);border-radius:9px;text-decoration:none;transition:box-shadow .15s,border-color .15s,transform .15s;min-height:112px}.report:hover{border-color:#a50034;box-shadow:0 5px 18px #a5003410;transform:translateY(-2px)}.report:after{content:'↗';position:absolute;right:18px;top:20px;color:var(--accent);font-size:1.1rem;font-weight:700}.report h3{font-size:1.05rem;letter-spacing:-.025em;margin:0 0 5px}.report p{font-size:.88rem;color:var(--muted);margin:0}.wide{grid-column:1/-1}.note{padding:19px 22px;background:#fff;border-left:3px solid var(--accent);margin:28px 0 0;color:var(--muted);font-size:.88rem}.note strong{color:var(--ink)}footer{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:30px;color:var(--muted);font-size:.83rem}footer a:hover{color:var(--accent)}
 @media(max-width:720px){.page{padding:0 18px 30px}.topbar{margin-bottom:26px;align-items:flex-start}.award{font-size:.72rem}.grid{grid-template-columns:1fr}.question{padding-left:0}.report{min-height:auto}.meta{gap:8px}.meta span+span:before{margin-right:8px}.stage-title{gap:9px}footer{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.report{transition:none}}
+
+/* Research retrospective */
+.ret-intro{margin:0 0 24px;padding:20px 22px;background:var(--soft);border-left:3px solid var(--accent);border-radius:0 7px 7px 0}
+.ret-intro h3{font-size:1.12rem;letter-spacing:-.025em;margin:0 0 8px;color:var(--accent)}.ret-intro p{margin:0;color:var(--ink);font-size:.95rem}
+.ret-heading{font-size:1.13rem;letter-spacing:-.025em;margin:26px 0 12px}
+.ret-card{background:#fff;border:1px solid var(--edge);border-radius:9px;padding:19px 20px}.ret-card h4{font-size:1rem;letter-spacing:-.02em;margin:0 0 7px}.ret-card p{font-size:.88rem;color:var(--muted);margin:0}
+.ret-next{background:#fff;border:1px solid var(--edge);border-radius:9px;overflow:hidden}
+.ret-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding:17px 20px}.ret-pair+.ret-pair{border-top:1px solid var(--edge)}.ret-pair p{margin:0;font-size:.88rem;color:var(--muted)}.ret-pair h4{font-size:.98rem;letter-spacing:-.02em;margin:0 0 5px}.ret-pair .next h4{color:var(--accent)}
+.ret-label{font-size:.76rem;font-weight:750;display:block;color:var(--muted);margin-bottom:4px}
+@media(max-width:720px){.ret-pair{grid-template-columns:1fr;gap:14px}.ret-pair .next{border-left:2px solid var(--accent);padding-left:11px}.ret-intro{padding:16px 17px}}
 </style>
 </head>
 <body>
@@ -32,7 +42,7 @@ section{padding:32px 0;border-bottom:1px solid var(--edge);scroll-margin-top:24p
 <div class="meta"><span>김인욱</span><span>LG전자 AX School 3차 팀 프로젝트</span><span>2026.11–12</span><span>9개 리서치 보고서</span></div>
 </header>
 <nav aria-label="리서치 목차">
-<a href="#problem">고객 문제</a><a href="#market">시장 분석</a><a href="#feasibility">실현 가능성</a><a href="#evidence">사업 당위성 및 근거</a>
+<a href="#problem">고객 문제</a><a href="#market">시장 분석</a><a href="#feasibility">실현 가능성</a><a href="#evidence">사업 당위성 및 근거</a><a href="#reflection">리서치 회고</a>
 </nav>
 <main>
 <section id="problem">
@@ -66,6 +76,29 @@ section{padding:32px 0;border-bottom:1px solid var(--edge);scroll-margin-top:24p
 <div class="grid">
 <a class="report" href="사업_추진_당위성.html"><h3>사업 추진 당위성</h3><p>고객 부담, LG의 사업 기반, 이사 시점의 기회를 연결해 사업 추진의 근거와 한계를 정리합니다.</p></a>
 <a class="report" href="리서치_근거자료집.html"><h3>리서치 근거자료집</h3><p>논문과 공개 VOC, 사례의 원문 대조, 주장별 근거 및 추가 검증 항목을 모았습니다.</p></a>
+</div>
+</section>
+
+<section id="reflection">
+<div class="stage-title"><span class="num">05</span><h2>리서치 회고</h2></div>
+<p class="question">어떻게 조사했고, 무엇을 배웠으며, 다음에는 어떻게 더 나은 근거를 만들 것인가?</p>
+<div class="ret-intro">
+<h3>좋은 리서치는 정답을 찾기보다 판단할 수 있는 근거를 만드는 과정이라고 느꼈습니다.</h3>
+<p>처음에는 인도의 성장성과 LG의 시장 지위만으로 서비스의 필요성을 충분히 설명할 수 있다고 생각했습니다. 그러나 멘토링을 거치며 시장의 성장과 고객 문제의 존재, LG의 사업적 가치, 실제 구현 가능성은 서로 다른 질문이라는 점을 배웠습니다. 자료를 많이 모으는 것보다 각각의 근거가 하나의 일관된 스토리로 이어지고, 새로운 근거가 기존 판단을 바꿀 수 있도록 조사하는 것이 중요하다고 느꼈습니다.</p>
+</div>
+<h3 class="ret-heading">리서치에서 노력한 점</h3>
+<div class="grid">
+<div class="ret-card"><h4>질문을 이어 가며 문제를 구체화했습니다</h4><p>국가별 시장 검토에서 시작해 제품군과 구매·배송 과정, 주거 환경, 실제 도면 확보 가능성까지 질문을 발전시켰습니다. 브라질 주택을 12개 유형으로 구분해 도면 확보 경로를 검토한 것은 시장 조사를 실현 가능성 검토로 연결한 사례입니다.</p></div>
+<div class="ret-card"><h4>시각화로 비교와 판단을 쉽게 만들었습니다</h4><p>시장 성장과 제품별 차이는 비교 그래프로, 서비스가 개입할 지점은 고객 구매 여정으로 표현했습니다. 도표를 넣는 것 자체보다 독자가 어떤 차이와 의미를 발견해야 하는지 고민했습니다.</p></div>
+<div class="ret-card"><h4>낯선 개념을 이해하기 쉽게 풀어냈습니다</h4><p>인도 가전시장 조사에서는 에어컨과 에어쿨러의 차이를 설명하고, 논문 자료집에서는 연구 목적·방법·발견·한계와 HomeReady에 활용할 수 있는 내용을 연결했습니다. 조사한 내용을 팀원이나 독자도 이해할 수 있도록 재구성하고자 했습니다.</p></div>
+<div class="ret-card"><h4>근거와 해석을 구분하고 반대 질문을 검토했습니다</h4><p>확인한 사실, 계산한 값, 가설과 미확인 항목을 구분하고 원문을 연결했습니다. LG가 이미 강한 시장에서 왜 새 서비스가 필요한지, 경쟁 서비스와 무엇이 다른지 등 반대 관점의 질문도 검토하며 기획의 당위성을 점검했습니다.</p></div>
+</div>
+<h3 class="ret-heading">부족했던 점과 다음 리서치에서 고려할 점</h3>
+<div class="ret-next">
+<div class="ret-pair"><div><span class="ret-label">부족했던 점</span><h4>문제의 발생 규모를 정량적으로 확인하지 못했습니다</h4><p>공개 VOC는 고객이 겪는 문제를 발견하는 데 유용했지만 대표 표본이 아니며, 실제 설치 실패율이나 비용 규모를 추정하기에는 한계가 있었습니다.</p></div><div class="next"><span class="ret-label">다음에 고려할 점</span><h4>일차 자료와 실제 운영 지표를 확보하기</h4><p>고객 인터뷰, 설치 기사 의견, 비식별 배송·설치 기록 등을 통해 발생 빈도, 실패 비용, 구매 이탈을 확인하고 서비스 효과를 시범 운영에서 측정하겠습니다.</p></div></div>
+<div class="ret-pair"><div><span class="ret-label">부족했던 점</span><h4>국가별 평가 기준의 정량적 근거가 부족했습니다</h4><p>공통 평가 기준은 만들었지만 국가별 자료의 질이 다르고, 점수와 가중치에 따른 시장 순위의 변화를 충분히 검토하지 못했습니다.</p></div><div class="next"><span class="ret-label">다음에 고려할 점</span><h4>비교 기준과 민감도 분석을 강화하기</h4><p>평가 항목의 정의와 채점 근거를 통일하고, 가중치 변화에 따른 결과와 근거의 신뢰도를 함께 제시하겠습니다. 시장 규모·전략적 필요성·실행 가능성도 구분하겠습니다.</p></div></div>
+<div class="ret-pair"><div><span class="ret-label">부족했던 점</span><h4>후속 조사 결과를 앞선 보고서에 일관되게 반영하지 못했습니다</h4><p>브라질의 도면 확보 가능성처럼 후속 조사로 판단을 발전시킨 부분이 있었으나, 초기 결론과 수정된 결론을 한눈에 추적하기는 어려웠습니다.</p></div><div class="next"><span class="ret-label">다음에 고려할 점</span><h4>가설과 의사결정의 변경 이력을 관리하기</h4><p>초기 가설, 이를 뒷받침하거나 반박하는 근거, 수정된 판단과 확인 날짜를 함께 기록해 리서치가 의사결정에 반영되는 과정을 남기겠습니다.</p></div></div>
+<div class="ret-pair"><div><span class="ret-label">부족했던 점</span><h4>분석 결과의 재현성을 충분히 확보하지 못했습니다</h4><p>원문과 분석 결과를 연결했지만 보고서별 핵심 수치의 산출 과정, 그래프 원자료 및 검증 기준을 동일한 형식으로 정리하지는 못했습니다.</p></div><div class="next"><span class="ret-label">다음에 고려할 점</span><h4>근거부터 결과까지 재현할 수 있게 정리하기</h4><p>원문 위치와 확인 날짜, 데이터 출처·전처리·계산식·가정 및 분석 코드를 구조화하고, 공개 가능한 범위에서 재현에 필요한 자료를 함께 관리하겠습니다.</p></div></div>
 </div>
 </section>
 <div class="note"><strong>자료 안내</strong> · 교육 과정의 프로젝트 리서치이며 LG전자의 공식 사업이나 제품이 아닙니다. 각 보고서는 작성 당시의 공개 자료와 가정에 기반하며, 후속 조사로 판단이 발전할 수 있습니다. 산업 통계, 가설, 예상 사업 효과는 실제 운영 성과와 구분합니다. 초기 자료에는 FitMate라는 명칭이 사용되었습니다.</div>
