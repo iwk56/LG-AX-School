@@ -17,7 +17,7 @@
   - **최종 산출문서:** [HomeReady 최종 산출문서 PDF (43쪽)](1기_AX_2반_1팀_HomeReady_최종산출문서.pdf)
   - **작동하는 프로토타입:** [HomeReady 서비스 바로가기](https://homeready-india.vercel.app)
   - **시연 영상:** [HomeReady 사전심사·시연 영상 보기](1기%20_AX_2반1팀_사전심사영상.mp4)
-  - **최종 발표자료:** 업로드 예정
+  - **최종 발표자료:** [발표 웹페이지 코드 (팀 저장소)](https://github.com/HMFitmate/homeready-pitch)
   - **폼보드:** [HomeReady 프로젝트 폼보드 보기](Frame%202117909463.png)
 - **개인 리서치 보고서:**
   - **1.** 업로드 예정
