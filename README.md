@@ -7,6 +7,7 @@ LG전자 AX School(AI 엔지니어 Track)에서 진행한 세 차례의 팀 프�
 LG전자가 운영하는 <strong>AI 엔지니어 양성 과정(1기)</strong>에서 데이터 분석, AI 기술과 서비스 기획을 학습하고, 이를 LG전자의 사업 과제에 적용하는 <strong>세 차례의 팀 프로젝트</strong>를 수행했습니다. 프로젝트가 진행될수록 <strong>기획서 → 프로토타입 → 데이터 검증·사업성 검토</strong>로 범위를 확장했으며, <strong>2차 Care Better 프로젝트로 장려상(2026.10)</strong>, <strong>3차 HomeReady 프로젝트로 최우수상(2026.12)</strong>을 받았습니다.
 - <strong>과정명:</strong> LG전자 AX School AI 엔지니어 Track 1기 (데이터와 Agent로 고객경험 서비스 구현)
 - <strong>기간:</strong> 2026.07.07 – 2026.12.23 (6개월, 평일 하루 8시간, 오프라인, 서울 성수)
+- <strong>수료:</strong> 2026.12.23 · [수료증 보기](assets/AX_School_certificate.pdf)
 - <strong>배운 기술:</strong> Python, SQL, 머신러닝, 생성형 AI(LLM 활용·AI Agent)
 - <strong>프로젝트에서 쓴 기술:</strong> 웹 크롤링, 텍스트 분석(LDA·K-Means), 서비스 설계(요구사항·화면·데이터), Git·Figma
 - <strong>프로젝트:</strong> 차수마다 LG전자의 사업 과제를 골라 기획서(1차) → 작동하는 프로토타입(2차) → 기획과 개발(3차)로 범위를 넓혀 갔습니다.
@@ -77,7 +78,7 @@ LG전자가 운영하는 <strong>AI 엔지니어 양성 과정(1기)</strong>에
 
 ## 얻은 것
 
-- <strong>수상:</strong> Care Better — LG전자 AX School 고객경험 디자인 프로젝트 장려상 (2026.10) · HomeReady — 최우수상 (2026.12)
+- <strong>수상:</strong> Care Better — LG전자 AX School 고객경험 디자인 프로젝트 장려상 (2026.10) · HomeReady — LG전자 AX School 고객경험 에이전트 프로젝트 최우수상 (2026.12)
 - <strong>기획:</strong> 아이디어 중심에서 <strong>문제 정의 → 근거 검증 → 고객 가치 → 사업 가치 → 실행 가능성</strong>을 연결하는 방식으로 발전
 - <strong>데이터:</strong> 공개 자료를 단순히 수집하는 것을 넘어 VOC와 커뮤니티 데이터를 직접 수집·정제하고, 가설 검증에 필요한 근거로 활용
 - <strong>AI:</strong> 생성형 AI를 사용하는 경험에서 나아가 <strong>규칙·AI·사람의 역할과 검증 범위를 구분하는 서비스 설계</strong> 경험
