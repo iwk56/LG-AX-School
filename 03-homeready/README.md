@@ -19,9 +19,9 @@
   - **시연 영상:** [HomeReady 사전심사·시연 영상 보기](1기%20_AX_2반1팀_사전심사영상.mp4)
   - **사업성 모델 (Excel):** [HomeReady 경제적 가치 모델 (제출본 기준 재구성)](HomeReady_valuation_model.xlsx)
   - **최종 발표자료:** [발표 웹페이지 코드 (팀 저장소)](https://github.com/HMFitmate/homeready-pitch)
-  - **DX 서비스 설계:** [HomeReady DX 설계서 (HTML)](DX_서비스_설계.html)
+  - **DX 서비스 설계:** [HomeReady DX 설계서 (HTML)](https://iwk56.github.io/LG-AX-School/03-homeready/DX_%EC%84%9C%EB%B9%84%EC%8A%A4_%EC%84%A4%EA%B3%84.html) · [원본](DX_서비스_설계.html)
   - **폼보드:** [HomeReady 프로젝트 폼보드 보기](Frame%202117909463.png)
-- **개인 리서치 보고서:** [HomeReady 리서치 아카이브 (HTML 9개)](research/) · [아카이브 HTML 원본](research/index.html)
+- **개인 리서치 보고서:** [HomeReady 리서치 아카이브 (HTML 9개) 바로가기](https://iwk56.github.io/LG-AX-School/03-homeready/research/) · [HTML 원본](research/)
   - 고객 문제 정의 및 VOC 근거 분석
   - 국가별 시장 분석 및 진입 전략
   - 주택·도면 데이터 확보 가능성 검토
