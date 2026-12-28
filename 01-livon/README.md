@@ -25,7 +25,7 @@
 
 ## 나의 역할과 기여
 
-### 1. 서로 다른 문제를 연결해 어린이집이라는 주제를 제안
+### <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 1. 서로 다른 문제를 연결해 어린이집이라는 주제를 제안
 
 팀의 출발점은 **"가전의 공간 한계를 더욱 넓히려면?"이라는** 질문이었습니다.
 
@@ -36,35 +36,35 @@
 
 > **기획 가설:** 어린이집의 반복 업무를 줄여 교사가 아이에게 더 집중하게 하고, LG는 가정 중심의 가전·AI·로봇 기술을 새로운 생활 공간으로 확장한다.
 
-### 2. 로봇의 역할을 '교사 대체'가 아닌 '잡무 감소'로 정의
+### <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 2. 로봇의 역할을 '교사 대체'가 아닌 '잡무 감소'로 정의
 
 같은 수의 교사가 더 많은 시간을 돌봄에 사용할 수 있도록, 사람이 해야 할 Care와 기술이 맡을 수 있는 Chore를 구분했습니다.
 
-### 3. 이해관계자의 문제를 실제 기능으로 연결
+### <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 3. 이해관계자의 문제를 실제 기능으로 연결
 
 아이·교사·부모·원장의 Pain Point를 기준으로 아이별 주의사항 전달, 알림장 초안, 문의 분류, 원장용 대시보드 등을 정리해 최종안에 반영했습니다.
 
-### 4. 어린이집에서 헬스케어까지 이어지는 확장 방향 제안
+### <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 4. 어린이집에서 헬스케어까지 이어지는 확장 방향 제안
 
 - LG전자는 2021년 휴대폰 사업을 종료하면서 스마트폰을 통한 고객 접점이 사라졌다는 점에 주목했습니다. ([LG 보도자료](https://www.lg.co.kr/media/release/23217))
 - 돌봄 공간을 새로운 생활·건강 데이터 접점으로 보고, 어린이집에서 시작해 시니어 케어와 헬스케어로 확장하는 방향을 제안했습니다.
 
 ## 배운 점
 
-### 1. 회사의 문제를 회사의 자원으로 풀기
+### <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 1. 회사의 문제를 회사의 자원으로 풀기
 
 LG전자가 주관하는 프로그램인 만큼 단순히 새로운 서비스를 제안하기보다, 회사가 실제로 마주한 문제를 정의하고 ThinQ·CLOi·AI 등 LG가 가진 자원으로 해결하는 방향을 고민했습니다.
 
 **"좋은 아이디어인가?"뿐 아니라 "왜 LG가 해야 하는가?"를 설명하는 것이 기업 관점의 기획에서 중요하다는 것을 배웠습니다.**
 
-### 2. 아이디어보다 먼저 문제를 증명하기
+### <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 2. 아이디어보다 먼저 문제를 증명하기
 
 처음에는 LG의 내부 데이터를 활용해 문제를 구체적으로 검증할 수 있을 것으로 기대했지만, 개인정보 등의 이유로 실제 데이터를 이용하기 어려웠습니다.
 
 - 공개 자료와 기사, 사용자 관점의 Pain Point를 활용해 문제를 정의했지만, 아이디어와 실제 사업 문제를 연결하는 근거가 충분히 강하지 못했다는 아쉬움이 남았습니다.
 - 이후에는 아이디어를 먼저 정하고 근거를 찾기보다, **정부통계·논문·VOC·인터뷰 등으로 문제를 먼저 검증한 뒤 솔루션으로 이어가는 방식이** 필요하다고 느꼈습니다.
 
-### 3. 좋은 아이디어를 '되는 사업'으로 좁히기
+### <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 3. 좋은 아이디어를 '되는 사업'으로 좁히기
 
 약 14일 동안 아이디어 발굴부터 문제 정의, 솔루션 설계, 사업 확장 방향까지 서비스 기획의 전 과정을 경험했습니다.
 
@@ -120,7 +120,7 @@ LG전자 HS사업본부 현직자 멘토링에서는 아이디어의 참신함�
 - 판매 방식도 B2C에서 B2B, B2B2C로 넓어집니다.
 - 단, 아동 정보는 민감 정보라 보호자 동의와 최소 수집이 먼저입니다.
 
-### 프로젝트 기간(2026년 8월)에 LG가 실제로 발표한 것
+### <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 프로젝트 기간(2026년 8월)에 LG가 실제로 발표한 것
 
 **같은 시기 LG는 "반복 업무는 AI·로봇에게, 사람은 중요한 일에"라는 방향과, 돌봄 현장의 건강 데이터 확보에 힘을 싣고 있었습니다.**
 
@@ -141,7 +141,7 @@ LG전자 HS사업본부 현직자 멘토링에서는 아이디어의 참신함�
 - LIV:ON이 어린이집을 "가정 밖 생활·건강 데이터"를 얻는 실증 공간으로 본 가설과 같은 방향입니다.
 - 다만 이 사업의 주체는 LG전자가 아니라 계열사 LG유플러스입니다.
 
-### 참고 기사
+### <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 참고 기사
 
 **뉴욕 보육 위기 (아이디어 출발점)**
 - [As NYC expands free child care, CUNY tries to grow its teacher pipeline](https://www.chalkbeat.org/newyork/2026/03/17/cuny-boosts-pipeline-early-childhood-educators-to-meet-demand/) · Chalkbeat New York, 2026.03.17
@@ -155,7 +155,7 @@ LG전자 HS사업본부 현직자 멘토링에서는 아이디어의 참신함�
 - [LGU+, 하남 요양원에 센서·로봇·돌봄 플랫폼 적용](https://www.koreancenter.or.kr/news/articleView.html?idxno=1432808) · 연합뉴스 기사 전재, 2026.11
 - [Fall detection, sleep management and care handoffs integrated into one platform](https://biz.heraldcorp.com/article/10921553) · The Herald Business, 2026.11.01
 
-## 1. 문제
+## <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 1. 문제
 
 **교사가 꼭 해야 할 돌봄(Care)과 기술이 대신할 수 있는 잡무(Chore)가 한 사람에게 섞여 있습니다.**
 
@@ -171,7 +171,7 @@ LG전자 HS사업본부 현직자 멘토링에서는 아이디어의 참신함�
 - 원장이 꼽은 가장 시급한 개선사항은 "지원인력 추가배치"(34.1%)입니다. ([2024년 전국 보육실태조사 보도](https://www.lcnews.co.kr/news/articleView.html?idxno=101652), 어린이집 3,058개소)
 - 2022년 어린이집에서 사고를 당한 아동은 9,820명입니다. ([세계일보, 보건복지부 자료](https://www.segye.com/newsView/20230719516677))
 
-## 2. 핵심 가치
+## <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 2. 핵심 가치
 
 **Chore Less, Care More.** 교사를 잡무에서 벗어나게 해 돌봄에 집중하게 합니다.
 
@@ -179,7 +179,7 @@ LG전자 HS사업본부 현직자 멘토링에서는 아이디어의 참신함�
 - **CLOi 로봇:** 운반과 활동 보조
 - **교사:** 관찰, 교감, 최종 판단
 
-## 3. 요구사항
+## <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 3. 요구사항
 
 문제마다 필요한 기능을 연결했습니다.
 
@@ -192,7 +192,7 @@ LG전자 HS사업본부 현직자 멘토링에서는 아이디어의 참신함�
 | REQ-05 | 쾌적한 환경을 유지한다 | 온도·습도·공기질 자동 조절 | PP-02, PP-03 |
 | REQ-06 | 운영 상태를 한눈에 본다 | 출결·환경·안전 알림 대시보드, 문의 분류 | PP-04 |
 
-## 4. 서비스 흐름
+## <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 4. 서비스 흐름
 
 ```mermaid
 flowchart LR
@@ -213,7 +213,7 @@ flowchart LR
 
 출결, 호흡, 위험 감지는 실제로 만들지 않은 **제안 기능입니다**. 감지 기능은 교사의 확인을 돕는 수단이며, 낮잠 중 직접 확인을 대신하지 않습니다.
 
-## 5. 과제 정의서로 다시 보기
+## <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 5. 과제 정의서로 다시 보기
 
 1차 과정의 과제 정의서 틀에 맞춰 기획 내용을 정리했습니다.
 
@@ -238,7 +238,7 @@ flowchart LR
 | 고객 가치 향상 | 교사가 아이와 보내는 시간, 부모 만족도 | 정하지 않음 |
 | 엑셀러레이터가 주는 가치 | 알림장 작성 시간, 기록 누락 건수 | 정하지 않음 |
 
-## 6. 비슷한 실제 사례 비교: LG유플러스 요양원 돌봄 플랫폼
+## <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 6. 비슷한 실제 사례 비교: LG유플러스 요양원 돌봄 플랫폼
 
 **대상만 다를 뿐, 문제 정의와 해결 방식이 LIV:ON과 같은 구조입니다.**
 - 현장 기사는 기술이 요양보호사를 대체하기보다 어르신 한 명 한 명에게 더 집중하도록 돕는다는 철학을 소개합니다. ([관련 기사](https://www.koreancenter.or.kr/news/articleView.html?idxno=1432808))
@@ -252,13 +252,13 @@ flowchart LR
 | 기술 | 가전·AI·로봇 | AI·센서·IoT·로봇 |
 | 확장 | 요양시설·헬스케어 | 레지던스·오피스·상업시설 |
 
-### 기획 과정에서 확인한 LG의 실제 움직임
+### <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 기획 과정에서 확인한 LG의 실제 움직임
 
 이 비교는 **“우리가 LG보다 먼저 제안했다”는 의미가 아닙니다.** LIV:ON의 문제 정의와 핵심 방향은 LG유플러스 발표를 참고하지 않고 독립적으로 도출했습니다.
 
 어린이집과 요양원이라는 대상은 다르지만, 두 사례 모두 **기술이 반복 업무를 지원해 돌봄 인력이 사람에게 더 집중하도록 한다는** 같은 방향을 갖습니다. 앞서 정리한 8월 20일 LG유플러스 발표를 통해, 프로젝트에서 세운 문제 정의와 Care Space 확장 가설이 실제 LG 계열사의 사업 방향과도 맞닿아 있음을 사후적으로 확인했습니다.
 
-## 7. 한계와 다음 검증
+## <img src="../assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 7. 한계와 다음 검증
 
 | 한계 | 먼저 확인할 것 |
 |---|---|
