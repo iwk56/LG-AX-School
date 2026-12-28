@@ -1,0 +1,540 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>브라질 주택 구성과 12개 유형별 실제 도면 데이터 — HomeReady</title>
+<style>
+/* VOICE 차분한 사내 리포트 · IDEA 인도 리포트와 같은 카드형 리포트(브라질판)
+   PICTURE 매출 막대·점유율 막대·가설 판정 배지 · COLOUR 흰 바탕, 장마다 강조색(현황 파랑·기회 초록·도전 주황·결론 보라)
+   TYPE Pretendard 계열 본문 + 명조 제목 · LAYOUT 1000px 단일 컬럼, 카드·콜아웃·인사이트 박스 */
+:root{color-scheme:light;--color-fg:#1f1e1c;--color-fg-muted:#6b6862;--color-panel:#faf9f7;--color-border-line:#e3e0da;
+--font-serif:'Noto Serif KR','Noto Serif CJK KR','AppleMyungjo','Batang',serif;--font-sans:'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif;
+--fs-cap:12.5px;--fs-body:14.5px;--fs-h:21px;--fs-title:30px;--radius:8px;--grid:#eeece8;--acc:#c8553d;
+--now:#3b6fd8;--opp:#3a8f5c;--risk:#d4772c;--end:#6b5bd2}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#fff;color:var(--color-fg);font-family:var(--font-sans);font-size:var(--fs-body);overflow-x:clip;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{display:flex;flex-direction:column;gap:26px;max-width:1000px;margin:0 auto;padding:32px 20px 60px}
+.eyebrow{color:var(--color-fg-muted);font-size:var(--fs-cap);margin:0}
+.title{font-family:var(--font-serif);font-weight:600;font-size:var(--fs-title);line-height:1.25;margin:4px 0 10px;text-wrap:balance}
+.lede{line-height:1.75;margin:0}
+.toc{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:var(--fs-cap)}
+.toc a{color:var(--color-fg-muted);text-decoration:none;border-bottom:1px solid var(--color-border-line)}
+.sec{display:flex;flex-direction:column;gap:14px}
+.sec h2{font-size:var(--fs-h);font-weight:600;margin:0;padding-bottom:6px;border-bottom:2px solid var(--acc)}
+.s-now{--acc:var(--now)}.s-opp{--acc:var(--opp)}.s-risk{--acc:var(--risk)}.s-end{--acc:var(--end)}.s-src{--acc:#8a867f}
+.kicker{color:var(--color-fg-muted);font-size:var(--fs-cap);margin:0}
+.card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--radius);padding:16px}
+.card h3{font-size:16.5px;font-weight:600;margin:0 0 8px}
+.card h4{font-size:var(--fs-body);font-weight:600;margin:14px 0 6px}
+.card p,.sec>p{line-height:1.7;margin:0 0 10px}
+.card ul,.callout ul{margin:4px 0 0;padding-left:18px;line-height:1.75}
+.note{color:var(--color-fg-muted);font-size:var(--fs-cap);line-height:1.55;margin:6px 0 0}
+.callout{border-left:3px solid var(--acc);padding:8px 12px;background:var(--color-panel);border-radius:0 var(--radius) var(--radius) 0;line-height:1.7}
+.insight{margin-top:8px;padding:10px 12px;border-radius:var(--radius);background:color-mix(in srgb,var(--acc) 10%,transparent);line-height:1.6}
+.glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.glance .card{border-top:4px solid var(--acc)}
+.glance b.lab{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bars{display:flex;flex-direction:column;gap:10px}
+.row-lab{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;line-height:1.35}
+.row-sub{color:var(--color-fg-muted);font-size:var(--fs-cap)}
+.row-bar{display:flex;align-items:center;gap:8px;margin-top:4px}
+.track{flex:1;height:13px;border-radius:3px;background:var(--grid);overflow:hidden;position:relative}
+.fill{height:100%;background:var(--c,var(--acc));border-radius:3px}
+.fill.muted{background:#bdb8ae}
+.val{min-width:84px;font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.tbl{border-collapse:collapse;width:100%;font-size:13px}
+.tbl th,.tbl td{padding:7px 8px;border-bottom:1px solid var(--color-border-line);text-align:left;vertical-align:top;line-height:1.5}
+.tbl thead th{font-weight:600;color:var(--color-fg-muted)}
+.tbl td:first-child{font-weight:600}
+.num{text-align:right!important;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:10.5px;line-height:1.5;padding:0 6px;border-radius:9px;border:1px solid var(--color-border-line);color:var(--color-fg-muted);background:#fff;white-space:nowrap;font-weight:400}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 9px;border-radius:10px;white-space:nowrap}
+.ok{background:#e5f4e4;color:#2c6e3f}.part{background:#f9eeda;color:#8a5a12}.no{background:#fbebeb;color:#a33a2b}
+.n{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px;background:var(--acc);color:#fff;font-size:12px;margin-right:6px;font-weight:600}
+.final{border:1px solid var(--color-border-line);border-radius:var(--radius);padding:16px;background:color-mix(in srgb,var(--end) 9%,var(--color-panel));font-size:15.5px;line-height:1.75}
+.links td{word-break:break-all;font-size:12px}.links td:first-child{word-break:keep-all;white-space:nowrap}
+.links a{color:inherit}
+.scroll{overflow-x:auto}
+.dots{letter-spacing:2px;color:var(--end);font-size:15px;white-space:nowrap}.dots i{color:#d8d4cc;font-style:normal}
+mark{background:#fff0a3;color:inherit;padding:1px 3px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+@media(max-width:760px){.glance,.grid2{grid-template-columns:minmax(0,1fr)}.links td:first-child{white-space:normal}}
+@media print{.page{display:block}.page>*{margin-bottom:24px}.card,.callout,.insight,.final,.tbl tr{break-inside:avoid}h2,h3{break-after:avoid}}
+.judge{background:#ece8f6;color:#5b4a9e}
+.guide{font-size:13px;color:#6b665d;background:#f4f2ee;border-radius:8px;padding:8px 12px;margin:10px 0 0}
+.guide .badge{font-size:11px}
+</style></head><body><div class="page"><header>
+<p class="eyebrow">LG HomeReady · 해외 진입 검토 · 브라질 주택 구성과 유형별 도면 데이터 · 공개 자료 기준 2026년 11월 25일</p>
+<h1 class="title">브라질 주택의 구성 비율과 유형별 실제 도면 데이터</h1>
+<p class="lede">이 보고서는 두 가지를 보여 준다. <b>① 브라질에 어떤 집이 얼마나 있는가</b>(단독·아파트·단지형·파벨라의 구성 비율과 공급 실적), <b>② 각 주택 유형에 실제로 쓸 수 있는 도면 데이터가 있는가</b>. HomeReady는 집의 치수로 가전 반입·설치를 판정하므로, <mark>설득력은 <b>실제 도면 데이터</b>에서 나온다.</mark> 그래서 12개 주택 유형마다 공개된 도면·평면 이미지·치수 기준을 찾아 링크로 연결했고(2장), 도면이 없는 유형은 향후 가능성과 대안으로 구분했다.</p>
+<p class="guide"><b>읽는 법</b> · 모든 수치와 주장에 표시를 붙였다. <span class="tag t-ok">확인</span> 원문에서 직접 확인한 사실 · <span class="tag t-ca">계산</span> 확인된 수치를 곱하거나 나눈 값(계산식 표기) · <span class="tag t-na">미확인</span> 찾았지만 공식 통계가 없는 것 · <span class="tag t-ju">판단</span> 사실에서 끌어낸 팀의 해석(사실 아님). 팀 판단은 4장·5장에 모았다. 2026년 11월 25일에 원문을 다시 대조했다.</p>
+<nav class="toc"><a href="#glance">한눈에 보기</a><a href="#size">0. 주택 구성·통계</a><a href="#axis">1. 분류 기준</a><a href="#types">2. 12개 유형과 실제 도면 데이터</a><a href="#src">출처</a></nav>
+</header>
+<section id="glance" class="sec">
+<h2>한눈에 보기 — 확인된 사실만</h2>
+<ol class="sumlist">
+<li><span class="sl">브라질 주택 현황</span>전체 <b>7,733만 가구</b>(2024). 가구 기준 <b>단독주택(casa) 84.5%, 아파트 15.3%</b> <span class="tag t-ok">확인</span>. 인구 기준(2022 센서스)으로는 단독 84.8%, 아파트 12.5%, 단지형 단독(casa de vila·condomínio) 2.4% <span class="tag t-ok">확인</span>.</li>
+<li><span class="sl">가장 많은 주택</span><b>단독주택</b>. 거주 중인 단독주택은 <b>5,960만 채</b>이고 <span class="tag t-ok">확인</span>, 최대 도시 상파울루도 단독 276.5만 채 대 아파트 143.6만 채다 <span class="tag t-ok">확인</span>. 건축·개축 경험자의 <b>85.4%가 건축가·엔지니어 없이</b> 지었고(2015 조사) <span class="tag t-ok">확인</span>, 도시 주택 약 6,000만 호 중 <b>약 절반은 등기가 없다</b>(정부 추산) <span class="tag t-ok">확인</span>.</li>
+<li><span class="sl">누가 지었나 — 공급 실적과 소득층</span>
+<ul class="subl">
+<li><b>공공 주택</b>: 국가주택은행(BNH) 1964~86년 <b>430만 호</b> 금융(서민용 240만·중산층용 190만) <span class="tag t-ok">확인</span>. 상파울루주 공공주택공사(CDHU) <b>51.6만 호</b> <span class="tag t-ok">확인</span></li>
+<li><b>정부 주택 프로그램(MCMV)</b>: 2009년 이후 <b>840만 호</b> 공급(정부 발표) <span class="tag t-ok">확인</span>, 그중 전액 보조형(최저소득층, 월소득 R$2,850 이하) <b>150만 호</b> <span class="tag t-ok">확인</span></li>
+<li><b>신규 분양</b>: 2025년 <b>45.3만 호</b>, 그중 MCMV <b>22.5만 호(약 절반)</b> <span class="tag t-ok">확인</span></li>
+<li><b>단지 안 주소</b> 1,330만(전체 주소의 12.4%) <span class="tag t-ok">확인</span> · <b>파벨라</b> 656만 호(전체 주택의 7.2%), 1,639만 명 <span class="tag t-ok">확인</span></li>
+<li><b>소득층</b>: A계층 <b>2.7%</b> 가구가 소비의 15.9%, B계층(B1+B2) <b>22.1%</b> 가구가 소비의 40% <span class="tag t-ok">확인</span> → A+B 약 <b>1,920만 가구</b> <span class="tag t-ca">계산</span></li>
+</ul>
+<p class="subp"><span class="tag t-na">미확인</span> <b>지금 각 주체의 집에 몇 가구가 사는지</b>, <b>고소득층이 어떤 주택 유형에 사는지</b>는 공식 통계가 없다. 위 공급 수치는 누적 실적이라 현재 거주 가구 수와 다르다.</p></li>
+<li><span class="sl">도면을 구할 수 있는 곳 — 이런 데이터가 있다</span><p class="subp" style="margin:0 0 4px"><b>공개 데이터만으로</b>(신청 없이) 치수까지 얻을 수 있는 곳은 공공·보조 주택의 표준 설계와 법정 최소치뿐이고, 신규 분양은 평면 이미지까지 공개된다 → 3-1</p>
+<ul class="subl">
+<li><b>분양 아파트</b>: 건설사는 분양 전 <b>시청 승인 설계(projeto aprovado)</b>를 등기소에 내야 하고, 등기소는 <b>신청하는 누구에게나</b> 사본을 내준다(Lei 4.591/64 제32조) <span class="tag t-ok">확인</span>. 단, 법이 정한 것은 '승인 설계'이고 세대 내부 평면이 따로 명시돼 있지 않다 <span class="tag t-ok">확인</span>. 실제 비용·형태 <span class="tag t-na">미확인</span></li>
+<li><b>공공 주택</b>: CDHU 설계 매뉴얼, COHAB 표준 타입 평면, 주정부 표준 설계 도면 PDF가 공개돼 있다 <span class="tag t-ok">확인</span></li>
+<li><b>단지형 단독주택</b>: 단지 협회가 착공 전 도면을 심사한 <b>사례</b>가 있다 <span class="tag t-ok">확인</span>. 모든 단지의 일반 규칙인지는 <span class="tag t-na">미확인</span></li>
+<li><b>상파울루 전체</b>: 재산세(IPTU) 데이터를 매년 공개(약 150만 필지, 300만 건 이상) — 면적·층수·용도·건축 등급 <span class="tag t-ok">확인</span>. 도면은 아니다</li>
+</ul></li>
+<li><span class="sl">도면을 못 구하는 곳 — 이런 사실이 있다</span>
+<ul class="subl">
+<li><b>개인이 지은 단독주택</b>: 승인 도면은 시청 아카이브에 <b>건별 신청</b>만 가능 <span class="tag t-ok">확인</span>. 상파울루는 빠른 허가에서 <b>내부 구획 없는 단순 평면</b>을 허용한다 <span class="tag t-ok">확인</span></li>
+<li><b>정부 보조 주택 법정 최소치</b>(Portaria 725): 모든 문 <b>0.80×2.10m</b>, 냉장고 자리 <b>0.70×0.70m</b>, 세탁기 자리 0.60×0.65m, 3층 이상인데 엘리베이터가 없으면 설치 공간 확보 <span class="tag t-ok">확인</span></li>
+<li><b>필지</b>: 최소 125m², 전면 폭 최소 5m(Lei 6.766/79) <span class="tag t-ok">확인</span></li>
+<li><b>파벨라</b>: 주민 <b>19.2%(310만 명)</b>가 차·트럭이 못 다니는 길에 산다(파벨라 밖은 1.4%) <span class="tag t-ok">확인</span></li>
+</ul>
+<p class="subp"><span class="tag t-ju">판단</span> 도면이 없을 때 실측·사진·기사 방문으로 판정하는 방법은 팀이 설계한 안이다 → 4장.</p></li>
+</ol>
+<style>.sumlist{margin:0;padding:0;list-style:none;counter-reset:sl;display:flex;flex-direction:column;gap:10px}.sumlist>li{counter-increment:sl;position:relative;padding:10px 14px 10px 50px;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:8px;line-height:1.7}.sumlist>li::before{content:counter(sl);position:absolute;left:14px;top:11px;width:24px;height:24px;border-radius:50%;background:var(--end);color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}.sumlist .sl{display:block;font-weight:700;color:var(--end);font-size:13.5px}.subl{margin:6px 0 0;padding-left:18px;line-height:1.7}.subl li{margin:3px 0}.subp{margin:6px 0 0;line-height:1.7}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:0 5px;border-radius:4px;line-height:1.6;vertical-align:1px;white-space:nowrap}.t-ok{background:#e3f1e8;color:#2f7a4c}.t-ca{background:#e6eefc;color:#2f5fc4}.t-na{background:#f3ece0;color:#9a6a1f}.t-ju{background:#ece9fb;color:#5a4bc4}</style>
+</section>
+<section id="size" class="sec s-end">
+<h2>0. 시장 크기 — 확인된 통계</h2>
+<p class="kicker">주택 유형·공급 실적·소득층을 각각 공식 통계로 확인했다. 세 통계를 서로 교차한 자료(예: 고소득층이 어떤 주택에 사나)는 없다.</p>
+<style>.drow{display:flex;align-items:flex-start;gap:6px;margin-top:8px;flex-wrap:wrap}.dcol{flex:1;min-width:220px;text-align:center}.dcol h4{margin:2px 0 6px;font-size:14.5px}.dstep{margin:0;font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--end,#6a5acd)}.dleg{list-style:none;padding:0;margin:6px auto 0;text-align:left;display:inline-block;font-size:12.5px;line-height:1.7}.dleg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}.dnote{margin:6px 0 0;font-size:12px;color:#6b665d}</style>
+<article class="card">
+<h3>0-0. 세 개의 원 — 주택 유형과 소득층</h3>
+<div class="drow">
+<div class="dcol"><p class="dstep">가구 기준 · PNAD 2024</p><h4>어떤 집에 사나</h4><svg viewBox="0 0 140 140" width="150" height="150" role="img"><g transform="rotate(-90 70 70)"><circle cx="70" cy="70" r="54" fill="none" stroke="#eeece8" stroke-width="20"/><circle cx="70" cy="70" r="54" fill="none" stroke="#c9c4bb" stroke-width="20" stroke-dasharray="286.70 339.29" stroke-dashoffset="0.00"/><circle cx="70" cy="70" r="54" fill="none" stroke="#3b6fd8" stroke-width="20" stroke-dasharray="51.91 339.29" stroke-dashoffset="-286.70"/></g><text x="70" y="68" text-anchor="middle" font-size="17" font-weight="700" fill="#2b2a28">7,733만</text><text x="70" y="86" text-anchor="middle" font-size="10" fill="#6b665d">가구 (2024)</text></svg><ul class="dleg"><li><i style="background:#c9c4bb"></i>단독주택 84.5%</li><li><i style="background:#3b6fd8"></i>아파트 15.3% · 약 1,180만 <span class="tag t-ca">계산</span></li></ul><p class="dnote"><span class="tag t-ok">확인</span> 7,733만 가구</p></div>
+<div class="dcol"><p class="dstep">인구 기준 · 2022 센서스</p><h4>어떤 집에 사나</h4><svg viewBox="0 0 140 140" width="150" height="150" role="img"><g transform="rotate(-90 70 70)"><circle cx="70" cy="70" r="54" fill="none" stroke="#eeece8" stroke-width="20"/><circle cx="70" cy="70" r="54" fill="none" stroke="#c9c4bb" stroke-width="20" stroke-dasharray="287.72 339.29" stroke-dashoffset="0.00"/><circle cx="70" cy="70" r="54" fill="none" stroke="#3b6fd8" stroke-width="20" stroke-dasharray="42.41 339.29" stroke-dashoffset="-287.72"/><circle cx="70" cy="70" r="54" fill="none" stroke="#6a5acd" stroke-width="20" stroke-dasharray="8.14 339.29" stroke-dashoffset="-330.13"/></g><text x="70" y="68" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2a28">2.03억</text><text x="70" y="86" text-anchor="middle" font-size="10" fill="#6b665d">인구 (2022)</text></svg><ul class="dleg"><li><i style="background:#c9c4bb"></i>단독주택 84.8%</li><li><i style="background:#3b6fd8"></i>아파트 12.5%</li><li><i style="background:#6a5acd"></i>단지형 단독 2.4% (리우주 5.9%)</li></ul><p class="dnote"><span class="tag t-ok">확인</span> 남동부 아파트 거주 16.7%</p></div>
+<div class="dcol"><p class="dstep">가구 기준 · IPC Maps 2025</p><h4>소득 계층</h4><svg viewBox="0 0 140 140" width="150" height="150" role="img"><g transform="rotate(-90 70 70)"><circle cx="70" cy="70" r="54" fill="none" stroke="#eeece8" stroke-width="20"/><circle cx="70" cy="70" r="54" fill="none" stroke="#6a5acd" stroke-width="20" stroke-dasharray="9.16 339.29" stroke-dashoffset="0.00"/><circle cx="70" cy="70" r="54" fill="none" stroke="#6a5acd" stroke-width="20" stroke-dasharray="74.98 339.29" stroke-dashoffset="-9.16" stroke-opacity=".45"/><circle cx="70" cy="70" r="54" fill="none" stroke="#c9c4bb" stroke-width="20" stroke-dasharray="255.15 339.29" stroke-dashoffset="-84.14"/></g><text x="70" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#2b2a28">A+B 24.8%</text><text x="70" y="86" text-anchor="middle" font-size="10" fill="#6b665d">가구 (2025)</text></svg><ul class="dleg"><li><i style="background:#6a5acd"></i>A계층 2.7% · 소비 15.9%</li><li><i style="background:#6a5acd;opacity:.45"></i>B1+B2 22.1% · 소비 40%</li><li><i style="background:#c9c4bb"></i>C·D·E 75.2% <span class="tag t-ca">계산</span></li></ul><p class="dnote"><span class="tag t-ok">확인</span> 남동부가 전국 소비의 48.1%</p></div>
+</div>
+<p class="note">A+B 가구 수 약 1,920만 = 7,733만(PNAD) × 24.8%(IPC Maps) <span class="tag t-ca">계산</span>. 두 자료의 가구 정의가 달라 근사치다. A계층만 약 210만, B계층 약 1,710만. 다른 기관(Tendências)은 A계층을 월소득 R$2.64만 초과 3.9%로 집계해, 계층 기준은 기관마다 다르다.</p>
+</article>
+<article class="card">
+<h3>0-1. 누가 지었나 — 공급 실적 (누적·연간)</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>공급 주체</th><th>수치</th><th>기준</th><th>확인</th></tr></thead><tbody>
+<tr><td><b>BNH·SFH</b> (국가주택금융, 1964~86)</td><td><b>430만 호</b> 금융 — 서민용(FGTS) 240만, 중산층용(SBPE) 190만</td><td>누적 금융 실적</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td><b>CDHU</b> (상파울루주 공공주택공사)</td><td><b>51.6만 호</b>, 거주 200만 명 이상</td><td>설립 후 누적(2016 발간)</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td><b>MCMV 전체</b> (2009~)</td><td><b>840만 호</b></td><td>누적 공급(정부 발표, 2025.1). 공공 보조형과 대출형 포함</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td><b>MCMV 전액 보조형</b> (최저소득층)</td><td><b>150만 호</b></td><td>2009~2023.10 누적(정부 발표)</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td><b>MCMV 소득 기준</b></td><td>최저층(Faixa 1) 월 R$2,850 이하 · 전체 상한 R$12,000</td><td>2025년 기준</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td><b>신규 분양 (전체)</b></td><td><b>45.3만 호</b> (2025, 역대 최대)</td><td>연간, 건설산업협회(CBIC)</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td>└ 그중 MCMV</td><td><b>22.5만 호</b> (약 50%)</td><td>연간</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td><b>단지 안 주소</b></td><td>1,330만 (전체 1억 680만 주소의 12.4%)</td><td>2022 센서스 주소 목록(CNEFE). 아파트 단지 포함</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td><b>파벨라</b></td><td>주택 656만 호(전체의 7.2%), 주민 1,639만 명(8.1%)</td><td>2022 센서스. 주택의 93.3%가 단독, 2.8%가 아파트</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td><b>1인 가구</b></td><td>19.7% (2025)</td><td>2012년 12.2%에서 증가</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td><b>상파울루 소형 분양</b></td><td>34m² 이하가 신규 분양의 약 80%</td><td>2026년 7월 한 달, 상파울루시</td><td><span class="tag t-ok">확인</span></td></tr>
+</tbody></table></div>
+<p class="note"><span class="tag t-na">미확인</span> 누적 공급량은 철거·재건축·매매를 반영하지 않아 <b>현재 거주 가구 수가 아니다</b>. 공급 주체별 현재 거주 가구 통계는 찾지 못했다. MCMV 누적치는 정부 발언마다 '600만 이상'~'840만'으로 차이가 있다.</p>
+</article>
+<article class="card">
+<h3>0-2. 고소득층은 어디에 사나 — 확인된 것과 안 된 것</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>항목</th><th>내용</th><th>확인</th></tr></thead><tbody>
+<tr><td>지역</td><td>남동부가 전국 소비의 48.1%</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td>아파트 거주 비율 (지역별)</td><td>남동부 16.7%, 남부 14.4%, 북부 5.2% (인구 기준)</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td>상파울루시 주택 구성</td><td>아파트 143.6만 · 단독 276.5만</td><td><span class="tag t-ok">확인</span></td></tr>
+<tr><td>주거 선호 (설문)</td><td>월소득 R$1.5만 이상의 55%가 <b>사고 싶은 집</b>으로 아파트 선택, R$1.5만 미만은 45% (2023, 복수 응답)</td><td><span class="tag t-ok">확인</span> 선호이지 실제 거주 아님</td></tr>
+<tr><td><b>소득 × 주택 유형 교차 통계</b></td><td>2022 센서스의 가구별 소득 자료가 아직 공개되지 않아 교차가 불가능하다(2024.12 기준 보도)</td><td><span class="tag t-na">미확인</span></td></tr>
+</tbody></table></div>
+<div class="callout" style="margin-top:12px"><b>그래서 이 보고서는 'LG 고객이 사는 도면 판정 가능 시장'의 가구 수를 제시하지 않는다.</b> 이전 판의 '300만~940만 가구'는 위 선호 설문을 거주 비율로 가정해 계산한 값이라 삭제했다. 이 숫자가 필요하면 IBGE 센서스 마이크로데이터 공개 후 소득 × 주택 유형 교차를 직접 계산해야 한다.</div>
+</article>
+</section>
+<section id="axis" class="sec s-now">
+<h2>1. 분류 기준 — 모양이 아니라 '누가 지었나'로 나눈다</h2>
+<p class="kicker">같은 아파트라도 건설사 분양인지 공공 주택인지에 따라 도면이 남는 곳이 다르다. 표의 '도면이 어디에 남는가'는 3장 출처로 확인했다.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th>공급 주체</th><th>도면을 만드는가</th><th>도면이 어디에 남는가</th><th>같은 평면이 반복되나</th></tr></thead><tbody>
+<tr><td><b>건설사 분양</b> (incorporação)</td><td>반드시 — 시청 승인 필수</td><td><b>등기소</b>(법정 보관), 건설사 분양 자료</td><td>예 — 단지·동 단위로 같은 타입 반복</td></tr>
+<tr><td><b>공공 주택</b> (BNH·COHAB·CDHU·MCMV)</td><td>반드시 — 표준 설계 사용</td><td>공공주택기관, 건설사</td><td><b>매우 강함</b> — 수십~수백 세대가 같은 타입</td></tr>
+<tr><td><b>단지형 단독</b> (condomínio fechado)</td><td>시청 허가 + 단지 규정에 따라 협회 심사(사례 확인, 일반 규칙인지 미확인)</td><td>시청, <b>단지 협회</b></td><td>아니오 — 집마다 다름 (외곽 규칙만 같음)</td></tr>
+<tr><td><b>개인 허가 건축</b></td><td>허가 시점에만</td><td>시청 아카이브 (개별 신청)</td><td>아니오</td></tr>
+<tr><td><b>자가 건축·비공식</b></td><td>대부분 없음</td><td>없음</td><td>아니오</td></tr>
+</tbody></table></div>
+<div class="insight">→ HomeReady 관점에서 가장 중요한 축은 <b>'같은 평면이 반복되는가'</b>다. 반복되면 도면 한 장의 가치가 세대 수만큼 커진다. 브라질은 분양 아파트·공공 주택에서 이 반복이 강하고, 단독주택에서는 약하다. <span class="badge judge">판단</span></div>
+</section>
+<section id="types" class="sec s-opp">
+<h2>2. 12개 주택 유형과 실제 도면 데이터</h2>
+<p class="kicker">아파트 6유형, 단독주택 4유형, 비공식 2유형. 적합도는 '도면 확보 가능성 × 평면 반복 × LG 고객 겹침'으로 매겼다. '짓는 기준'은 도면이 없을 때 기본값(하한선)으로 쓰이므로 대안 칸에 함께 적었다. <b>특징·도면·기본값은 사실, '대안'과 '적합도'는 팀 판단</b>이다.</p>
+<div class="callout" style="margin:0 0 6px"><b>왜 실제 도면 데이터인가.</b> HomeReady는 집의 치수로 반입·설치를 판정한다. 실제 도면이 있는 유형은 바로 시연·검증할 수 있어 설득력이 있고, 없는 유형은 '향후 가능성'으로 따로 제시한다. 아래 표의 <b>바로 가기</b>는 2026년 11월 25일에 직접 열어 확인한 공개 자료다.<div class="covrow"><span><span class="st st-dw">도면 있음</span> A5·A6 — 공공·보조 주택 (치수 있는 표준 설계)</span><span><span class="st st-ref">참고 도면(표준형)</span> H3·I1 — 시가 무료 배포하는 표준 주택 도면(문 치수 포함). 실제 집과 같다는 보장은 없음</span><span><span class="st st-img">평면 이미지</span> A1~A4 — 분양·매물 평면 이미지. 치수는 그림에서 읽어야 함 <span class="tag t-na">미확인</span></span><span><span class="st st-no">공개 도면 없음</span> H1·H2·H4·I2 — 재산세·LiDAR로 층수·외형만</span></div></div>
+
+
+<h3 style="font-size:16.5px;margin:6px 0 4px">공동주택 (아파트)</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>유형</th><th>특징·규모 단서</th><th>도면 · 어디서 구하나</th><th>실제 도면 데이터 (바로 가기)</th><th>도면이 없으면 — 향후 가능성·대안 (팀 판단) · 기본값 (사실)</th><th>반입 병목</th><th>적합도</th></tr></thead><tbody>
+<tr><td><b>A1. 신축 분양 아파트</b><br><span class="note">중고소득, 대도시</span></td><td>남동부 아파트 거주 16.7%. 고소득층일수록 선호</td><td><span class="badge ok">있음</span> 등기소 승인 도면, 분양 평면도</td><td class="lkcell"><span class="st st-img">평면 이미지</span><a class="lk k-dw" href="https://lancamento.invexo.com.br/wp-content/uploads/2024/12/planta-tropi-leblon-mozak-rio-de-janeiro-rj.pdf" target="_blank" rel="noopener"><b>도면</b> 리우 분양 평면 PDF(타입별)</a><a class="lk k-pdf" href="https://lancamento.invexo.com.br/wp-content/uploads/2025/06/book-digital-green-park-barra-rio-de-janeiro-rj.pdf" target="_blank" rel="noopener"><b>PDF</b> 리우 단지 분양 북(평면 옵션)</a><a class="lk k-dat" href="https://prefeitura.sp.gov.br/documents/d/licenciamento/apresentacao-do-relatorio-de-atividades-da-plataforma-de-monitoramento-e-avaliacao-da-implementacao-do-plano-diretor-estrategico-2024-pdf" target="_blank" rel="noopener"><b>데이터</b> 상파울루 신축 허가(세대·층수)</a></td><td>고객 분양 계약서 도면 업로드 → 같은 단지·타입 판정 기록 재사용. 엘리베이터 문·칸만 추가 질문<br><span class="note">기본값: 시 조례 + 국가 규격 + 단지 규정</span></td><td>엘리베이터 문·칸, 서비스 엘리베이터 예약</td><td><span class="dots">●●●</span></td></tr>
+<tr><td><b>A2. 스튜디오·소형 아파트</b><br><span class="note">35~45m² 이하</span></td><td>상파울루 신규 분양의 약 80%가 34m² 이하(2026.7). 1인 가구 19.7%</td><td><span class="badge ok">있음</span> 분양 평면도</td><td class="lkcell"><span class="st st-img">평면 이미지</span><a class="lk k-img" href="https://www.tenda.com/apartamentos-a-venda/rj/rio-de-janeiro/elevato-bonsucesso" target="_blank" rel="noopener"><b>이미지</b> Tenda 소형 평면(34m²)</a><a class="lk k-pg" href="https://apto.vc/br/sp/sao-paulo/bela-vista/new-studio-paulista" target="_blank" rel="noopener"><b>페이지</b> 상파울루 스튜디오 분양(25·31m², 평면 여부 미확인)</a><a class="lk k-pg" href="https://apto.vc/br?planta=studio" target="_blank" rel="noopener"><b>페이지</b> 상파울루 스튜디오 신규 분양 목록</a></td><td>같은 타입 분양 평면 재사용 + <b>설치 자리 폭·높이 실측</b>(냉장고·세탁기 자리)<br><span class="note">기본값: A1과 같음</span></td><td><b>좁은 주방·통합 공간</b>. 반입보다 '설치 공간'이 문제</td><td><span class="dots">●●●</span></td></tr>
+<tr><td><b>A3. 서민 분양 아파트</b><br><span class="note">MCMV 대출형, 대형 건설사</span></td><td>Tenda·MRV 등이 같은 평면을 전국에 반복</td><td><span class="badge ok">있음</span> 건설사 단지 페이지, 등기소</td><td class="lkcell"><span class="st st-img">평면 이미지</span><a class="lk k-img" href="https://www.tenda.com/apartamentos-a-venda/rj/rio-de-janeiro/elevato-bonsucesso" target="_blank" rel="noopener"><b>이미지</b> Tenda 단지 평면 5종(34m²)</a></td><td>같은 건설사 동일 평면(전국 반복)으로 대체. 엘리베이터 없으면 계단 폭·회전부 사진<br><span class="note">기본값: 시 조례 + 건설사 표준</span></td><td>엘리베이터 없는 저층 다수 → 계단</td><td><span class="dots">●●<i>●</i></span></td></tr>
+<tr><td><b>A4. 구축 분양 아파트</b><br><span class="note">1964년 이후 분양분</span></td><td>대도시 기존 아파트의 대부분</td><td><span class="badge part">신청 필요</span> 등기소 사본(종이·마이크로필름일 수 있음)</td><td class="lkcell"><span class="st st-img">평면 이미지</span><a class="lk k-pdf" href="https://seer.ufrgs.br/index.php/ambienteconstruido/article/download/3441/1855/11807" target="_blank" rel="noopener"><b>PDF</b> 아파트 평면 3,000장 유형 연구</a><a class="lk k-pg" href="https://seer.ufrgs.br/index.php/ambienteconstruido/article/view/91222" target="_blank" rel="noopener"><b>페이지</b> 플로리아노폴리스 승인 평면 55건 연구</a><a class="lk k-pg" href="https://www.imovelweb.com.br/propriedades/apartamento-para-aluguel-ipanema-3-quartos-170-m-3041734067.html" target="_blank" rel="noopener"><b>페이지</b> 1970년대 아파트 매물 예시</a></td><td>고객 보유 계약서·리모델링 도면, 같은 동 판정 기록. 없으면 현관·엘리베이터 실측<br><span class="note">기본값: 당시 시 조례</span></td><td>작은 엘리베이터, 좁은 현관·복도</td><td><span class="dots">●●<i>●</i></span></td></tr>
+<tr><td><b>A5. 공공 주택 단지</b><br><span class="note">BNH·COHAB·CDHU, 1964~</span></td><td>과거에는 <b>엘리베이터 없는 4층 이하</b> 건물이 일반적</td><td><span class="badge part">기관 보관</span> 표준 타입 평면</td><td class="lkcell"><span class="st st-dw">도면 있음</span><a class="lk k-dw" href="https://prefeitura.sp.gov.br/documents/d/licenciamento/aiu-vl-estudo-de-viabilidade-ehis-_-v3-pdf" target="_blank" rel="noopener"><b>도면</b> 상파울루시 HIS 표준 타입 평면</a><a class="lk k-img" href="https://repositorio.ufc.br/ri/bitstream/riufc/85598/1/2026_tcc_grpena.pdf" target="_blank" rel="noopener"><b>이미지</b> COHAB 표준 주택·동 평면(논문)</a><a class="lk k-pdf" href="https://www.cdhu.sp.gov.br/documents/20143/37009/manual-de-projetos.pdf/31dc7a0a-f50c-cbf1-7ede-928708994547" target="_blank" rel="noopener"><b>PDF</b> CDHU 설계 매뉴얼</a></td><td>단지당 1세대 실측을 같은 표준 타입 전체에 공유. 계단 폭·회전부 실측<br><span class="note">기본값: 공공기관 표준 설계 (CDHU 매뉴얼 등)</span></td><td><b>계단 반입</b></td><td><span class="dots">●●<i>●</i></span></td></tr>
+<tr><td><b>A6. 정부 보조 주택</b><br><span class="note">MCMV FAR·FDS</span></td><td>2009년 이후 최저소득층 약 150만 호</td><td><span class="badge part">일부</span> 건설사·주정부 표준 설계</td><td class="lkcell"><span class="st st-dw">도면 있음</span><a class="lk k-dw" href="https://www.ba.gov.br/car/sites/site-car/files/2025-08/TODOS%20AS%20PLANTAS.pdf" target="_blank" rel="noopener"><b>도면</b> 바이아주 3침실 표준 설계(치수)</a><a class="lk k-pdf" href="https://www.ba.gov.br/car/sites/site-car/files/2025-08/MEMORIAL%20DESCRITIVO%20CASA%202%20QUARTOS.pdf" target="_blank" rel="noopener"><b>PDF</b> 바이아주 2침실 사양서(51.34m²)</a><a class="lk k-pdf" href="https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/portarias/20250805_Portaria_MCID_725_Especificacoes_MCMV_FAReFDS_COMPILADA_rev.pdf" target="_blank" rel="noopener"><b>PDF</b> Portaria 725(문·냉장고 치수)</a><a class="lk k-pdf" href="https://www.sapucaiadosul.rs.gov.br/wp-content/uploads/2025/05/Memorial-descritivo-Colina-REVISADO-v24-04.pdf" target="_blank" rel="noopener"><b>PDF</b> 시 공모 사양서(방 최소 치수)</a></td><td><b>연방 최소 기준</b>(모든 문 0.80×2.10m·냉장고 자리 0.70×0.70m·세탁기 자리 0.60×0.65m)을 기본값으로 판정<br><span class="note">기본값: Portaria 725</span></td><td>3층 이상 엘리베이터 없으면 설치 공간만 확보, 냉장고 자리 0.70m</td><td><span class="dots">●<i>●●</i></span></td></tr>
+</tbody></table></div>
+
+<h3 style="font-size:16.5px;margin:16px 0 4px">단독주택</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>유형</th><th>특징·규모 단서</th><th>도면 · 어디서 구하나</th><th>실제 도면 데이터 (바로 가기)</th><th>도면이 없으면 — 향후 가능성·대안 (팀 판단) · 기본값 (사실)</th><th>반입 병목</th><th>적합도</th></tr></thead><tbody>
+<tr><td><b>H1. 단지형 단독주택</b><br><span class="note">condomínio fechado</span></td><td>단지형 주택 2.4%(리우 5.9%), 증가 중</td><td><span class="badge ok">있음</span> 단지 협회가 착공 전 도면 심사·보관</td><td class="lkcell"><span class="st st-no">공개 도면 없음</span><a class="lk k-pg" href="https://www.dfimoveis.com.br/g/926726" target="_blank" rel="noopener"><b>페이지</b> 단지형 주택 매물 예시(147.67m²)</a><a class="lk k-pdf" href="https://lawinsider.com/pt/contracts/c1wt4AE3mwp" target="_blank" rel="noopener"><b>PDF</b> 단지 건축 규정 예시(도면 승인 절차)</a></td><td>고객 보유 설계도 업로드. 단지 출입·차량 규칙은 협회 공지로, 집 안은 핵심 지점 실측<br><span class="note">기본값: 시 조례 + 단지 건축 규정</span></td><td>단지 출입, 복층 계단</td><td><span class="dots">●●<i>●</i></span></td></tr>
+<tr><td><b>H2. 연립·골목형 주택</b><br><span class="note">casa geminada·casa de vila</span></td><td>폭이 좁은 필지에 붙여 지은 집</td><td><span class="badge part">시청</span> 개별 신청</td><td class="lkcell"><span class="st st-no">공개 도면 없음</span><a class="lk k-dat" href="https://gestaourbana.prefeitura.sp.gov.br/noticias/prefeitura-disponibiliza-base-do-iptu-em-formato-aberto-no-geosampa/" target="_blank" rel="noopener"><b>데이터</b> 상파울루 재산세(면적·층수)</a><a class="lk k-dat" href="https://dados.pbh.gov.br/dataset/projeto-edificacao-licenciado/resource/cc935515-8b30-48e6-b856-2a9bfe78e80b" target="_blank" rel="noopener"><b>데이터</b> 벨루오리존치 허가 CSV</a></td><td><b>대문·골목 폭</b> + 현관 + 계단 실측·사진<br><span class="note">기본값: 시 조례, 필지 전면 5m 이상(연방법)</span></td><td><b>좁은 대문·골목</b>, 복층 계단</td><td><span class="dots">●<i>●●</i></span></td></tr>
+<tr><td><b>H3. 단층 단독주택</b><br><span class="note">casa térrea</span></td><td>단독주택 84.8% 중 다수</td><td><span class="badge part">시청</span> 개별 신청, 증축은 미반영</td><td class="lkcell"><span class="st st-ref">참고 도면(표준형)</span><a class="lk k-dw" href="https://prefeitura.pbh.gov.br/politica-urbana/regulacao-urbana/projetos-padrao" target="_blank" rel="noopener"><b>도면</b> 벨루오리존치시 표준 주택 15종 목록</a><a class="lk k-dw" href="https://prefeitura.pbh.gov.br/sites/default/files/noticia/PROJETO_PADRAO_005_OPCAO_2_QUARTOS.pdf" target="_blank" rel="noopener"><b>도면</b> 표준 주택 2침실(문 70·80·90×220)</a><a class="lk k-dat" href="https://gestaourbana.prefeitura.sp.gov.br/noticias/prefeitura-disponibiliza-base-do-iptu-em-formato-aberto-no-geosampa/" target="_blank" rel="noopener"><b>데이터</b> 상파울루 재산세(층수)</a></td><td><b>대문·현관·주방 문</b> 실측 + 사진. 재산세 데이터로 단층 여부 미리 확인<br><span class="note">기본값: 시 조례</span></td><td><b>대문(portão)</b>, 현관, 주방 문</td><td><span class="dots">●<i>●●</i></span></td></tr>
+<tr><td><b>H4. 복층 단독주택</b><br><span class="note">sobrado</span></td><td>도시 단독주택에서 흔함</td><td><span class="badge part">시청</span> 개별 신청</td><td class="lkcell"><span class="st st-no">공개 도면 없음</span><a class="lk k-dat" href="https://gestaourbana.prefeitura.sp.gov.br/noticias/prefeitura-disponibiliza-base-do-iptu-em-formato-aberto-no-geosampa/" target="_blank" rel="noopener"><b>데이터</b> 상파울루 재산세(층수)</a><a class="lk k-dat" href="https://registry.opendata.aws/pmsp-lidar/" target="_blank" rel="noopener"><b>데이터</b> 상파울루 LiDAR(건물 높이)</a><a class="lk k-pg" href="https://www.sjc.sp.gov.br/noticias/2025/outubro/31/prefeitura-amplia-tamanho-de-area-construida-de-plantas-populares/" target="_blank" rel="noopener"><b>페이지</b> 복층까지 넓힌 시 무료 설계 사업</a></td><td>핵심 지점 + <b>내부 계단 폭·회전부</b> 사진. 조례 하한으로 위험 구간 표시<br><span class="note">기본값: 시 조례 (도시마다 다름, 미확인)</span></td><td><b>내부 계단 폭·회전부</b></td><td><span class="dots">●<i>●●</i></span></td></tr>
+</tbody></table></div>
+
+<h3 style="font-size:16.5px;margin:16px 0 4px">비공식 주거</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>유형</th><th>특징·규모 단서</th><th>도면 · 어디서 구하나</th><th>실제 도면 데이터 (바로 가기)</th><th>도면이 없으면 — 향후 가능성·대안 (팀 판단) · 기본값 (사실)</th><th>반입 병목</th><th>적합도</th></tr></thead><tbody>
+<tr><td><b>I1. 자가 건축·무허가 증축</b><br><span class="note">autoconstrução·puxadinho</span></td><td>건축·개축 경험자의 85.4%가 전문가 없이(2015). 도시 주택 약 절반이 미등기(정부 추산)</td><td><span class="badge no">없음</span> 있어도 실제와 다름</td><td class="lkcell"><span class="st st-ref">참고 도면(표준형)</span><a class="lk k-dw" href="https://prefeitura.pbh.gov.br/politica-urbana/regulacao-urbana/projetos-padrao" target="_blank" rel="noopener"><b>도면</b> 자가 건축용 시 표준 주택 15종</a><a class="lk k-pg" href="https://www.sjc.sp.gov.br/servicos/habitacao-e-regularizacao-fundiaria/habitacao/planta-popular/" target="_blank" rel="noopener"><b>페이지</b> 시 무료 설계 사업(Planta Popular)</a></td><td>핵심 지점 실측 + 사진. 판단이 어려우면 기사 사전 방문<br><span class="note">기본값: 없음</span></td><td>예측 불가</td><td><span class="dots"><i>●●●</i></span></td></tr>
+<tr><td><b>I2. 파벨라 다층 건물</b><br><span class="note">laje 증축, prédio de rolo</span></td><td>파벨라 1,639만 명. 주민 19.2%가 차가 못 다니는 길에 거주. 로시냐 건물 1~8층</td><td><span class="badge no">없음</span></td><td class="lkcell"><span class="st st-no">공개 도면 없음</span><a class="lk k-dat" href="https://registry.opendata.aws/pmsp-lidar/" target="_blank" rel="noopener"><b>데이터</b> 상파울루 LiDAR(파벨라 포함)</a><a class="lk k-pg" href="https://agenciagov.ebc.com.br/noticias/202512/quase-20-dos-moradores-de-favelas-viviam-em-ruas-sem-acesso-a-carros-onibus-e-caminhoes" target="_blank" rel="noopener"><b>페이지</b> 파벨라 19.2% 차량 접근 불가</a></td><td>배송 차량 진입 여부부터 확인 → 인양(içamento) 업체·기사 방문 안내<br><span class="note">기본값: 없음</span></td><td><b>차가 못 들어가는 골목</b>, 좁은 계단</td><td><span class="dots"><i>●●●</i></span></td></tr>
+</tbody></table></div>
+<p class="note">적합도: ●●● 도면 확보 쉽고 평면 반복·LG 고객 겹침 / ●●○ 둘 중 하나가 약함 / ●○○ 실측 의존 / ○○○ 초기 대상 제외. 공동 셋방(cortiço, 0.2%)은 제외했다.</p>
+
+<div class="insight">→ 적합도가 높은 유형은 모두 아파트와 단지형 단독이고, 인구 대다수가 사는 단독주택(H2~H4)은 도면 측면에서 가장 어렵다. 도면 출처와 판정 방식의 자세한 내용은 전체 보고서 3·4장에 있다. <span class="badge judge">판단</span></div>
+<style>.st{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:10px;margin:0 0 6px}.st-dw{background:#2f7a4c;color:#fff}.st-ref{background:#e3f1e8;color:#2f7a4c;border:1px solid #9fcfb1}.st-img{background:#e6eefc;color:#2f5fc4}.st-no{background:#efedea;color:#77736b}.covrow{display:flex;flex-direction:column;gap:4px;margin-top:8px;font-size:13px}.covrow .st{margin:0 6px 0 0}.lkcell{min-width:210px}.lk{display:block;margin:0 0 5px;padding:3px 7px;border-radius:5px;font-size:12px;line-height:1.4;text-decoration:none;color:#2b2a28;border:1px solid var(--color-border-line);background:#fff}.lk b{font-size:10.5px;margin-right:4px;padding:0 4px;border-radius:3px;color:#fff}.k-dw b{background:#2f7a4c}.k-img b{background:#3b6fd8}.k-pdf b{background:#8a6a2f}.k-dat b{background:#6a5acd}.k-pg b{background:#8a867f}</style>
+</section>
+<section id="src" class="sec s-src">
+<h2>출처</h2>
+<p class="note">각 항목은 원문 링크로 연결된다. 법령·조례는 개정될 수 있으므로 적용 전에 최신본을 확인한다.</p>
+<div class="scroll"><table class="tbl links"><thead><tr><th>항목</th><th>출처</th></tr></thead><tbody id="links"></tbody></table></div>
+</section></div><script>{
+const L=[
+[
+"MCMV 최저소득층 기준 월소득 R$2,850 이하",
+"Sienge",
+"https://www.sienge.com.br/blog/mcmv/"
+],
+[
+"가구 수 7,733만·아파트 15.3%(PNAD 2024)",
+"IBGE",
+"https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/15ec1d59965a24b0bb2817eaf9b6f490.pdf"
+],
+[
+"단독주택 5,960만 채(2022 센서스)",
+"Metrópoles",
+"https://www.metropoles.com/brasil/mais-gente-em-apartamentos-maioria-casas"
+],
+[
+"단지 안 주소 1,330만(12.4%, 2022 센서스)",
+"SíndicoNet",
+"https://www.sindiconet.com.br/informese/condominios-cnefe-censo-2022-noticias-mercado"
+],
+[
+"2025 분양 45.3만 호·MCMV 22.5만 호",
+"Monitor do Mercado",
+"https://monitordomercado.com.br/noticias/356183-mercado-imobiliario-cresce-mais-de-10-em-2025-e-bate-recorde-de-lancamentos/"
+],
+[
+"BNH 430만 호(서민 240만·중산층 190만)",
+"ANPUR",
+"https://anais.anpur.org.br/index.php/anaisenanpur/article/download/651/637"
+],
+[
+"CDHU 51.6만 호·200만 명",
+"CDHU",
+"https://www.cdhu.sp.gov.br/documents/20143/37069/CDHU50A_espelho.pdf/94c959a8-c240-998e-e85e-9c2801f77aaf"
+],
+[
+"MCMV 2009년 이후 840만 호 공급(정부, 2025.1)",
+"Monitor Mercantil",
+"https://monitormercantil.com.br/minha-casa-minha-vida-fecha-2024-com-126-milhao-de-residencias/"
+],
+[
+"(참고) A계층 3.9%·월 R$2.64만 초과 — Tendências 기준(2025)",
+"O Povo",
+"https://mais.opovo.com.br/reportagens-especiais/2025/12/11/renda-dos-pobres-melhora-mas-ascensao-social-ainda-e-tabu.html"
+],
+[
+"A계층 2.7%·소비 15.9%, B1+B2 22.1%·소비 40%, 남동부 48.1%(IPC Maps 2025)",
+"A Tarde",
+"https://atarde.com.br/brasil/consumo-das-familias-brasileiras-passara-de-r-8-trilhoes-em-2025-1330268"
+],
+[
+"상파울루시 아파트 143.6만·단독 276.5만",
+"Exame",
+"https://exame.com/brasil/censo-2022-sao-paulo-tem-mais-casas-do-que-apartamentos-veja-numeros/"
+],
+[
+"등기소 사본 교부 — 신청하는 누구에게나(Lei 4.591/64 제32조 §4)",
+"LegJur",
+"https://www.legjur.com/legislacao/art/LEI_00045911964-32"
+],
+[
+"분양 전 등기소에 승인 도면 보관 의무",
+"Migalhas",
+"https://www.migalhas.com.br/depeso/408509/elaboracao-e-registro-do-memorial-de-incorporacao-imobiliaria"
+],
+[
+"등기 서류에 승인 설계도 포함(산타카타리나 규정)",
+"TJSC",
+"https://www.tjsc.jus.br/web/codigo-de-normas/extrajudicial/livro-iii/titulo-v/capitulo-xvii/secao-i-disposicoes-gerais"
+],
+[
+"단순 승인이어도 전체 설계도 제출 안내(등기소)",
+"Registro de Imóveis de Alpinópolis",
+"https://alpinopolis.corimg.org/wp-content/uploads/sites/96/2024/10/Incorporacao-imobiliaria.pdf"
+],
+[
+"상파울루 빠른 허가 — 내부 구획 미표시 평면도",
+"Prefeitura de São Paulo",
+"https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/licenciamentos/InstrucaoNormativa001_SMULG_2018(1).pdf"
+],
+[
+"상파울루 승인 도면 열람(시 아카이브)",
+"Prefeitura de São Paulo",
+"https://prefeitura.sp.gov.br/web/gestao/w/processos/1233"
+],
+[
+"CDHU 설계 매뉴얼",
+"CDHU",
+"https://www.cdhu.sp.gov.br/documents/20143/37009/manual-de-projetos.pdf/31dc7a0a-f50c-cbf1-7ede-928708994547"
+],
+[
+"COHAB 표준 타입 평면(casa tipo B·C, 표준 동)",
+"UFC",
+"https://repositorio.ufc.br/ri/bitstream/riufc/85598/1/2026_tcc_grpena.pdf"
+],
+[
+"상파울루 공공주택 표준 타입(2침실 48m²)",
+"Prefeitura de São Paulo",
+"https://prefeitura.sp.gov.br/documents/d/licenciamento/aiu-vl-estudo-de-viabilidade-ehis-_-v3-pdf"
+],
+[
+"과거 공공 주택: 엘리베이터 없는 4층 이하",
+"SíndicoNet",
+"https://www.sindiconet.com.br/informese/conjuntos-habitacionais-noticias-mercado"
+],
+[
+"바이아주 표준 설계 도면(3침실 모델, 치수 포함)",
+"Governo da Bahia",
+"https://www.ba.gov.br/car/sites/site-car/files/2025-08/TODOS%20AS%20PLANTAS.pdf"
+],
+[
+"단지 협회의 착공 전 도면 심사 사례(1건)",
+"Correio Braziliense",
+"https://www.correiobraziliense.com.br/cbradar/regras-do-condominio-obra-aprovada/"
+],
+[
+"단지 건축 규정(도면 승인 절차) 예시",
+"Law Insider",
+"https://lawinsider.com/pt/contracts/c1wt4AE3mwp"
+],
+[
+"필지 최소 125m²·전면 5m(Lei 6.766/79)",
+"Planalto",
+"https://www.planalto.gov.br/ccivil%5F03/leis/L6766compilado.htm"
+],
+[
+"상파울루 재산세 데이터 공개(GeoSampa)",
+"Gestão Urbana SP",
+"https://gestaourbana.prefeitura.sp.gov.br/noticias/prefeitura-disponibiliza-base-do-iptu-em-formato-aberto-no-geosampa/"
+],
+[
+"재산세 데이터 — 면적·층수·건축 등급 패널",
+"Gestão Urbana SP",
+"https://gestaourbana.prefeitura.sp.gov.br/?p=41099"
+],
+[
+"재산세 기반 주거 유형 분류(수평/수직 × 저·중·고급)",
+"Prefeitura de São Paulo",
+"https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/licenciamento/57_IU_USO DO SOLO_final.pdf"
+],
+[
+"재산세 데이터 연 1회 공개·연 약 150만 필지",
+"Prefeitura de São Paulo",
+"https://prefeitura.sp.gov.br/cidade/secretarias/upload/licenciamento/50_IU_IPTU.PDF"
+],
+[
+"상파울루 34m² 이하 분양 약 80%(2026.7)",
+"Portas",
+"https://portas.com.br/mercado-imobiliario/apartamentos-de-ate-34-m%c2%b2-concentram-quase-80-dos-lancamentos-em-sao-paulo/"
+],
+[
+"1인 가구 19.7%(2025)",
+"Estado de Minas",
+"https://www.em.com.br/mundo-corporativo/2026/07/amp/7470139-brasil-tem-197-de-lares-unipessoais-studios-ganham-espaco.html"
+],
+[
+"주택 유형별 거주 인구(2022 센서스)",
+"IBGE",
+"https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/39239-censo-2022-cerca-de-oito-a-cada-dez-pessoas-moravam-em-casas-mas-cresce-proporcao-de-moradores-em-apartamentos"
+],
+[
+"월소득 R$1.5만 이상 55%가 아파트 구매 희망(2023 설문)",
+"SíndicoNet",
+"https://www.sindiconet.com.br/informese/pesquisa-pessoas-preferem-apartamentos-noticias-mercado"
+],
+[
+"건축·개축 경험자의 85.4%가 전문가 없이(CAU/BR·Datafolha 2015)",
+"Gazeta do Povo",
+"https://www.gazetadopovo.com.br/imoveis/maioria-das-obras-e-feita-sem-acompanhamento-tecnico-brrq8cjo6sdxlhrzc8xvvq8rk"
+],
+[
+"도시 주택 6,000만 호 중 약 절반 미등기(정부 추산)",
+"Colégio Notarial",
+"https://www.notariado.org.br/imoveis-irregulares-um-problema-varias-possibilidades/"
+],
+[
+"파벨라 인구·가구",
+"IBGE",
+"https://educa.ibge.gov.br/jovens/materias-especiais/22539-censo-2022-16-390-815-pessoas-moravam-em-favelas-e-comunidades-urbanas.html"
+],
+[
+"로시냐 건물 1~8층",
+"ANTAC",
+"https://eventos.antac.org.br/index.php/euroelecs/article/download/8094/6206/35056"
+],
+[
+"파벨라 6~7층 소형 원룸 건물(prédios de rolo)",
+"ENANPUR",
+"https://www.editorarealize.com.br/editora/anais/enanpur/2025/6896074826ed9_08082025111848.pdf"
+],
+[
+"로시냐 — 차·오토바이가 못 지나는 골목",
+"Revista Pesquisa FAPESP",
+"https://revistapesquisa.fapesp.br/rocinha-em-tres-dimensoes/"
+],
+[
+"Portaria MCID 725 — 문 0.80×2.10m·냉장고 0.70×0.70m·세탁기 0.60×0.65m",
+"Ministério das Cidades",
+"https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/portarias/20250805_Portaria_MCID_725_Especificacoes_MCMV_FAReFDS_COMPILADA_rev.pdf"
+],
+[
+"MCMV 전액 보조형 150만 호(2009~2023.10)",
+"Diário do Pará",
+"https://diariodopara.com.br/noticias/brasil/governo-entrega-1-651-novas-moradias-do-minha-casa-minha-vida/"
+],
+[
+"건설사 단지 평면도 예시(Tenda — 평면 이미지·면적)",
+"Tenda",
+"https://www.tenda.com/apartamentos-a-venda/rj/rio-de-janeiro/elevato-bonsucesso"
+],
+[
+"분양 평면 PDF 예시(면적 표기, 치수는 이미지)",
+"Invexo",
+"https://lancamento.invexo.com.br/wp-content/uploads/2024/12/planta-tropi-leblon-mozak-rio-de-janeiro-rj.pdf"
+],
+[
+"가구 기준 단독 84.5%·아파트 15.3%(PNAD 2024)",
+"IBGE",
+"https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/15ec1d59965a24b0bb2817eaf9b6f490.pdf"
+],
+[
+"인구 기준 단독 84.8%·아파트 12.5%·단지형 2.4%, 남동부 아파트 16.7%",
+"Brasil 247(IBGE 2022 센서스)",
+"https://www.brasil247.com/?p=801762"
+],
+[
+"단지형 단독 거주 비율 리우주 5.9%",
+"IBGE",
+"https://agenciadenoticias.ibge.gov.br/en/agencia-news/39246-censo-2022-cerca-de-oito-a-cada-dez-pessoas-moravam-em-casas-mas-cresce-proporcao-de-moradores-em-apartamentos-2.html?start=40"
+],
+[
+"파벨라 주택 656만 호(7.2%)·주민 1,639만 명(8.1%)·주택 93.3% 단독",
+"IBGE Educa",
+"https://educa.ibge.gov.br/jovens/materias-especiais/22539-censo-2022-16-390-815-pessoas-moravam-em-favelas-e-comunidades-urbanas.html"
+],
+[
+"파벨라 주민 19.2%가 차가 못 다니는 길에 거주",
+"Agência Gov(IBGE)",
+"https://agenciagov.ebc.com.br/noticias/202512/quase-20-dos-moradores-de-favelas-viviam-em-ruas-sem-acesso-a-carros-onibus-e-caminhoes"
+],
+[
+"주소 1억 680만 중 1,330만이 단지 안(CNEFE)",
+"IBGE Educa",
+"https://educa.ibge.gov.br/jovens/materias-especiais/22394-enderecos.html"
+],
+[
+"2025 신규 분양 453,005호(CBIC)",
+"CBIC",
+"https://cbic.org.br/mercado-imobiliario-fechou-quarto-trimestre-de-2025-com-recordes-em-lancamentos-e-vendas/"
+],
+[
+"MCMV 소득 기준 Faixa 1 R$2,850 이하(Portaria 399/2025)",
+"Agência Gov",
+"https://agenciagov.ebc.com.br/noticias/202504/portaria-atualiza-valores-limites-de-renda-bruta-de-familias-atendidas-pelo-minha-casa-minha-vida"
+],
+[
+"MCMV 840만 호(정부 발표 원문)",
+"Agência Gov",
+"https://agenciagov.ebc.com.br/noticias/202501/minha-casa-minha-vida-fecha-2024-com-1-26-milhao-de-unidades-contratadas-1"
+],
+[
+"BNH 430만 호 중 서민용 240만·중산층용 190만(Bonduki)",
+"Revista ArqUrb",
+"https://revistaarqurb.com.br/arqurb/article/download/81/75"
+],
+[
+"2022 센서스 가구 소득 자료 미공개(2024.12 보도)",
+"Senado(Estadão)",
+"https://www2.senado.leg.br/jspui/bitstream/id/962395/1/noticia.html"
+],
+[
+"상파울루 LiDAR 점군 — AWS 무료 공개",
+"AWS Open Data",
+"https://registry.opendata.aws/pmsp-lidar/"
+],
+[
+"상파울루 신축 허가 데이터(세대·동·층수, 2010~2024)",
+"Prefeitura de São Paulo",
+"https://prefeitura.sp.gov.br/documents/d/licenciamento/apresentacao-do-relatorio-de-atividades-da-plataforma-de-monitoramento-e-avaliacao-da-implementacao-do-plano-diretor-estrategico-2024-pdf"
+],
+[
+"벨루오리존치 허가 프로젝트 CSV(세대 수·연면적·층수, CC-BY)",
+"Dados PBH",
+"https://dados.pbh.gov.br/dataset/projeto-edificacao-licenciado/resource/cc935515-8b30-48e6-b856-2a9bfe78e80b"
+],
+[
+"MLStructFP 평면 데이터셋(954장)",
+"GitHub",
+"https://github.com/MLSTRUCT/MLStructFP"
+],
+[
+"ResPlan 평면 데이터셋(1.7만)",
+"arXiv",
+"https://web3.arxiv.org/pdf/2508.14006"
+],
+[
+"건축 설계·도면의 저작권 보호(Lei 9.610/98 제7조 X)",
+"Migalhas",
+"https://www.migalhas.com.br/depeso/343965/a-protecao-de-projetos-de-arquitetura-por-direito-autoral"
+],
+[
+"벨루오리존치시 표준 주택 설계 15종(1~4침실)",
+"PBH",
+"https://prefeitura.pbh.gov.br/politica-urbana/regulacao-urbana/projetos-padrao"
+],
+[
+"표준 주택 2침실 도면(문 70·80·90×220)",
+"PBH",
+"https://prefeitura.pbh.gov.br/sites/default/files/noticia/PROJETO_PADRAO_005_OPCAO_2_QUARTOS.pdf"
+],
+[
+"바이아주 2침실 주택 사양서(51.34m²)",
+"Governo da Bahia",
+"https://www.ba.gov.br/car/sites/site-car/files/2025-08/MEMORIAL%20DESCRITIVO%20CASA%202%20QUARTOS.pdf"
+],
+[
+"시 공모 사업 사양서(방 최소 치수)",
+"Prefeitura de Sapucaia do Sul",
+"https://www.sapucaiadosul.rs.gov.br/wp-content/uploads/2025/05/Memorial-descritivo-Colina-REVISADO-v24-04.pdf"
+],
+[
+"시 무료 설계 사업 — 복층·100m²까지 확대(2025)",
+"Prefeitura de São José dos Campos",
+"https://www.sjc.sp.gov.br/noticias/2025/outubro/31/prefeitura-amplia-tamanho-de-area-construida-de-plantas-populares/"
+],
+[
+"리우 단지 분양 북(평면 옵션)",
+"Invexo",
+"https://lancamento.invexo.com.br/wp-content/uploads/2025/06/book-digital-green-park-barra-rio-de-janeiro-rj.pdf"
+],
+[
+"상파울루 스튜디오 신규 분양 목록",
+"apto.vc",
+"https://apto.vc/br?planta=studio"
+],
+[
+"단지형 주택 매물 예시(147.67m²)",
+"DF Imóveis",
+"https://www.dfimoveis.com.br/g/926726"
+]
+];
+
+const tb=document.getElementById('links');
+L.forEach(([k,n,u])=>{const tr=tb.insertRow();tr.insertCell().textContent=k;const td=tr.insertCell();const a=document.createElement('a');a.href=u;a.textContent=n;a.target='_blank';a.rel='noopener';td.append(a);});
+}</script></body></html>

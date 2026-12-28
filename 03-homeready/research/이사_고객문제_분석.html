@@ -1,0 +1,348 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>이사 과정의 고객 문제 — LG HomeReady 근거 분석</title><style>
+:root{--color-fg:#1f1e1c;--color-fg-muted:#6b6862;--color-bg:#ffffff;--color-panel:#faf9f7;--color-border-line:#e3e0da;--color-bad:#b3261e;
+--font-anthropic-serif:'Noto Serif KR','Noto Serif CJK KR','AppleMyungjo','Batang',serif;--font-anthropic-sans:'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif;
+--cds-font-size-caption:12.5px;--cds-font-size-body:14.5px;--cds-font-size-heading:21px;--cds-font-size-title:30px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:18px;--cds-gap-xl:26px;--cds-pad-sm:8px;--cds-pad-md:12px;--cds-pad-lg:16px;--cds-radius:8px;
+--cds-chart-grid:#eeece8;--cds-chart-status-critical:#c8553d;--cds-text-secondary:#6b6862;--cds-surface-popover:#fff;--cds-border:#ddd;--cds-shadow-popover:none}
+html,body{margin:0;background:#fff;color:var(--color-fg);font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.hr-page{display:flex;flex-direction:column;gap:var(--cds-gap-xl);max-width:1000px;margin:0 auto;padding:32px 20px 60px}
+@media (max-width:760px){.hr-grid2,.hr-grid3{grid-template-columns:1fr}.hr-matrix,.hr-cov,.hr-tbl{display:block;overflow-x:auto}}
+.hr-matrix{min-width:900px}.hr-wrap{overflow-x:auto}
+.hr-eyebrow{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0}
+.hr-title{font-family:var(--font-anthropic-serif);font-weight:600;font-size:var(--cds-font-size-title);margin:4px 0 10px}
+.hr-lede{line-height:1.7;margin:0}
+.hr-toc{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.hr-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.hr-sec{display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.hr-sec h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0;padding-bottom:6px;border-bottom:2px solid var(--cds-chart-status-critical)}
+.hr-kicker{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0}
+.hr-card h3{font-size:16.5px;font-weight:var(--cds-font-weight-medium);margin:0 0 8px}
+.hr-card h4,.hr-sec h4{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:14px 0 6px}
+.hr-card p,.hr-sec p{line-height:1.7;margin:0 0 10px}
+.hr-note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.55}
+.hr-matrix{border-collapse:separate;border-spacing:3px;width:100%;font-size:11.5px;table-layout:fixed}
+.hr-matrix th,.hr-matrix td{padding:6px;vertical-align:top;text-align:left;border-radius:5px;word-break:keep-all;overflow-wrap:anywhere}
+.hr-matrix thead th{font-weight:var(--cds-font-weight-medium);vertical-align:bottom}
+.hr-matrix thead th:first-child,.hr-matrix tbody th{width:84px}
+.hr-matrix tbody th{font-weight:var(--cds-font-weight-medium);font-size:12.5px}
+.hr-matrix td{border:1px solid var(--color-border-line)}
+.hr-matrix td.hr-empty{color:var(--color-fg-muted);text-align:center;vertical-align:middle}
+.hr-mc{display:flex;flex-direction:column;margin-bottom:5px;gap:1px}
+.hr-mc b{font-size:13.5px;font-variant-numeric:tabular-nums}
+.hr-mi{line-height:1.3}
+.hr-mh{display:flex;align-items:center}
+.hr-ms{color:var(--color-fg-muted);font-weight:400;margin-top:2px}
+.hr-chip{display:inline-block;width:10px;height:10px;border-radius:2px;flex:none;margin-right:6px;vertical-align:middle}
+.hr-legend{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);align-items:center}
+.hr-sw{display:inline-block;width:22px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle;--c:var(--color-fg-muted)}
+.hr-sw-solid{background:var(--c)}
+.hr-bars{display:flex;flex-direction:column;gap:10px}
+.hr-row{break-inside:avoid}
+.hr-row-lab{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 6px;line-height:1.35}
+.hr-row-sub{color:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.hr-row-bar{display:flex;align-items:center;gap:8px;margin-top:4px}
+.hr-track{flex:1;height:13px;border-radius:3px;background:var(--cds-chart-grid);overflow:hidden}
+.hr-fill{height:100%;background:var(--c);border-radius:3px}
+.hr-hollow,.hr-sw-hatch{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--c) 50%,transparent) 0 4px,transparent 4px 8px);box-shadow:inset 0 0 0 1.5px var(--c)}
+.hr-row-val{min-width:72px;font-variant-numeric:tabular-nums;font-weight:var(--cds-font-weight-medium)}
+.hr-qt{display:inline-block;font-size:10.5px;line-height:1.5;padding:0 6px;border-radius:9px;border:1px solid var(--color-border-line);color:var(--cds-text-secondary);background:#fff;white-space:nowrap;font-weight:400}
+.hr-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--cds-gap-md)}
+.hr-grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--cds-gap-md)}
+.hr-callout{border-left:3px solid var(--cds-chart-status-critical);padding:var(--cds-pad-sm) var(--cds-pad-md);background:var(--color-panel);border-radius:0 var(--cds-radius) var(--cds-radius) 0}
+.hr-callout ul{margin:6px 0 0;padding-left:18px;line-height:1.7}
+.hr-insight{margin-top:4px;padding:10px 12px;border-radius:var(--cds-radius);background:color-mix(in srgb,var(--cds-chart-status-critical) 10%,transparent);line-height:1.6}
+.hr-tbl{border-collapse:collapse;width:100%;font-size:12.5px}
+.hr-tbl th,.hr-tbl td{padding:7px 8px;border-bottom:1px solid var(--color-border-line);text-align:left;vertical-align:top;line-height:1.5}
+.hr-tbl thead th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted)}
+.hr-tbl tr{break-inside:avoid}
+.hr-map td:first-child{font-weight:var(--cds-font-weight-medium);white-space:nowrap}
+.hr-cov td,.hr-cov th{text-align:center}
+.hr-cov td:first-child,.hr-cov th:first-child{text-align:left}
+.hr-cov td.hr-y{font-weight:var(--cds-font-weight-medium)}
+.hr-cov td.hr-n{color:var(--color-fg-muted)}
+.hr-cov tr.hr-target td{background:color-mix(in srgb,var(--cds-chart-status-critical) 10%,transparent);font-weight:var(--cds-font-weight-medium)}
+.hr-cov small{display:block;color:var(--color-fg-muted);font-weight:400}
+.hr-num{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px;background:var(--cds-chart-status-critical);color:#fff;font-size:12px;margin-right:6px}
+.hr-final{border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);background:color-mix(in srgb,var(--cds-chart-status-critical) 8%,var(--color-panel));font-size:15.5px;line-height:1.75}
+.hr-subh{font-size:17px;font-weight:var(--cds-font-weight-medium);margin:8px 0 0}
+.hr-links td{word-break:break-all;font-size:11px}
+.hr-links td:first-child{white-space:nowrap;font-size:12px;word-break:normal}
+.hr-tip{display:none}
+@media print{.hr-page{width:1000px;max-width:none;padding:0}.hr-matrix{min-width:0}}
+@page{size:A4 landscape;margin:12mm 13mm 14mm}
+@media print{#s1,#s2,#s3,#s4,#s5,#s6,#s7,#s8{break-before:page}}
+.hr-callout,.hr-insight,.hr-final,table.hr-cov,table.hr-matrix,.hr-grid3,.hr-imp,.hr-tbl{break-inside:avoid}
+.hr-matrix{font-size:9.5px!important;border-spacing:2px!important;line-height:1.2}.hr-matrix th,.hr-matrix td{padding:3px 4px!important}#s1 .hr-note{margin:0}.hr-matrix .hr-mc{margin-bottom:3px}.hr-matrix .hr-mc b{font-size:11px}.hr-matrix .hr-qt{font-size:9px;padding:0 4px}.hr-matrix thead th{font-size:10.5px}
+h2,h3,h4{break-after:avoid}
+@media print{.hr-page{display:block}.hr-page>*{margin-bottom:26px}.hr-sec{display:block}.hr-sec>*{margin-top:0;margin-bottom:14px}}
+</style></head>
+<body style="background:#fff"><div class="hr-page" lang="ko">
+<header id="top">
+<p class="hr-eyebrow">LG HomeReady · 문제 정의 근거 자료 · 해외 소비자 조사 · 국내 피해구제 · 경쟁 서비스 분석</p>
+<h1 class="hr-title">이사 과정에서 고객은 실제로 무엇을 겪는가</h1>
+<p class="hr-lede">미국·캐나다·영국의 9개 소비자 조사에서 같은 문제가 반복된다. <b>물품 파손</b>이 가장 앞에 서고, <b>예상을 넘는 청구 비용</b>과 <b>업체와의 소통 부족</b>이 뒤따르며, 새 집에 가구·가전이 들어가지 않는 <b>공간 미스매치</b>도 여러 조사에서 확인된다. 이 문제들은 공통적으로 <b>이사 전에 정리되지 않은 정보</b>에서 시작되고, 한국소비자원 피해구제 자료도 같은 순서를 보인다. 조사 지역은 <b>LG전자 매출 상위 지역(한국·미주·아시아·아프리카·유럽)에 맞춰</b> 구성해, LG가 실제로 고객을 많이 만나는 시장의 문제를 우선 근거로 삼았다. 마지막으로 이미 있는 서비스들이 이 여정의 어느 부분을 맡고 있는지 살펴, HomeReady가 어디서 차별화돼야 하는지 정리했다.</p>
+<div class="hr-toc"><span>0. 조사 범위 (LG 매출 지역)</span><span>1. 문제 현황</span><span>2. 유형별 분석</span><span>3. 문제의 출발점</span><span>4. 한국·아시아</span><span>5. 판매사 관점</span><span>6. HomeReady가 다룰 문제</span><span>7. 경쟁 서비스와 차별화</span></div>
+</header>
+
+<section id="s0" class="hr-sec">
+<h2>0. 조사 범위 — LG 매출 상위 지역과 조사 지역을 맞췄다</h2>
+<p>이 보고서의 근거는 LG전자가 실제로 매출을 많이 올리는 시장 순서에 맞춰 모았다. 2025년 지역별 매출은 한국(<b><span data-draw="num" data-fmt="2" data-source="lg_region" data-field="rev2025" data-where="region=한국">—</span>조 원</b>), 미주(<b><span data-draw="num" data-fmt="2" data-source="lg_region" data-field="rev2025" data-where="region=미주">—</span>조 원</b>), 아시아·아프리카(<b><span data-draw="num" data-fmt="2" data-source="lg_region" data-field="rev2025" data-where="region=아시아·아프리카">—</span>조 원</b>), 유럽(<b><span data-draw="num" data-fmt="2" data-source="lg_region" data-field="rev2025" data-where="region=유럽">—</span>조 원</b>) 순이다. 매출이 큰 시장의 고객이 겪는 이사·입주 문제를 근거로 써야 HomeReady가 LG의 실제 고객 기반과 맞닿는다.</p>
+<div class="hr-box" id="chart-region" data-draw="region"></div>
+<div class="hr-legend"><span><i class="hr-sw hr-sw-solid"></i>조사 확보</span><span><i class="hr-sw hr-sw-hatch"></i>조사 일부만 확보</span></div>
+<table class="hr-tbl" id="region-table"><thead><tr><th>매출 순위</th><th>지역</th><th>2025년 매출 (조 원)</th><th>조사 확보</th><th>이 보고서에서 쓴 조사</th></tr></thead><tbody data-draw="regiontbl"></tbody></table>
+<div class="hr-callout"><b>조사 범위 점검</b>
+<ul>
+<li><b>한국(1위)·미주(2위):</b> 조사를 확보했다. 미주는 미국·캐나다 조사, 한국은 한국소비자원 피해구제와 엠브레인 인식조사를 썼다.</li>
+<li><b>아시아·아프리카(3위):</b> 일부만 확보했다. 인도는 소규모 업체 설문 하나뿐이고, LG가 구독 사업을 넓히고 있는 동남아(말레이시아·태국·대만·싱가포르)는 공개된 이사 조사를 찾지 못했다. <b>추가 조사가 필요한 공백</b>이다.</li>
+<li><b>유럽(4위):</b> 영국 조사만 있어 독일 등 주요국으로 보강할 여지가 있다.</li>
+</ul></div>
+<p class="hr-note">지역별 매출은 MarketScreener 집계로 가전·TV·전장·공조를 포함한 회사 전체 기준이다. 법인 소재지 기준일 수 있어 '한국'에는 본사가 해외로 판매한 매출이 섞여 있을 수 있으므로, 최종 보고서에서는 DART 사업보고서의 지역별 정보로 확인한다.</p>
+</section>
+
+<section id="s1" class="hr-sec">
+<h2>1. 문제 현황 — 어떤 문제가 여러 조사에서 반복되는가</h2>
+<p class="hr-note">각 칸은 해당 조사에서 그 문제 유형에 속하는 항목과 응답 비율이다. 붉을수록 비율이 높다. 조사마다 질문과 분모가 달라 칸끼리 숫자 크기를 직접 비교하기보다, <b>어떤 유형이 여러 출처에서 되풀이되는지</b>를 보는 표다. 빈칸(–)은 그 조사가 해당 유형을 묻지 않았다는 뜻이지 문제가 없다는 뜻은 아니다.</p>
+<div class="hr-wrap"><table class="hr-matrix" id="matrix" data-draw="matrix"></table></div>
+<div class="hr-legend"><span>† 문제를 겪은 응답자 등 하위집단 기준</span><span>≈ 기사의 '3명 중 1명' 같은 표현을 비율로 환산</span></div>
+<div class="hr-callout"><b>문제 현황 요약</b>
+<ul>
+<li><b>물품 파손·분실</b>은 대부분의 조사에서 1~2위로, 고객 신뢰를 무너뜨리는 가장 직접적인 원인이다.</li>
+<li><b>비용 문제</b>는 노골적인 사기보다 '견적과 다른 최종 청구'의 형태로 넓게 퍼져 있다.</li>
+<li><b>소통·신뢰 부족</b>은 문제가 생긴 뒤의 해결을 어렵게 만들고 재이용 의사를 꺾는다.</li>
+<li><b>공간·입주 준비</b> 문제(반입 실패·긴 정착 기간)는 미국과 영국의 서로 다른 조사에서 되풀이되며, 이사업체 서비스 바깥에서 생긴다.</li>
+</ul></div>
+</section>
+
+<section id="s2" class="hr-sec">
+<h2>2. 유형별로 더 들여다보기</h2>
+<div class="hr-callout"><b>막대 그래프 읽는 법</b>
+<ul>
+<li>모든 수치는 "그 조사의 기준 응답자 100명 중 몇 명"이다. 다만 <b>질문 방식이 조사마다 달라</b> 막대마다 이름 옆에 <span class="hr-qt">질문 방식 태그</span>와 기준(분모)을 붙였다. 태그를 먼저 보고 읽는다.</li>
+<li><span class="hr-qt">경험·복수 응답</span> 겪은 문제를 모두 고르는 질문. 한 사람이 여러 개를 골라 <b>더하면 100%를 넘을 수 있다.</b></li>
+<li><span class="hr-qt">불만 고객 대상</span> <span class="hr-qt">나쁜 경험자 대상</span> <span class="hr-qt">파손 경험자 대상</span> 문제를 겪은 일부에게만 물은 값. 분모가 작아 <b>전체 이사자 기준보다 크게 나온다.</b> 빗금 막대(†)로 표시했다.</li>
+<li><span class="hr-qt">동의 비율</span> 문장에 동의한 비율. 실제로 겪은 것이 아니라 <b>그렇게 느낀다</b>는 뜻이다.</li>
+<li><span class="hr-qt">하나만 선택</span> <span class="hr-qt">구성비·합 100%</span> 가장 큰 것 하나만 고르거나 전체 건수를 나눈 값. 항목들이 응답을 <b>나눠 가져 더하면 100%</b>가 된다.</li>
+<li>그래서 서로 다른 조사의 막대 길이를 직접 비교하기보다, <b>같은 문제가 여러 조사에서 반복되는지</b>를 보는 용도로 읽는다.</li>
+</ul></div>
+<div class="hr-legend"><span><i class="hr-sw hr-sw-solid"></i>전체 응답자 기준</span><span><i class="hr-sw hr-sw-hatch"></i>하위집단 기준 (†)</span><span>막대 색 = 조사 출처</span></div>
+
+<article class="hr-card">
+<h3>2-1. 물품 파손·분실 — 가장 반복되는 1순위 문제</h3>
+<p>업체를 다시 쓰지 않겠다는 고객의 <b><span data-draw="num" data-source="tohs" data-field="pct" data-where="key=damage">—</span>%</b>가 파손을 이유로 꼽았고(This Old House), 일반 이용자 기준으로도 <b><span data-draw="num" data-source="ca2024" data-field="pct" data-where="key=damage">—</span>%</b>가 파손된 물품을 발견했다(ConsumerAffairs). 영국에서도 <b><span data-draw="num" data-source="cmm2025" data-field="pct" data-where="key=damage">—</span>%</b>가 이사 중 파손을 겪었다(Compare My Move).</p>
+<div class="hr-box" data-draw="damage"></div>
+<h4>파손은 '업체 탓'만이 아니다</h4>
+<p>Compare My Move 조사에서 파손을 겪은 사람의 <b><span data-draw="num" data-source="cmm2025" data-field="pct" data-where="key=pack">—</span>%</b>는 포장을 더 꼼꼼히 했어야 했다고 인정했고, <b><span data-draw="num" data-source="cmm2025" data-field="pct" data-where="key=self">—</span>%</b>는 본인이 직접 깨뜨렸다고 답했다.</p>
+<div class="hr-box" data-draw="cause"></div>
+<div class="hr-insight">→ 파손의 상당 부분은 사전 준비(포장·반출 동선·고가 가전 처리)로 줄일 여지가 있다. 파손 후에는 '이사 전 상태'를 증명할 기록이 없어 보상받기 어렵다.</div>
+</article>
+
+<article class="hr-card">
+<h3>2-2. 비용 불확실성 — 견적과 최종 청구 사이의 간극</h3>
+<p>ConsumerAffairs 응답자의 <b><span data-draw="num" data-source="ca2024" data-field="pct" data-where="key=bill">—</span>%</b>는 최종 청구액이 예상보다 높았고, 과다 청구를 당했다고 느낀 사람은 <b><span data-draw="num" data-source="ca2024" data-field="pct" data-where="key=over">—</span>%</b>였다. North American Van Lines 조사에서는 <b><span data-draw="num" data-source="navl2026" data-field="pct" data-where="key=fees">—</span>%</b>가 사전에 듣지 못한 수수료를 추가로 냈다.</p>
+<div class="hr-box" data-draw="cost"></div>
+<div class="hr-insight">→ 문제의 핵심은 '사기'보다 '예측 불가능성'이다. 짐의 양, 층수·엘리베이터, 반입 경로 같은 작업 조건이 계약 시점에 정확히 공유되지 않으면 당일 추가 비용으로 돌아온다.</div>
+</article>
+
+<article class="hr-card">
+<h3>2-3. 소통·신뢰·일정 — 문제가 생긴 뒤가 더 문제</h3>
+<p>재이용을 거부한 고객의 <b><span data-draw="num" data-source="tohs" data-field="pct" data-where="key=comm">—</span>%</b>가 고객 서비스·소통 부족을 꼽았고, 나쁜 경험을 한 사람의 <b><span data-draw="num" data-source="talker2025" data-field="pct" data-where="key=again">—</span>%</b>는 업체를 다시 쓰기 망설인다고 답했다. North American Van Lines 조사에서도 예약 후 연락 두절, 설명 없는 배송 지연, 파손 책임을 인정하지 않는 업체가 함께 지적됐다.</p>
+<div class="hr-box" data-draw="comm"></div>
+<div class="hr-insight">→ 고객은 이사 진행 상황과 책임 소재를 한눈에 볼 수 없다. 정보 비대칭이 파손·비용 문제를 분쟁으로 키운다.</div>
+</article>
+
+<article class="hr-card">
+<h3>2-4. 공간·입주 준비 — 새 집과 짐이 맞지 않는다</h3>
+<p>미국 DrSofa 조사에서 응답자의 <b><span data-draw="num" data-source="drsofa" data-field="pct" data-where="key=too_big">—</span>%</b>는 이사 당일 가구가 새 집 통로·문보다 커서 반입이 막힌 적이 있었고, <b><span data-draw="num" data-source="drsofa" data-field="pct" data-where="key=disassemble">—</span>%</b>는 들이기 위해 가구를 분해해야 했다. 영국 Happy Beds 조사에서도 <b><span data-draw="num" data-source="happybeds" data-field="pct" data-where="key=door">—</span>%</b>가 새 집 문을 통과하지 못하는 가구를 샀고, <b><span data-draw="num" data-source="happybeds" data-field="pct" data-where="key=prev">—</span>%</b>는 도착했을 때 이전 거주자가 아직 다 나가지 않았다. 나라도 시기도 다른 두 조사에서 같은 문제가 나온다.</p>
+<h4>최신 자료(2025~2026)에서도 그대로다</h4>
+<p>2025년 10월 영국 전국 대표 표본 1,500명을 조사한 Fixtuur에 따르면, 최근 온라인으로 가구를 산 사람의 <b><span data-draw="num" data-source="fixtuur2025" data-field="pct" data-where="key=wrong_size">—</span>%</b>가 공간에 맞지 않는 크기의 가구를 산 적이 있고, <b><span data-draw="num" data-source="fixtuur2025" data-field="pct" data-where="key=door">—</span>%</b>는 주문한 가구가 문을 통과하지 못하거나 계단으로 올라가지 못한 적이 있었다. 집이 좁은 런던 응답자에서는 <b><span data-draw="num" data-source="fixtuur_london" data-field="pct" data-where="key=access">—</span>%</b>가 좁은 문·복도·엘리베이터·계단 때문에 반품까지 했다. 2015·2019년 조사에서 보인 '반입 실패'가 최신 자료에서도 반복된다.</p>
+<div class="hr-box" data-draw="space"></div>
+<h4>입주한 뒤에도 끝나지 않는다</h4>
+<p>SelfStorage.com 조사에서 <b><span data-draw="num" data-source="selfstorage" data-field="pct" data-where="key=six">—</span>%</b>는 짐을 풀고 정착하는 데 6개월 이상, <b><span data-draw="num" data-source="selfstorage" data-field="pct" data-where="key=few">—</span>%</b>는 몇 달이 걸렸다. <b><span data-draw="num" data-source="selfstorage" data-field="pct" data-where="key=overwhelmed">—</span>%</b>는 이사에서 가장 힘든 점으로 '압도감'을 꼽았다.</p>
+<div class="hr-box" data-draw="settle"></div>
+<div class="hr-insight">→ 반입 실패와 긴 정착 기간은 이사업체 서비스 바깥에서 생기는 문제다. <b>새 집에 무엇이 어디에, 어떤 경로로 들어갈지</b>를 미리 정리하는 일은 이사업체도 판매처도 맡고 있지 않다.</div>
+</article>
+</section>
+
+<section id="s3" class="hr-sec">
+<h2>3. 문제의 출발점 — 이사 전에 알아야 할 정보가 정리되어 있지 않다</h2>
+<p class="hr-kicker">"이건 이사업체가 풀 문제 아닌가?"에 대한 답</p>
+<article class="hr-card">
+<h3>3-1. 파손·비용·반입 실패는 같은 지점에서 시작된다</h3>
+<p>가구를 살 때 치수를 항상 확인하는 사람은 <b><span data-draw="num" data-source="drsofa" data-field="pct" data-where="key=measure">—</span>%</b>뿐이고(DrSofa), 짐 정리를 단계별 계획대로 한 사람은 <b><span data-draw="num" data-source="selfstorage" data-field="pct" data-where="key=plan">—</span>%</b>에 그쳤다(SelfStorage.com). 파손을 겪은 사람의 <b><span data-draw="num" data-source="cmm2025" data-field="pct" data-where="key=pack">—</span>%</b>는 포장을 더 꼼꼼히 했어야 했다고 인정했고(Compare My Move), 2025년 미국 조사에서도 <b>약 <span data-draw="num" data-source="duck2025" data-field="pct" data-where="key=supplies">—</span>%</b>가 부실한 포장재 때문에 이사 중 사고를 겪었다(Duck 브랜드). 고객도 이 정보가 필요하다는 것을 안다. 온라인 가구 쇼핑객은 '들어갈지' 판단하는 데 적힌 치수(<b><span data-draw="num" data-source="baymard" data-field="pct" data-where="key=dims">—</span>%</b>)를 가장 필수적인 정보로 꼽았다(Baymard).</p>
+<div class="hr-box" data-draw="root"></div>
+<p>국내 자료도 같은 방향이다. 한국소비자원은 소규모 이사에서 방문 견적 없이 전화·온라인으로 계약해 짐의 양과 작업 조건이 정확히 확인되지 않는 것이 분쟁을 키운다고 지적했다. 추가 비용 요구(<b><span data-draw="num" data-source="kca_small" data-field="pct" data-where="key=extra">—</span>%</b>)도 대부분 이사 당일 차량·인력·사다리차를 이유로 했다.</p>
+<table class="hr-tbl hr-map">
+<thead><tr><th>미리 정리됐어야 할 정보</th><th>없으면 생기는 문제</th><th>관련 섹션</th></tr></thead>
+<tbody>
+<tr><td>짐의 양과 크기</td><td>당일 차량·인력 추가, 견적과 다른 최종 청구</td><td>2-2, 4</td></tr>
+<tr><td>반입 경로 (현관·방문·계단·엘리베이터 치수)</td><td>반입 실패, 가구 분해, 벽·문틀 손상</td><td>2-4</td></tr>
+<tr><td>새 집 공간 치수와 배치</td><td>가구·가전이 자리에 맞지 않음, 재배치·반품</td><td>2-4, 5</td></tr>
+<tr><td>물건의 원래 상태</td><td>파손이 생겨도 입증하지 못해 보상받지 못함</td><td>2-1, 4</td></tr>
+</tbody></table>
+</article>
+
+<article class="hr-card">
+<h3>3-2. 고객은 자신하지만 검증하지 않는다</h3>
+<p>North American Van Lines 조사에서 <b><span data-draw="num" data-source="navl2026" data-field="pct" data-where="key=confident">—</span>%</b>는 사기 업체를 가려낼 수 있다고 자신했지만, 면허·보험을 실제로 확인한 사람은 <b><span data-draw="num" data-source="navl2026" data-field="pct" data-where="key=license">—</span>%</b>였고 <b><span data-draw="num" data-source="navl2026" data-field="pct" data-where="key=first">—</span>%</b>는 처음 찾은 업체와 바로 계약했다. 한편 같은 조사에서 <b><span data-draw="num" data-source="navl2026" data-field="pct" data-where="key=any">—</span>%</b>는 최근 이사에서 문제를 겪었다.</p>
+<div class="hr-box" data-draw="why"></div>
+<div class="hr-insight">→ 이사는 드물게 하는 일이라 고객이 무엇을 확인해야 하는지 모른다. HomeReady는 이사업체를 대신하는 서비스가 아니라, 이사 전 고객의 정보(도면·짐·상태)를 정리해 <b>고객·이사업체·판매처가 같은 정보를 보고 움직이게 만드는 역할</b>로 위치를 잡을 수 있다.</div>
+</article>
+</section>
+
+<section id="s4" class="hr-sec">
+<h2>4. LG 주요 시장에서도 같은 문제가 나타나는가 — 한국·아시아</h2>
+<h3 class="hr-subh">4-1. 한국 (LG 매출 1위)</h3>
+<p>국내 이사서비스 피해구제 신청은 <b><span data-draw="num" data-source="kca_trend" data-field="cases" data-where="year=2023">—</span>건</b>(2023)에서 <b><span data-draw="num" data-source="kca_trend" data-field="cases" data-where="year=2025">—</span>건</b>(2025)으로 늘었다. 포장이사 피해의 <b><span data-draw="num" data-source="kca_pack" data-field="pct" data-where="key=damage">—</span>%</b>가 화물 훼손·파손이었고, 당사자 합의로 해결된 비율은 <b><span data-draw="num" data-source="kca_pack" data-field="pct" data-where="key=agree">—</span>%</b>에 그쳤다. 1인 가구가 많이 쓰는 소규모 이사 피해자의 <b><span data-draw="num" data-source="kca_small" data-field="pct" data-where="key=young">—</span>%</b>는 20~30대였다.</p>
+<div class="hr-grid3">
+<div class="hr-card"><h4>피해구제 신청 건수</h4><div class="hr-box" data-draw="krtrend"></div></div>
+<div class="hr-card"><h4>포장이사 피해 사유 (2021~2023)</h4><div class="hr-box" data-draw="krpack"></div></div>
+<div class="hr-card"><h4>소규모 이사 피해 유형 (2025)</h4><div class="hr-box" data-draw="krsmall"></div></div>
+</div>
+<h4>최근 변화 — 반입 비용이 고객에게 넘어가기 시작했다</h4>
+<p>삼성전자는 2026년 10월 1일 주문분부터 냉장고·세탁기·건조기·TV 배송·설치 때 사다리차·스카이차 같은 특수장비 비용을 소비자에게 따로 받기 시작했다. 같은 시점 LG전자는 사다리차 비용을 무료로 지원하고 있다(SBS Biz 보도). 반입 조건(층수·엘리베이터·통로 폭)이 곧 고객이 내는 비용이 되는 흐름이라, <b>반입 조건을 미리 확인해 주는 서비스의 가치가 국내에서도 커지고 있다.</b></p>
+<h4>고객이 느끼는 부담 — 엠브레인 트렌드모니터</h4>
+<p>이사 경험자 1,000명 조사에서 <b><span data-draw="num" data-source="embrain2019" data-field="pct" data-where="key=complex">—</span>%</b>가 '이사 준비 과정이 복잡하고 어렵다'에, <b><span data-draw="num" data-source="embrain2019" data-field="pct" data-where="key=burden">—</span>%</b>가 '이사할 때마다 신체·정신적 부담이 크다'에 동의했다. 이 차트의 수치는 다른 차트의 '겪은 비율'과 달리 각 문장에 대한 <b>동의 비율</b>이다. 2019년 조사라 오래됐지만, 준비 과정 자체가 어렵다는 응답은 3장의 '이사 전 정보가 정리되어 있지 않다'와 같은 방향이다.</p>
+<div class="hr-box" data-draw="embrain"></div>
+<p class="hr-note">해외 설문은 '고객이 겪은 문제'를, 소비자원 자료는 '공식 피해구제로 접수된 분쟁'을 센 것이라 성격이 다르다. 시장 구조가 달라도 파손 → 비용 → 계약·소통 순서가 같다는 점이 해외 자료를 근거로 쓸 수 있는 이유다. 단, 공간·입주 문제를 다룬 국내 정량 자료는 아직 없어 커뮤니티 데이터로 보강이 필요하다.</p>
+<h3 class="hr-subh">4-2. 아시아 (LG 매출 3위) — 인도·동남아</h3>
+<p>인도 델리 세입자 473명 설문에서 <b><span data-draw="num" data-source="boxnmove2026" data-field="pct" data-where="key=delay">—</span>% 이상</b>이 이사업체를 고를 때 가장 큰 걱정으로 지연·늦은 도착을, <b><span data-draw="num" data-source="boxnmove2026" data-field="pct" data-where="key=damage">—</span>%</b>가 가구·가전 파손을 꼽았다. 이 두 항목은 '가장 큰 걱정 하나'를 고르는 질문이라, 다른 차트와 달리 항목끼리 응답을 나눠 갖는다.</p>
+<div class="hr-box" data-draw="india"></div>
+<div class="hr-insight">→ 인도에서도 지연·파손이 가장 큰 걱정으로 나타나 미주·유럽·한국과 같은 방향이다. 다만 이사업체가 메신저 그룹에서 모은 자발적 응답이라 근거로서는 약하다. LG가 구독 사업을 넓히고 있는 동남아(말레이시아·태국·대만·싱가포르)는 공개된 정량 조사가 없어, <b>현지 커뮤니티 데이터 수집이나 자체 설문이 필요한 공백</b>이다.</div>
+</section>
+
+<section id="s5" class="hr-sec">
+<h2>5. 판매사 관점 — LG가 이사·입주 문제에 들어가는 이유</h2>
+<article class="hr-card">
+<h3>배송·반입 실패는 고객 이탈로 이어진다</h3>
+<p>Package.ai 조사에서 소비자의 <b><span data-draw="num" data-source="packageai" data-field="pct" data-where="key=abandon">—</span>%</b>는 대형 제품 배송이 실패하면 그 판매처를 떠날 의향이 있다고 답했다. 국내에서도 2025년 온라인 가구 배송 피해구제 중 배송 지연·미배송이 <b><span data-draw="num" data-source="kca_furn" data-field="pct" data-where="key=delay">—</span>%</b>, 과다 위약금·반품비가 <b><span data-draw="num" data-source="kca_furn" data-field="pct" data-where="key=penalty">—</span>%</b>, 배송 중 파손이 <b><span data-draw="num" data-source="kca_furn" data-field="pct" data-where="key=damage">—</span>%</b>였다.</p>
+<div class="hr-box" data-draw="seller"></div>
+<div class="hr-insight">→ 이사와 함께 대형 가전·가구를 새로 들이는 시점은 판매사에게 고객 경험이 가장 쉽게 무너지는 순간이다. LG가 이 시점의 불확실성을 함께 줄여주면 반입 실패·반품 같은 판매 손실을 줄이고, 이사 전부터 고객 접점을 확보할 수 있다.</div>
+</article>
+</section>
+
+<section id="s6" class="hr-sec">
+<h2>6. 그래서 HomeReady가 다뤄야 할 문제</h2>
+<table class="hr-tbl hr-map">
+<thead><tr><th>문제 유형</th><th>근거</th><th>고객이 겪는 장면</th><th>HomeReady 대응 방향(안)</th></tr></thead>
+<tbody>
+<tr><td>물품 파손·분실</td><td>2-1, 3-1, 4</td><td>깨진 가전·가구를 발견해도 이사 전 상태를 증명하지 못해 보상을 못 받는다</td><td>이사 전 주요 가전·가구의 사진·상태 기록, 고가 품목 포장·운반 체크리스트</td></tr>
+<tr><td>비용 불확실성</td><td>2-2, 3-1, 4</td><td>당일 사다리차·인력·수수료가 붙어 청구액이 견적을 넘는다</td><td>도면·짐 목록으로 작업 조건(층수·반입 경로·짐 양)을 미리 정리해 견적 정확도를 높임</td></tr>
+<tr><td>소통·신뢰 부족</td><td>2-3, 3-2</td><td>예약 후 연락이 끊기고, 지연 이유를 모르고, 업체를 검증하지 않고 계약한다</td><td>일정·담당자·진행 상황을 한 화면에서 관리, 업체 확인 항목(허가·보험) 안내</td></tr>
+<tr><td>공간·입주 준비</td><td>2-4, 3-1, 5</td><td>가구·가전이 문·계단을 통과하지 못하고, 입주 후 정착에 몇 달이 걸린다</td><td>도면 기반 배치와 반입 경로 확인, 가전 설치 조건 검증, 입주 전후 할 일 타임라인</td></tr>
+</tbody></table>
+</section>
+
+<section id="s7" class="hr-sec">
+<h2>7. 시사점 — 이미 있는 서비스들과 달라야 한다</h2>
+<p>위의 문제 중 일부는 이미 다른 서비스가 다루고 있다. 이사 플랫폼은 업체 매칭·견적 비교·보상을, 오늘의집은 주소로 도면을 불러와 가구를 배치하는 3D 인테리어를, 삼성전자는 공간 AI로 만든 3D 도면 위에서 가전을 관리하는 스마트싱스 맵뷰를 제공한다. LG도 이전설치(베스트 케어), 구독 고객 무상 철거·재설치, 가전·가구 패키지, 씽큐 온보딩을 각각 운영한다. 따라서 <b>"도면 기반 홈 세팅" 자체는 차별점이 될 수 없다.</b></p>
+<table class="hr-tbl hr-cov">
+<thead><tr><th>서비스</th><th>짐·공간 정보 정리<small>이사 전</small></th><th>반입 경로·설치 조건 확인<small>이사 전→당일</small></th><th>업체 견적·보상<small>당일</small></th><th>가전 설치·이전<small>당일</small></th><th>입주 후 관리<small>이후</small></th><th>여정 전체 연결</th></tr></thead>
+<tbody>
+<tr><td>이사 플랫폼<small>짐싸 · 다이사 등</small></td><td>◐ 짐 정보·사진 견적</td><td class="hr-n">–</td><td class="hr-y">●</td><td class="hr-n">–</td><td>◐ 입주청소·인터넷</td><td class="hr-n">–</td></tr>
+<tr><td>오늘의집<small>3D 인테리어 · 컨시어지</small></td><td class="hr-y">● 도면 불러와 배치</td><td class="hr-n">–</td><td>◐</td><td class="hr-n">–</td><td class="hr-n">–</td><td>◐ 구매 중심</td></tr>
+<tr><td>삼성전자<small>스마트싱스 맵뷰</small></td><td>◐ 3D 도면 자동 생성</td><td class="hr-n">–</td><td class="hr-n">–</td><td class="hr-n">–</td><td class="hr-y">● 기기 관리</td><td class="hr-n">–</td></tr>
+<tr><td>LG 기존 서비스<small>베스트 케어 · 구독 · 패키지 · 씽큐</small></td><td class="hr-n">–</td><td class="hr-n">–</td><td class="hr-n">–</td><td class="hr-y">● 이전설치·재설치</td><td class="hr-y">● 씽큐</td><td>◐ 서비스별로 따로 신청</td></tr>
+<tr class="hr-target"><td>HomeReady 목표</td><td>●</td><td>● 핵심 차별점</td><td>◐ 플랫폼과 연계</td><td>●</td><td>●</td><td>● 핵심 차별점</td></tr>
+</tbody></table>
+<p class="hr-note">● 제공 · ◐ 일부 제공 · – 확인되지 않음. 각 서비스의 공개 자료(앱 소개·보도자료)를 기준으로 정리한 판단이며, 발표 전 직접 사용해 보고 팀에서 검증해야 한다.</p>
+
+<div class="hr-grid2">
+<div class="hr-card hr-imp"><h3><b class="hr-num">1</b>배치를 넘어 '들어가는가·설치되는가'를 판정해야 한다</h3><p>오늘의집과 삼성은 이미 도면 위에 물건을 놓아 보게 해준다. 그러나 2-4에서 본 문제는 '어디에 둘지'가 아니라 '현관·계단·엘리베이터를 통과해 들어오는가'였다. 배치 시뮬레이션이 아니라 <b>반입 경로와 설치 조건의 사전 검증</b>이 빈자리다.</p></div>
+<div class="hr-card hr-imp"><h3><b class="hr-num">2</b>LG만 가진 데이터를 무기로 써야 한다</h3><p>일반 3D 가구 모델과 달리 LG는 자사 가전의 정확한 규격과 설치 조건(방열 공간·문 열림 폭·전원·배수 위치), 그리고 설치 기사가 현장에서 마주친 반입 불가 사례를 가지고 있다. 이 데이터로 <b>"이 냉장고가 이 집에 들어가고 제대로 설치되는가"</b>를 답할 수 있는 것은 제조사뿐이다.</p></div>
+<div class="hr-card hr-imp"><h3><b class="hr-num">3</b>흩어진 서비스를 이사 일정 하나로 묶어야 한다</h3><p>LG는 이미 이전설치, 구독 고객 재설치, 가전·가구 패키지, 씽큐 온보딩을 갖고 있지만 고객은 각각 따로 찾아 신청해야 한다. 경쟁 서비스도 여정의 한 구간만 맡는다. <b>이사 전 정보 정리 → 구매 → 반입·설치 → 씽큐 등록을 이사 날짜 기준으로 이어주는 것</b>이 두 번째 빈자리다.</p></div>
+<div class="hr-card hr-imp"><h3><b class="hr-num">4</b>이사 플랫폼과는 경쟁보다 연결을 택해야 한다</h3><p>업체 매칭·견적 비교·보상은 짐싸·다이사 같은 플랫폼이 이미 잘하는 영역이다. HomeReady가 정리한 짐 목록·도면·반입 조건을 견적 요청에 넘겨주면 2-2의 '견적과 다른 청구' 문제를 줄일 수 있다. 직접 업체를 중개하기보다 <b>정보를 공급하는 연결자</b>가 되는 편이 현실적이다.</p></div>
+<div class="hr-card hr-imp"><h3><b class="hr-num">5</b>반입 비용이 새로운 경쟁 포인트가 됐다</h3><p>삼성전자가 2026년 10월부터 사다리차 등 특수장비 비용을 소비자에게 받기 시작한 반면 LG는 아직 무료로 지원한다. 고객 입장에서는 '이 집에 들이는 데 얼마가 더 드는가'가 구매 판단 요소가 됐다. HomeReady가 <b>이사 전에 반입 조건과 필요한 장비를 미리 알려주면</b>, LG의 무상 지원 정책과 묶어 "LG는 들어오는 것까지 책임진다"는 메시지로 차별화할 수 있다.</p></div>
+<div class="hr-card hr-imp"><h3><b class="hr-num">6</b>'입주 전' 단계를 먼저 선점해야 한다</h3><p>삼성 맵뷰는 입주 후 기기 관리에 초점이 맞춰져 있고, 오늘의집은 구매·인테리어가 중심이다. 이사를 준비하는 시점의 고객을 먼저 만나는 서비스는 아직 비어 있다. 단, 삼성은 이미 공간 AI로 도면을 자동 생성하는 기술을 갖고 있어 <b>빠르게 따라올 수 있다는 점을 전제로 속도와 데이터 우위를 확보</b>해야 한다.</p></div>
+</div>
+
+<div class="hr-final"><b>결론.</b> 고객이 겪는 문제는 파손·비용·소통·공간으로 나뉘지만, 모두 '이사 전에 정리되지 않은 정보'에서 시작되고, 지금의 서비스들은 이 여정을 조각으로만 다룬다. HomeReady의 차별점은 도면 위에 물건을 놓아 보는 것이 아니라, <b>LG 제품 데이터로 '들어가는가·설치되는가'를 미리 답하고, 이사 전부터 입주 후까지를 하나의 일정으로 이어주는 것</b>이어야 한다.</div>
+</section>
+
+<section id="s8" class="hr-sec">
+<h2>부록. 조사 출처 개요</h2>
+<table class="hr-tbl hr-src-tbl"><thead><tr><th>조사</th><th>기관</th><th>시기</th><th>표본 (명·건)</th><th>대상</th><th>지역</th></tr></thead><tbody data-draw="surveys"></tbody></table>
+<p class="hr-note">해석 시 유의점: North American Van Lines·Safeway Moving·Compare My Move·Happy Beds·DrSofa·SelfStorage.com·Package.ai 조사는 이사·가구·보관 관련 기업이 의뢰하거나 직접 낸 조사다. This Old House는 표본 수와 조사 시기를 공개하지 않았다. DrSofa 조사는 2015년 보도로 오래된 자료여서 최신 자료(Happy Beds·SelfStorage.com)와 함께 볼 때 의미가 있다. Happy Beds의 일부 값은 기사 속 '3명 중 1명' 같은 표현을 비율로 환산했다. 7장의 경쟁 서비스 비교는 수치가 아닌 공개 자료 기반 정성 판단이다. Fixtuur(3D·AR 도구 판매사)와 Duck 브랜드(포장재 업체) 조사도 관련 기업이 의뢰한 것이다. 엠브레인 조사는 2019년 자료이고, BoxnMove 설문은 인도 이사업체가 자발적 응답을 모은 것이라 표본 대표성이 낮다.</p>
+<table class="hr-tbl hr-links"><thead><tr><th>출처</th><th>원문 링크</th></tr></thead><tbody data-draw="links"></tbody></table>
+<p class="hr-note">자료 기준일: 2026년 11월 23일</p>
+</section>
+</div>
+<script>
+window.DATA={"tohs": [{"key": "damage", "theme": "파손·분실", "item": "가구·물품 파손", "pct": "62", "base": "재이용 의사 없는 응답자", "scope": "하위집단", "approx": "N"}, {"key": "comm", "theme": "소통·신뢰", "item": "고객 서비스·소통 부족", "pct": "53", "base": "재이용 의사 없는 응답자", "scope": "하위집단", "approx": "N"}, {"key": "over", "theme": "비용·과다청구", "item": "과다 청구", "pct": "39", "base": "재이용 의사 없는 응답자", "scope": "하위집단", "approx": "N"}], "ca2024": [{"key": "damage", "theme": "파손·분실", "item": "파손·손상된 물품 발견", "pct": "36", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "delay", "theme": "일정·지연", "item": "배송 지연", "pct": "24", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "rude", "theme": "소통·신뢰", "item": "업체의 무례함·비전문성", "pct": "19", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "over", "theme": "비용·과다청구", "item": "과다 청구를 당했다고 느낌", "pct": "25", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "bill", "theme": "비용·과다청구", "item": "최종 청구액이 예상보다 높음", "pct": "73", "base": "전체 응답자", "scope": "전체", "approx": "N"}], "navl2026": [{"key": "any", "theme": "전체", "item": "최근 이사에서 문제를 1건 이상 경험", "pct": "45.2", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "fees", "theme": "비용·과다청구", "item": "사전 고지 없던 수수료 추가", "pct": "20.6", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "quote", "theme": "비용·과다청구", "item": "최종 청구액이 견적보다 크게 높음", "pct": "19.6", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "confident", "theme": "업체 선택", "item": "사기 업체를 가려낼 수 있다고 자신", "pct": "81.4", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "license", "theme": "업체 선택", "item": "면허·보험·공식 기록을 확인", "pct": "27.6", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "first", "theme": "업체 선택", "item": "처음 찾은 업체와 바로 계약", "pct": "21", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "noresearch", "theme": "업체 선택", "item": "사전 조사를 거의 하지 않음", "pct": "20.6", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "compare3", "theme": "업체 선택", "item": "3곳 이상 비교", "pct": "17.2", "base": "전체 응답자", "scope": "전체", "approx": "N"}], "talker2025": [{"key": "poor", "theme": "전체", "item": "전문 이사업체 이용 경험이 나빴음", "pct": "14", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "damage", "theme": "파손·분실", "item": "물품 파손", "pct": "49", "base": "나쁜 경험을 한 응답자", "scope": "하위집단", "approx": "N"}, {"key": "lost", "theme": "파손·분실", "item": "물품 분실·도난", "pct": "35", "base": "나쁜 경험을 한 응답자", "scope": "하위집단", "approx": "N"}, {"key": "over", "theme": "비용·과다청구", "item": "과다 청구", "pct": "35", "base": "나쁜 경험을 한 응답자", "scope": "하위집단", "approx": "N"}, {"key": "again", "theme": "결과", "item": "업체를 다시 쓰기 망설여짐", "pct": "69", "base": "나쁜 경험을 한 응답자", "scope": "하위집단", "approx": "N"}, {"key": "w_damage", "theme": "우려", "item": "파손이 걱정됨", "pct": "45", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "w_over", "theme": "우려", "item": "과다 청구가 걱정됨", "pct": "44", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "w_theft", "theme": "우려", "item": "도난이 걱정됨", "pct": "36", "base": "전체 응답자", "scope": "전체", "approx": "N"}], "happybeds": [{"key": "fail", "theme": "전체", "item": "이사 당일 '실패'를 겪음", "pct": "50", "base": "전체 응답자", "scope": "전체", "approx": "Y"}, {"key": "broken", "theme": "파손·분실", "item": "운송 중 가구 파손", "pct": "33", "base": "전체 응답자", "scope": "전체", "approx": "Y"}, {"key": "door", "theme": "공간·입주 준비", "item": "산 가구가 문을 통과하지 못함", "pct": "31", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "box", "theme": "파손·분실", "item": "박스가 터져 내용물이 쏟아짐", "pct": "25", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "prev", "theme": "공간·입주 준비", "item": "이전 거주자가 아직 다 나가지 않음", "pct": "24", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "keys", "theme": "기타", "item": "새 집 열쇠를 도착 전에 분실", "pct": "10", "base": "전체 응답자", "scope": "전체", "approx": "N"}], "cmm2025": [{"key": "damage", "theme": "파손·분실", "item": "이사 중 물품 파손 경험", "pct": "48", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "pack", "theme": "파손 원인", "item": "포장을 더 꼼꼼히 했어야 했다고 인정", "pct": "37", "base": "파손 경험자", "scope": "하위집단", "approx": "N"}, {"key": "self", "theme": "파손 원인", "item": "본인이 직접 파손", "pct": "33", "base": "파손 경험자", "scope": "하위집단", "approx": "N"}, {"key": "five", "theme": "파손·분실", "item": "5개 이상 파손", "pct": "6", "base": "전체 응답자", "scope": "전체", "approx": "N"}], "drsofa": [{"key": "too_big", "theme": "공간·입주 준비", "item": "이사 당일 가구가 통로·문보다 커서 반입이 막힘", "pct": "63", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "disassemble", "theme": "공간·입주 준비", "item": "들이기 위해 가구를 분해해야 했음", "pct": "62", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "measure", "theme": "사전 정보", "item": "가구를 살 때 치수를 항상 확인함", "pct": "35", "base": "전체 응답자", "scope": "전체", "approx": "N"}], "selfstorage": [{"key": "six", "theme": "공간·입주 준비", "item": "짐 정리·정착에 6개월 이상 걸림", "pct": "18", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "few", "theme": "공간·입주 준비", "item": "짐 정리·정착에 몇 달 걸림", "pct": "31", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "overwhelmed", "theme": "입주 후", "item": "이사에서 가장 힘든 점으로 '압도감'을 꼽음", "pct": "32", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "plan", "theme": "사전 정보", "item": "단계별 정리 계획을 세워 따름", "pct": "11", "base": "전체 응답자", "scope": "전체", "approx": "N"}, {"key": "noplan", "theme": "사전 정보", "item": "계획 없이 그때그때 짐을 풂", "pct": "58", "base": "전체 응답자", "scope": "전체", "approx": "N"}], "fixtuur2025": [{"key": "wrong_size", "theme": "공간·입주 준비", "item": "온라인으로 산 가구가 공간에 맞지 않는 크기였던 적 있음", "pct": "60", "base": "최근 온라인 가구 구매자 1500명", "scope": "전체", "approx": "N"}, {"key": "door", "theme": "공간·입주 준비", "item": "주문한 가구가 문을 통과하지 못하거나 계단으로 올라가지 못한 적 있음", "pct": "49", "base": "최근 온라인 가구 구매자 1500명", "scope": "전체", "approx": "N"}, {"key": "returned", "theme": "반품", "item": "최근 2년 안에 대형 가구(소파·침대·식탁)를 반품함", "pct": "23", "base": "최근 온라인 가구 구매자 1500명", "scope": "전체", "approx": "N"}], "kca_pack": [{"key": "damage", "theme": "파손·분실", "item": "화물 훼손·파손", "pct": "69.9", "base": "피해구제 접수 1493건", "scope": "전체", "approx": "N", "cases": "1044"}, {"key": "contract", "theme": "계약·이행", "item": "계약 위반", "pct": "10.2", "base": "피해구제 접수 1493건", "scope": "전체", "approx": "N", "cases": "152"}, {"key": "lost", "theme": "파손·분실", "item": "분실", "pct": "6.8", "base": "피해구제 접수 1493건", "scope": "전체", "approx": "N", "cases": "101"}, {"key": "fee", "theme": "비용·과다청구", "item": "부당 요금", "pct": "3.5", "base": "피해구제 접수 1493건", "scope": "전체", "approx": "N", "cases": "53"}, {"key": "cancel", "theme": "계약·이행", "item": "해약 관련", "pct": "2.3", "base": "피해구제 접수 1493건", "scope": "전체", "approx": "N", "cases": "34"}, {"key": "agree", "theme": "처리 결과", "item": "당사자 합의로 해결된 비율", "pct": "37.7", "base": "피해구제 접수 1493건", "scope": "전체", "approx": "N", "cases": "563"}], "kca_small": [{"key": "damage", "theme": "파손·분실", "item": "물품 파손·분실", "pct": "47.7", "base": "소규모 이사 피해구제 241건", "scope": "전체", "approx": "N"}, {"key": "extra", "theme": "비용·과다청구", "item": "추가 비용 요구", "pct": "24.9", "base": "소규모 이사 피해구제 241건", "scope": "전체", "approx": "N"}, {"key": "refuse", "theme": "계약·이행", "item": "이사 거부·계약 불이행", "pct": "13.9", "base": "소규모 이사 피해구제 241건", "scope": "전체", "approx": "N"}, {"key": "penalty", "theme": "비용·과다청구", "item": "과도한 위약금 요구", "pct": "9.6", "base": "소규모 이사 피해구제 241건", "scope": "전체", "approx": "N"}, {"key": "young", "theme": "피해자", "item": "20~30대 비중", "pct": "65.1", "base": "소규모 이사 피해구제 241건", "scope": "전체", "approx": "N"}], "packageai": [{"key": "abandon", "theme": "판매사 영향", "item": "대형 제품 배송이 실패하면 그 판매처를 떠날 의향", "pct": "77", "base": "전체 응답자", "scope": "전체", "approx": "N"}], "baymard": [{"key": "dims", "theme": "사전 정보", "item": "'들어갈지' 판단에 적힌 치수가 가장 필수적", "pct": "49", "base": "온라인 가구·인테리어 쇼핑객", "scope": "전체", "approx": "N"}, {"key": "dimimg", "theme": "사전 정보", "item": "'들어갈지' 판단에 치수 표시 이미지가 가장 필수적", "pct": "42", "base": "온라인 가구·인테리어 쇼핑객", "scope": "전체", "approx": "N"}], "kca_furn": [{"key": "delay", "theme": "일정·지연", "item": "배송 지연·미배송", "pct": "26.4", "base": "온라인 가구 배송 피해구제 239건", "scope": "전체", "approx": "N"}, {"key": "penalty", "theme": "비용·과다청구", "item": "과다 위약금·반품비 청구", "pct": "22.2", "base": "온라인 가구 배송 피해구제 239건", "scope": "전체", "approx": "N"}, {"key": "damage", "theme": "파손·분실", "item": "배송 중 파손", "pct": "20.1", "base": "온라인 가구 배송 피해구제 239건", "scope": "전체", "approx": "N"}], "embrain2019": [{"key": "stay", "theme": "부담·인식", "item": "'웬만하면 한 곳에 오래 살고 싶다'에 동의", "pct": "85.8", "base": "이사 경험자 전체", "scope": "전체", "approx": "N"}, {"key": "complex", "theme": "사전 정보", "item": "'이사 준비 과정이 복잡하고 어렵다'에 동의", "pct": "80.9", "base": "이사 경험자 전체", "scope": "전체", "approx": "N"}, {"key": "burden", "theme": "부담·인식", "item": "'이사할 때마다 신체·정신적 부담이 크다'에 동의", "pct": "80.6", "base": "이사 경험자 전체", "scope": "전체", "approx": "N"}, {"key": "stress", "theme": "부담·인식", "item": "'이사는 스트레스를 주는 큰 일이다'에 동의", "pct": "73.4", "base": "이사 경험자 전체", "scope": "전체", "approx": "N"}, {"key": "pack", "theme": "이용 형태", "item": "주로 완전포장이사를 이용", "pct": "52.9", "base": "이사 경험자 전체", "scope": "전체", "approx": "N"}], "boxnmove2026": [{"key": "delay", "theme": "일정·지연", "item": "가장 큰 걱정: 지연·늦은 도착", "pct": "51", "base": "델리 세입자 응답자 473명", "scope": "전체", "approx": "Y"}, {"key": "damage", "theme": "파손·분실", "item": "가장 큰 걱정: 가구·가전 파손", "pct": "33", "base": "델리 세입자 응답자 473명", "scope": "전체", "approx": "N"}, {"key": "disrespect", "theme": "소통·신뢰", "item": "작업자의 무례·부주의를 겪었다고 응답", "pct": "11", "base": "델리 세입자 응답자 473명", "scope": "전체", "approx": "Y"}], "fixtuur_london": [{"key": "rearrange", "theme": "공간·입주 준비", "item": "가구가 맞지 않아 집 배치를 다시 바꿔야 했음", "pct": "70", "base": "런던 응답자 367명", "scope": "전체", "approx": "Y"}, {"key": "access", "theme": "공간·입주 준비", "item": "좁은 문·복도·엘리베이터·계단 때문에 반품함", "pct": "58", "base": "런던 응답자 367명", "scope": "전체", "approx": "N"}], "duck2025": [{"key": "supplies", "theme": "파손 원인", "item": "부실한 포장재 때문에 이사 중 사고를 겪음", "pct": "75", "base": "미국 성인 1000명", "scope": "전체", "approx": "Y"}, {"key": "packing", "theme": "부담·인식", "item": "짐 싸기가 이사에서 가장 짜증나는 부분", "pct": "25", "base": "미국 성인 1000명", "scope": "전체", "approx": "Y"}], "kca_trend": [{"year": "2023", "cases": "603"}, {"year": "2024", "cases": "785"}, {"year": "2025", "cases": "961"}], "surveys": [{"id": "tohs", "short": "This Old House", "org": "This Old House 자체 설문", "when": "미기재", "n": "미기재", "target": "이사업체를 다시 쓰지 않겠다는 응답자", "region": "미국"}, {"id": "ca2024", "short": "ConsumerAffairs", "org": "ConsumerAffairs (Pollfish)", "when": "2024년 3월", "n": "1000", "target": "최근 3년 내 이사업체 이용자", "region": "미국"}, {"id": "navl2026", "short": "North American Van Lines", "org": "North American Van Lines 의뢰", "when": "2026년 (8월 보도)", "n": "500", "target": "최근 2년 내 이사자", "region": "미국·캐나다"}, {"id": "talker2025", "short": "Talker Research", "org": "Safeway Moving 의뢰 / Talker Research 시행", "when": "2025년 3월", "n": "2000", "target": "일반 성인", "region": "미국"}, {"id": "happybeds", "short": "Happy Beds", "org": "Happy Beds 의뢰", "when": "2019년 보도", "n": "2000", "target": "최근 이사자", "region": "영국"}, {"id": "cmm2025", "short": "Compare My Move", "org": "Compare My Move 의뢰 / OnePoll 시행", "when": "2025년 4월", "n": "2000", "target": "일반 성인", "region": "영국"}, {"id": "drsofa", "short": "DrSofa", "org": "DrSofa.com 의뢰", "when": "2015년 12월 보도", "n": "1000", "target": "일반 성인", "region": "미국"}, {"id": "selfstorage", "short": "SelfStorage.com", "org": "SelfStorage.com 의뢰 / SurveyMonkey 시행", "when": "2025년 6월", "n": "1048", "target": "성인", "region": "미국"}, {"id": "fixtuur2025", "short": "Fixtuur", "org": "Fixtuur(3D·AR 업체) 의뢰 / 독립 조사기관 시행", "when": "2025년 10월", "n": "1500", "target": "최근 온라인 가구 구매자 (전국 대표 표본)", "region": "영국"}, {"id": "fixtuur_london", "short": "Fixtuur 런던", "org": "Fixtuur 의뢰 (위 조사의 런던 응답자)", "when": "2026년 1월 발표", "n": "367", "target": "런던 거주 온라인 가구 구매자", "region": "영국"}, {"id": "duck2025", "short": "Duck 브랜드", "org": "Duck 브랜드(포장재 업체) 자체 조사", "when": "2025년 5월", "n": "1000", "target": "미국 성인", "region": "미국"}, {"id": "kca_pack", "short": "소비자원 포장이사", "org": "한국소비자원 피해구제 접수", "when": "2021~2023년", "n": "1493", "target": "포장이사 피해구제 접수 건", "region": "한국"}, {"id": "kca_small", "short": "소비자원 소규모 이사", "org": "한국소비자원 피해구제 접수", "when": "2025년", "n": "241", "target": "계약금 100만원 이하 이사 피해구제 건", "region": "한국"}, {"id": "embrain2019", "short": "엠브레인 트렌드모니터", "org": "엠브레인 트렌드모니터 자체 조사", "when": "2019년 12월", "n": "1000", "target": "이사 경험이 있는 만 16~64세", "region": "한국"}, {"id": "boxnmove2026", "short": "BoxnMove", "org": "BoxnMove(인도 이사업체) 블로그 설문", "when": "2026년 1월", "n": "473", "target": "델리 세입자 (자발적 응답)", "region": "인도"}, {"id": "packageai", "short": "Package.ai", "org": "Package.ai 보고서", "when": "2024년 3월", "n": "1000명 이상", "target": "소비자", "region": "미기재"}, {"id": "baymard", "short": "Baymard Institute", "org": "Baymard Institute", "when": "2026년 5월 발표", "n": "1598", "target": "온라인 가구·인테리어 쇼핑객", "region": "미국"}, {"id": "kca_furn", "short": "소비자원 온라인 가구", "org": "한국소비자원 피해구제 접수", "when": "2025년", "n": "239", "target": "온라인 구매 가구 배송 피해구제 건", "region": "한국"}], "lg_region": [{"rank": "1", "region": "한국", "rev2025": "34.55", "rev2024": "34.07", "coverage": "확보", "surveys": "한국소비자원 피해구제 3종 · 엠브레인 트렌드모니터"}, {"rank": "2", "region": "미주", "rev2025": "22.92", "rev2024": "22.89", "coverage": "확보", "surveys": "ConsumerAffairs · North American Van Lines · This Old House · Talker Research · DrSofa · SelfStorage.com · Duck 브랜드 · Package.ai · Baymard"}, {"rank": "3", "region": "아시아·아프리카", "rev2025": "15.74", "rev2024": "15.44", "coverage": "일부", "surveys": "BoxnMove(인도 델리) · 동남아 구독 진출국은 공개 조사 없음"}, {"rank": "4", "region": "유럽", "rev2025": "13.77", "rev2024": "13.62", "coverage": "일부", "surveys": "Happy Beds · Compare My Move · Fixtuur (영국만)"}]};window.LINKS=[["This Old House", "https://www.thisoldhouse.com/moving/how-to-file-a-complaint-against-a-moving-company"], ["ConsumerAffairs 2024 (AOL)", "https://www.aol.com/moving-stressful-enough-many-report-204500558.html"], ["North American Van Lines 2026 (ConsumerAffairs)", "https://www.consumeraffairs.com/news/many-consumers-are-confident-they-can-spot-a-moving-scam-the-data-say-otherwise-082526.html"], ["Talker Research × Safeway Moving 2025", "https://www.thewetumpkaherald.com/more-than-a-third-secretly-hate-being-asked-to-help-someone-move/article_b966c485-a7ca-5e73-b6d8-f7dfdd20b266.html"], ["Happy Beds (Real Homes)", "https://realhomes.com/news/these-are-the-biggest-stresses-youll-face-on-moving-day"], ["Compare My Move (LBC)", "https://www.lbc.co.uk/business/7b5da1136c794ab387ecb33fcd1455d7"], ["DrSofa (Daily Mail)", "https://drsofa.com/wp-content/uploads/2024/10/Daily-Mail-article-Measure-before-you-buy.pdf"], ["SelfStorage.com", "https://selfstorage.com/blog/how-to-unpack-after-moving/"], ["Fixtuur Returniture 2025", "https://www.fixtuur.com/returniture"], ["Fixtuur 런던 (CMOtech UK)", "https://cmotech.uk/story/londoners-battle-furniture-fit-gap-in-tiny-homes"], ["Duck 브랜드 2025 (PR Newswire)", "https://www.prnewswire.com/news-releases/2025-state-of-moving-survey-unpacks-economic-realities-and-logistical-frustrations-affecting-the-relocation-process-302496214.html"], ["Baymard 2026", "https://baymard.com/research-articles/furniture-and-home-decor-quantitative-ux-insights-2026"], ["Package.ai (SupplyChainBrain)", "https://www.supplychainbrain.com/articles/39364-survey-furniture-home-delivery-service-key-to-customer-loyalty"], ["한국소비자원 포장이사 2021~2023 (경북매일)", "https://kbmaeil.com/article/202412110413641"], ["한국소비자원 소규모 이사 2025 (헤럴드경제)", "https://www.heraldk.com/article/2026042021315151980"], ["이사서비스 피해구제 추이 (서울시)", "https://news.seoul.go.kr/economy/archives/572154"], ["한국소비자원 온라인 가구 배송 2025 (경향신문)", "https://www.khan.co.kr/article/202606161513011/"], ["엠브레인 트렌드모니터 2019 (아이보스)", "https://www.i-boss.co.kr/ab-74668-1466"], ["BoxnMove 델리 설문", "https://boxnmove.com/blog/fears-about-packers-and-movers-in-delhi-2026"], ["삼성전자 사다리차 비용 유료화 (SBS Biz)", "https://biz.sbs.co.kr/amp/article/20000340381"], ["LG전자 지역별 매출 (MarketScreener)", "https://uk.marketscreener.com/quote/stock/LG-ELECTRONICS-INC-6491575/finances-segments/"], ["오늘의집 3D 인테리어", "https://ohou.se/advices/4444"], ["삼성 스마트싱스 맵뷰 (아이뉴스24)", "https://www.inews24.com/view/1699555"], ["LG 베스트 케어", "https://www.lg.co.kr/media/release/25552"], ["짐싸 앱 소개", "https://apps.apple.com/kr/app/id1203174270"]];
+const _fmt=spec=>{if(spec===',')return v=>Number(v).toLocaleString('en-US');const m=/^\.(\d)~f$/.exec(spec);const n=m?+m[1]:1;return v=>{let s=Number(v).toFixed(n);if(s.indexOf('.')>=0)s=s.replace(/0+$/,'').replace(/\.$/,'');return s;};};
+window.d3={format:_fmt,max:(a,f)=>{let m;for(const x of a){const v=f?f(x):x;if(v!=null&&(m===undefined||v>m))m=v;}return m;}};
+window.dash={colors:['#3b6fd8','#e07a3a','#3a8f5c','#d6a21e','#c94f7c','#6b5bd2','#2b9fa6','#8a6d3b','#b23a48','#5f7f3a','#9c4dcc','#d45d2b','#4a7fa8','#7a7a7a','#c27c0e'],
+data:id=>({status:'ok',data:window.DATA[id]||[]}),
+draw:(name,fn)=>{document.querySelectorAll('[data-draw="'+name+'"]').forEach(el=>fn(el));},onData:()=>{},setLink:()=>{}};
+</script><script>
+(function(){
+const ORDER=['tohs','ca2024','navl2026','talker2025','happybeds','cmm2025','drsofa','selfstorage','fixtuur2025','kca_pack','kca_small','packageai','baymard','kca_furn','embrain2019','boxnmove2026','fixtuur_london','duck2025'];
+const f1=d3.format('.1~f'),fc=d3.format(',');
+const fmt=v=>(Math.abs(v)>=1000?fc(v):f1(v));
+function color(id){const c=dash.colors;const i=ORDER.indexOf(id);return c[(i<0?0:i)%c.length];}
+function rows(id){return dash.data(id).data;}
+function names(){const m={};rows('surveys').forEach(r=>{m[r.id]=r;});return m;}
+const MULTI='경험·복수 응답',ONE='하나만 선택',COMP='구성비·합 100%';
+const QT={tohs:'불만 고객 대상',ca2024:MULTI,navl2026:{_:MULTI,confident:'인식',license:'행동',first:'행동',noresearch:'행동',compare3:'행동'},talker2025:{_:'나쁜 경험자 대상',poor:'경험',w_damage:'우려·복수 응답',w_over:'우려·복수 응답',w_theft:'우려·복수 응답'},happybeds:'경험',cmm2025:{_:'경험',pack:'파손 경험자 대상',self:'파손 경험자 대상'},drsofa:{_:'경험',measure:'행동'},selfstorage:{six:'정착 기간·'+ONE,few:'정착 기간·'+ONE,overwhelmed:'가장 큰 어려움·'+ONE,plan:'정리 방식·'+ONE,noplan:'정리 방식·'+ONE},fixtuur2025:'경험',fixtuur_london:'경험',duck2025:{supplies:'경험',packing:'가장 큰 불만·'+ONE},kca_pack:{_:COMP,agree:'처리 결과'},kca_small:{_:COMP,young:'피해자 연령 비중'},kca_furn:COMP,baymard:'필수 정보·복수 선택',packageai:'의향',embrain2019:{_:'동의 비율',pack:'이용 형태'},boxnmove2026:{_:'가장 큰 걱정·'+ONE,disrespect:'경험'}};
+function qt(id,key){const v=QT[id];if(!v)return '';if(typeof v==='string')return v;return v[key]||v._||'';}
+function items(id,pred){const nm=names();return rows(id).filter(pred).map(x=>({sid:id,label:x.item,value:+x.pct,sub:(nm[id]?nm[id].short:id),base:x.base,qt:qt(id,x.key),hollow:x.scope==='하위집단',approx:x.approx==='Y'}));}
+function bars(el,list,opt){
+  opt=opt||{};const unit=opt.unit==null?'%':opt.unit;const F=opt.fmt||fmt;
+  el.replaceChildren();const root=document.createElement('div');root.className='hr-bars';
+  const max=opt.max||(d3.max(list,d=>d.value)||1)*1.08;
+  list.forEach(d=>{
+    const c=d.color||color(d.sid);
+    const row=document.createElement('div');row.className='hr-row';
+    const lab=document.createElement('div');lab.className='hr-row-lab';
+    const chip=document.createElement('span');chip.className='hr-chip';chip.style.background=c;
+    const t=document.createElement('span');t.textContent=d.label+(d.hollow&&!d.nodag?' †':'');
+    lab.append(chip,t);
+    if(d.sub){const s=document.createElement('span');s.className='hr-row-sub';s.textContent=d.sub;lab.append(s);}
+    if(d.base){const s=document.createElement('span');s.className='hr-row-sub';s.textContent='· 기준: '+d.base;lab.append(s);}
+    if(d.qt){const q=document.createElement('span');q.className='hr-qt';q.textContent=d.qt;lab.append(q);}
+    const bar=document.createElement('div');bar.className='hr-row-bar';
+    const tr=document.createElement('div');tr.className='hr-track';
+    const fill=document.createElement('div');fill.className='hr-fill'+(d.hollow?' hr-hollow':'');fill.style.setProperty('--c',c);fill.style.width=Math.max(0.5,Math.min(100,d.value/max*100))+'%';
+    tr.append(fill);
+    const val=document.createElement('span');val.className='hr-row-val';
+    val.textContent=(d.approx?'≈':'')+F(d.value)+unit;
+    bar.append(tr,val);row.append(lab,bar);root.append(row);
+  });
+  el.append(root);
+}
+dash.draw('num',el=>{const id=el.dataset.source,f=el.dataset.field;const w=(el.dataset.where||'=').split('=');const r=rows(id).find(x=>String(x[w[0]])===w[1]);el.textContent=r?(el.dataset.fmt==='2'?d3.format('.2~f')(+r[f]):fmt(+r[f])):'—';});
+const desc=a=>a.sort((x,y)=>y.value-x.value);
+const T=t=>(r=>r.theme===t);
+const chart=(n,b,o)=>dash.draw(n,el=>bars(el,b(),o));
+chart('damage',()=>desc([].concat(items('tohs',T('파손·분실')),items('ca2024',T('파손·분실')),items('talker2025',T('파손·분실')),items('happybeds',T('파손·분실')),items('cmm2025',r=>r.key==='damage'))),{max:100});
+chart('cause',()=>items('cmm2025',r=>r.key!=='five'),{max:100});
+chart('cost',()=>desc([].concat(...['tohs','ca2024','navl2026','talker2025'].map(id=>items(id,T('비용·과다청구'))))),{max:100});
+chart('comm',()=>desc([].concat(items('tohs',T('소통·신뢰')),items('ca2024',r=>r.theme==='소통·신뢰'||r.theme==='일정·지연'),items('talker2025',r=>r.key==='again'))),{max:100});
+chart('space',()=>desc([].concat(items('drsofa',T('공간·입주 준비')),items('happybeds',T('공간·입주 준비')),items('fixtuur2025',T('공간·입주 준비')),items('fixtuur_london',()=>true))),{max:100});
+chart('settle',()=>items('selfstorage',r=>r.key==='six'||r.key==='few'||r.key==='overwhelmed'),{max:100});
+chart('root',()=>[].concat(items('drsofa',r=>r.key==='measure'),items('selfstorage',r=>r.key==='plan'||r.key==='noplan'),items('cmm2025',r=>r.key==='pack'),items('duck2025',r=>r.key==='supplies'),items('baymard',()=>true)),{max:100});
+chart('why',()=>desc(items('navl2026',r=>r.theme==='업체 선택'||r.key==='any')),{max:100});
+chart('seller',()=>[].concat(items('packageai',()=>true),items('kca_furn',()=>true)),{max:100});
+chart('krpack',()=>items('kca_pack',r=>r.key!=='agree'),{max:100});
+chart('krsmall',()=>items('kca_small',r=>r.key!=='young'),{max:100});
+chart('embrain',()=>items('embrain2019',r=>r.key!=='pack'),{max:100});
+chart('india',()=>items('boxnmove2026',()=>true),{max:100});
+chart('krtrend',()=>rows('kca_trend').map(x=>({sid:'kca_pack',label:x.year+'년',value:+x.cases})),{unit:'건'});
+chart('region',()=>rows('lg_region').map(x=>({sid:'tohs',color:dash.colors[0],label:x.rank+'위 '+x.region,sub:'조사 '+x.coverage,value:+x.rev2025,hollow:x.coverage!=='확보',nodag:true,base:'LG전자 회사 전체 매출 (2025)'})),{unit:'조 원',fmt:d3.format('.2~f')});
+dash.draw('regiontbl',el=>{rows('lg_region').forEach(r=>{const tr=el.insertRow();['rank','region','rev2025','coverage','surveys'].forEach(f=>{tr.insertCell().textContent=f==='rev2025'?d3.format('.2~f')(+r.rev2025):r[f];});});});
+dash.draw('matrix',el=>{
+  const ids=ORDER.slice(0,9);const nm=names();
+  const themes=['파손·분실','비용·과다청구','소통·신뢰','일정·지연','공간·입주 준비'];
+  const hr=el.createTHead().insertRow();const th0=document.createElement('th');th0.textContent='문제 유형';hr.append(th0);
+  ids.forEach(id=>{const th=document.createElement('th');const n=document.createElement('div');n.className='hr-mh';const chip=document.createElement('span');chip.className='hr-chip';chip.style.background=color(id);n.append(chip,nm[id].short);const s=document.createElement('div');s.className='hr-ms';s.textContent=nm[id].region+' · '+nm[id].when;th.append(n,s);hr.append(th);});
+  const tb=el.createTBody();
+  themes.forEach(t=>{const tr=tb.insertRow();const th=document.createElement('th');th.textContent=t;tr.append(th);
+    ids.forEach(id=>{const td=tr.insertCell();const rs=rows(id).filter(r=>r.theme===t).sort((a,b)=>(+b.pct)-(+a.pct));
+      if(!rs.length){td.className='hr-empty';td.textContent='–';return;}
+      const mx=d3.max(rs,r=>+r.pct);td.style.background='color-mix(in srgb, var(--cds-chart-status-critical) '+Math.round(mx*0.5)+'%, transparent)';
+      rs.forEach(r=>{const line=document.createElement('div');line.className='hr-mc';const b=document.createElement('b');b.textContent=(r.approx==='Y'?'≈':'')+fmt(+r.pct)+'%';const s=document.createElement('span');s.className='hr-mi';s.textContent=r.item+(r.scope==='하위집단'?' †':'');line.append(b,s);const q=qt(id,r.key);if(q){const qs=document.createElement('span');qs.className='hr-qt';qs.textContent=q;line.append(qs);}td.append(line);});
+    });});
+});
+dash.draw('surveys',el=>{rows('surveys').forEach(r=>{const tr=el.insertRow();['short','org','when','n','target','region'].forEach(f=>{const td=tr.insertCell();if(f==='short'){const c=document.createElement('span');c.className='hr-chip';c.style.background=color(r.id);td.append(c,r.short);}else if(f==='n'){td.textContent=isNaN(+r.n)?r.n:fmt(+r.n);}else td.textContent=r[f];});});});
+dash.draw('links',el=>{window.LINKS.forEach(([n,u])=>{const tr=el.insertRow();tr.insertCell().textContent=n;const td=tr.insertCell();const a=document.createElement('a');a.href=u;a.textContent=u;a.style.color='inherit';td.append(a);});});
+})();
+</script></body></html>

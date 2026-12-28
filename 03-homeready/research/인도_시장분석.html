@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LG India 시장 이해 — HomeReady 인도 진입 검토</title><style>
+/* VOICE 차분한 사내 리포트 · IDEA 앞선 '이사 문제 근거 분석' 보고서와 같은 카드형 리포트
+   PICTURE 매출 막대·점유율 막대·가설 판정 배지 · COLOUR 흰 바탕, 장마다 강조색(현황 파랑·기회 초록·도전 주황·결론 보라)
+   TYPE Pretendard 계열 본문 + 명조 제목 · LAYOUT 1000px 단일 컬럼, 카드·콜아웃·인사이트 박스 */
+:root{color-scheme:light;--color-fg:#1f1e1c;--color-fg-muted:#6b6862;--color-panel:#faf9f7;--color-border-line:#e3e0da;
+--font-serif:'Noto Serif KR','Noto Serif CJK KR','AppleMyungjo','Batang',serif;--font-sans:'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif;
+--fs-cap:12.5px;--fs-body:14.5px;--fs-h:21px;--fs-title:30px;--radius:8px;--grid:#eeece8;--acc:#c8553d;
+--now:#3b6fd8;--opp:#3a8f5c;--risk:#d4772c;--end:#6b5bd2}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#fff;color:var(--color-fg);font-family:var(--font-sans);font-size:var(--fs-body);overflow-x:clip;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{display:flex;flex-direction:column;gap:26px;max-width:1000px;margin:0 auto;padding:32px 20px 60px}
+.eyebrow{color:var(--color-fg-muted);font-size:var(--fs-cap);margin:0}
+.title{font-family:var(--font-serif);font-weight:600;font-size:var(--fs-title);line-height:1.25;margin:4px 0 10px;text-wrap:balance}
+.lede{line-height:1.75;margin:0}
+.toc{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:var(--fs-cap)}
+.toc a{color:var(--color-fg-muted);text-decoration:none;border-bottom:1px solid var(--color-border-line)}
+.sec{display:flex;flex-direction:column;gap:14px}
+.sec h2{font-size:var(--fs-h);font-weight:600;margin:0;padding-bottom:6px;border-bottom:2px solid var(--acc)}
+.s-now{--acc:var(--now)}.s-opp{--acc:var(--opp)}.s-risk{--acc:var(--risk)}.s-end{--acc:var(--end)}.s-src{--acc:#8a867f}
+.kicker{color:var(--color-fg-muted);font-size:var(--fs-cap);margin:0}
+.card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--radius);padding:16px}
+.card h3{font-size:16.5px;font-weight:600;margin:0 0 8px}
+.card h4{font-size:var(--fs-body);font-weight:600;margin:14px 0 6px}
+.card p,.sec>p{line-height:1.7;margin:0 0 10px}
+.card ul,.callout ul{margin:4px 0 0;padding-left:18px;line-height:1.75}
+.note{color:var(--color-fg-muted);font-size:var(--fs-cap);line-height:1.55;margin:6px 0 0}
+.callout{border-left:3px solid var(--acc);padding:8px 12px;background:var(--color-panel);border-radius:0 var(--radius) var(--radius) 0;line-height:1.7}
+.insight{margin-top:8px;padding:10px 12px;border-radius:var(--radius);background:color-mix(in srgb,var(--acc) 10%,transparent);line-height:1.6}
+.glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.glance .card{border-top:4px solid var(--acc)}
+.glance b.lab{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bars{display:flex;flex-direction:column;gap:10px}
+.row-lab{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;line-height:1.35}
+.row-sub{color:var(--color-fg-muted);font-size:var(--fs-cap)}
+.row-bar{display:flex;align-items:center;gap:8px;margin-top:4px}
+.track{flex:1;height:13px;border-radius:3px;background:var(--grid);overflow:hidden;position:relative}
+.fill{height:100%;background:var(--c,var(--acc));border-radius:3px}
+.fill.muted{background:#bdb8ae}
+.val{min-width:84px;font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.tbl{border-collapse:collapse;width:100%;font-size:13px}
+.tbl th,.tbl td{padding:7px 8px;border-bottom:1px solid var(--color-border-line);text-align:left;vertical-align:top;line-height:1.5}
+.tbl thead th{font-weight:600;color:var(--color-fg-muted)}
+.tbl td:first-child{font-weight:600}
+.num{text-align:right!important;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:10.5px;line-height:1.5;padding:0 6px;border-radius:9px;border:1px solid var(--color-border-line);color:var(--color-fg-muted);background:#fff;white-space:nowrap;font-weight:400}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 9px;border-radius:10px;white-space:nowrap}
+.ok{background:#e5f4e4;color:#2c6e3f}.part{background:#f9eeda;color:#8a5a12}.no{background:#fbebeb;color:#a33a2b}
+.n{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px;background:var(--acc);color:#fff;font-size:12px;margin-right:6px;font-weight:600}
+.final{border:1px solid var(--color-border-line);border-radius:var(--radius);padding:16px;background:color-mix(in srgb,var(--end) 9%,var(--color-panel));font-size:15.5px;line-height:1.75}
+.links td{word-break:break-all;font-size:12px}.links td:first-child{word-break:keep-all;white-space:nowrap}
+.links a{color:inherit}
+.scroll{overflow-x:auto}
+.dots{letter-spacing:2px;color:var(--end);font-size:15px;white-space:nowrap}.dots i{color:#d8d4cc;font-style:normal}
+mark{background:#fff0a3;color:inherit;padding:1px 3px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+@media(max-width:760px){.glance,.grid2{grid-template-columns:minmax(0,1fr)}.links td:first-child{white-space:normal}}
+@media print{.page{display:block}.page>*{margin-bottom:24px}.card,.callout,.insight,.final,.tbl tr{break-inside:avoid}h2,h3{break-after:avoid}}
+.judge{background:#ece8f6;color:#5b4a9e}
+.guide{font-size:13px;color:#6b665d;background:#f4f2ee;border-radius:8px;padding:8px 12px;margin:10px 0 0}
+.guide .badge{font-size:11px}
+</style></head><body><div class="page">
+
+<header>
+<p class="eyebrow">LG HomeReady · 해외 진입 검토 · 인도 시장 · 공개 자료 기준 2026년 11월 24일</p>
+<h1 class="title">인도는 HomeReady의 첫 해외 시장이 될 수 있는가</h1>
+<p class="lede">HomeReady를 해외에 내려면 LG가 이미 자리 잡은 시장에서 시작해야 한다. 이 보고서는 <b>LG India의 강점 위에 HomeReady가 붙을 자리가 있는지</b>를 공개 자료로 검토했다. 결론부터 말하면 인도는 첫 해외 시장 후보로 타당하다고 본다. LG India는 대형 가전 오프라인 1위이고 설치를 직접 관리하며, 인도 대도시에서도 이사 때 가전 반입 문제가 실제로 생긴다. <mark>다만 인도판은 <b>매장 진입점, 집 구조에 맞춘 반입 경로 판정, 단지 이사 규칙 확인(해당 시)</b>으로 현지화해야 하고, 이사 플랫폼과의 경쟁을 전제로 해야 한다.</mark></p>
+<p class="guide"><b>읽는 법</b> · 표와 목록은 출처가 있는 <b>사실</b>이다. '→' 상자와 <span class="badge judge">판단</span> 표시가 붙은 내용은 그 사실에서 끌어낸 <b>팀의 해석</b>이다. 해석은 4장 '시사점'에 모았다.</p>
+<nav class="toc"><a href="#glance">한눈에 보기</a><a href="#now">1. 현황</a><a href="#opp">2. 기회</a><a href="#risk">3. 도전·한계</a><a href="#end">4. 결론</a><a href="#src">출처와 기준</a></nav>
+</header>
+
+<section id="glance" class="sec">
+<h2>한눈에 보기</h2>
+<div class="glance">
+<div class="card s-now"><b class="lab">현황</b>대형 가전 오프라인 1위(세탁기 33.5%, 냉장고 29.9%)이고 설치·수리를 법인이 직접 한다. 다만 FY26 매출은 +1%로 정체했다.</div>
+<div class="card s-opp"><b class="lab">기회</b>이사 고객용 가전 묶음 서비스가 없고, 큰 가전이 문·엘리베이터를 통과하지 못하는 반입 문제는 실제로 있다. 보급률이 낮아 이사가 '첫 구매' 순간이 된다.</div>
+<div class="card s-risk"><b class="lab">도전·한계</b>이사 플랫폼(NoBroker)이 가전 설치까지 들어와 있고 삼성과는 박빙이다. 이사 문제 근거는 대부분 정성적이다.</div>
+</div>
+<div class="callout" style="--acc:#8a867f"><b>검증한 가설</b>
+<ul>
+<li>H1 LG India는 인도 대형 가전 시장에서 기반이 탄탄하다 · H2 인도에서도 이사 때 반입·재설치 문제가 생긴다 · H3 세입자는 이사할 때 쓰던 가전을 가져간다</li>
+<li>H4 직영 설치망과 연결할 수 있다 · H5 경쟁사는 이사+가전 서비스가 없다 · H6 고객은 오프라인 매장에서 구매를 결정한다</li>
+</ul>판정은 4장에 있다.</div>
+</section>
+
+<section id="now" class="sec s-now">
+<h2>1. 현황 — LG India와 인도 시장</h2>
+<p class="kicker">LG India는 탄탄하지만 성장이 멈췄고, 인도 고객은 매장에서 할부로 산다. 대도시 이사 현장에는 인도만의 장벽이 있다.</p>
+
+<article class="card">
+<h3>1-1. 운영 구조 — 설치를 법인이 직접 한다</h3>
+<table class="tbl"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>법인</td><td>1997년 설립, 2025년 10월 인도 증시 상장</td></tr>
+<tr><td>매출 구성(FY25)</td><td>가전·공조 75% / TV 등 25%. 냉장고 27.5%, 에어컨 21.6%, 세탁기 20.7%, TV 20.2%</td></tr>
+<tr><td>유통</td><td>B2C 접점 35,640곳: 지역 유통·대리점 30,726, 브랜드숍 777, 전문점 1,615, 대형 유통 1,385, 멀티브랜드 1,134 + 온라인</td></tr>
+<tr><td>설치·서비스</td><td><b>판매·설치·수리·유지보수를 법인이 직접 관리</b>. LG 해외 법인 중 드문 구조. 연장보증 BEST Care, 부품 창고 68곳</td></tr>
+<tr><td>생산</td><td>노이다·푸네 공장 + 스리시티 신공장(FY27 가동 예정)</td></tr>
+</tbody></table>
+<div class="insight">→ 반입 판정 결과를 설치 기사 예약과 사전 안내까지 한 흐름으로 이을 수 있다. 해외 법인 중 HomeReady를 붙이기 가장 쉬운 구조다.</div>
+</article>
+
+<article class="card">
+<h3>1-2. 매출 추세 — FY22~FY25 성장, FY26 정체</h3>
+<div class="bars">
+<div><div class="row-lab">FY22 <span class="row-sub">2021.4~2022.3</span></div><div class="row-bar"><div class="track"><div class="fill muted" style="width:64.7%"></div></div><span class="val">₹16,834</span></div></div>
+<div><div class="row-lab">FY23 <span class="row-sub">+18.0%</span></div><div class="row-bar"><div class="track"><div class="fill muted" style="width:76.4%"></div></div><span class="val">₹19,865</span></div></div>
+<div><div class="row-lab">FY24 <span class="row-sub">+7.5%</span></div><div class="row-bar"><div class="track"><div class="fill muted" style="width:82.1%"></div></div><span class="val">₹21,352</span></div></div>
+<div><div class="row-lab">FY25 <span class="row-sub">+14.1%</span></div><div class="row-bar"><div class="track"><div class="fill muted" style="width:93.7%"></div></div><span class="val">₹24,367</span></div></div>
+<div><div class="row-lab"><b>FY26</b> <span class="row-sub" style="color:var(--now);font-weight:600">+1.0% · 순이익 -23.5%</span></div><div class="row-bar"><div class="track"><div class="fill" style="width:94.6%"></div></div><span class="val">₹24,605</span></div></div>
+</div>
+<p class="note">단위 ₹ crore, 막대는 ₹26,000 crore 기준 길이. 인도 회계연도(FY)는 4월~다음 해 3월.</p>
+<ul>
+<li>FY26 가전·공조 매출은 오히려 소폭 줄었고(₹18,268 → ₹18,160 crore), TV가 +5.7% 늘었다. 원자재·환율 부담으로 순이익은 23.5% 감소.</li>
+<li>FY27 1분기 매출은 +15.5%(₹7,233 crore)로 반등했다.</li>
+<li>분기 편차가 커서(Q3 ₹4,114 → Q4 ₹8,054 crore) 연간이나 전년 같은 분기로 비교한다. 여름(Q4·Q1)이 에어컨 성수기다.</li>
+</ul>
+<div class="insight">→ 가전 부문 정체는 약점이자 기회다. 'HomeReady로 이사 시점의 가전 수요를 잡는다'는 성장 논리를 세울 수 있다.</div>
+</article>
+
+<article class="card">
+<h3>1-3. 점유율 — 크고 비싼 제품에서 더 강하다</h3>
+<div class="grid2">
+<div><h4 style="margin-top:0">카테고리 (H1 CY25)</h4><div class="bars">
+<div><div class="row-lab">세탁기 <span class="row-sub">H1 CY24 33.5%</span></div><div class="row-bar"><div class="track"><div class="fill" style="width:47.9%"></div></div><span class="val">33.5%</span></div></div>
+<div><div class="row-lab">냉장고 <span class="row-sub">H1 CY24 28.7%</span></div><div class="row-bar"><div class="track"><div class="fill" style="width:42.7%"></div></div><span class="val">29.9%</span></div></div>
+<div><div class="row-lab">패널 TV <span class="row-sub">H1 CY24 25.8%</span></div><div class="row-bar"><div class="track"><div class="fill" style="width:39.3%"></div></div><span class="val">27.5%</span></div></div>
+<div><div class="row-lab">인버터 에어컨</div><div class="row-bar"><div class="track"><div class="fill" style="width:29.4%"></div></div><span class="val">20.6%</span></div></div>
+</div></div>
+<div><h4 style="margin-top:0">프리미엄 제품</h4><div class="bars">
+<div><div class="row-lab">OLED TV</div><div class="row-bar"><div class="track"><div class="fill" style="width:89.9%"></div></div><span class="val">62.9%</span></div></div>
+<div><div class="row-lab">양문형 냉장고</div><div class="row-bar"><div class="track"><div class="fill" style="width:61.7%"></div></div><span class="val">43.2%</span></div></div>
+<div><div class="row-lab">드럼세탁기</div><div class="row-bar"><div class="track"><div class="fill" style="width:52.7%"></div></div><span class="val">36.9%</span></div></div>
+<div><div class="row-lab">5성급 에어컨</div><div class="row-bar"><div class="track"><div class="fill" style="width:38.9%"></div></div><span class="val">27.2%</span></div></div>
+</div></div>
+</div>
+<p class="note">오프라인 채널·금액 기준(Redseer, LG가 의뢰한 보고서). CY2022부터 H1 CY2025까지 주요 가전·전자제품 전체 1위.</p>
+<div class="insight">→ 반입이 가장 어려운 큰 제품(양문형 냉장고, 드럼세탁기)이 LG의 강점과 겹친다.</div>
+</article>
+
+<article class="card">
+<h3>1-4. 시장 채널 — 대형 가전은 아직 매장에서 산다</h3>
+<ul>
+<li>인도 주요 가전·전자제품 시장의 <b>약 78%가 오프라인</b>이다.</li>
+<li>온라인은 회복 중이다. 온라인 전자제품은 2024-25 상반기 -5%에서 2025-26 상반기 +22%로 돌아섰다. 소형 가전 온라인 비중은 31%(FY25)에서 37%(FY30)로 오를 전망이다.</li>
+<li>LG는 채널별 매출을 공개하지 않아, 온·오프라인 추세는 시장 단위로만 볼 수 있다.</li>
+</ul>
+<div class="insight">→ 앱만으로는 고객 접점과 어긋난다. 인도에서는 <b>앱 + 매장 직원이 고객과 함께 쓰는 FIT CHECK</b>가 맞는 진입점일 수 있다(H6).</div>
+<div class="callout"><b>왜 '앱 + 매장 직원용 FIT CHECK'인가</b> <span class="badge judge">판단</span>
+<ol style="margin:6px 0 0;padding-left:18px">
+<li><b>구매 결정이 매장에서 일어난다.</b> 인도 대형 가전 시장의 약 78%가 오프라인이다.</li>
+<li><b>새 채널을 만들 필요가 없다.</b> LG는 브랜드숍 777곳을 포함해 접점 35,640곳을 이미 갖고 있다.</li>
+<li><b>앱만으로는 닿기 어렵다.</b> 인도의 ThinQ 앱 사용 수준이 확인되지 않았고, 가전을 처음 사는 고객이 많다.</li>
+</ol>
+<p class="note" style="margin-top:6px">구매 직전에 직원이 고객과 함께 집 치수(문·통로, 엘리베이터가 있으면 그 크기)를 입력해 판정하면, 반품·설치 실패를 판매 단계에서 막을 수 있다. 단, 직원 업무 부담과 실제 사용 여부는 멘토링에서 확인할 가설이다.</p></div>
+</article>
+
+<article class="card">
+<h3>1-5. 경쟁사 — 삼성과 박빙, 중국계 공세</h3>
+<table class="tbl"><thead><tr><th>회사</th><th>포지션</th><th>최근 움직임</th></tr></thead><tbody>
+<tr><td>삼성</td><td>가전 매출 ₹12,241 crore(FY26, +3.5%). LG 가전·공조(₹18,160 crore)보다 작지만 냉장고에서는 근소한 차이</td><td>TV·가전 사업 강화를 목표로 내걸음</td></tr>
+<tr><td>Haier</td><td>가성비·중간 가격대</td><td>인도 법인 지분 49%를 Bharti·Warburg Pincus에 매각(약 20억 달러) → 현지 자본으로 공세 강화 예상</td></tr>
+<tr><td>Whirlpool·Godrej·Voltas·Blue Star</td><td>현지·전통 브랜드, 카테고리별 강자</td><td>–</td></tr>
+<tr><td>Xiaomi·TCL 등</td><td>온라인 중심, TV·소형 가전 가격 경쟁</td><td>–</td></tr>
+</tbody></table>
+<p class="note">참고: 냉장고 수량 점유율 LG 26.5% · 삼성 24.0% · Whirlpool 14.3% · Godrej 8.6% · Haier 7.0% (한 시장조사사 자료, 기간·기준 불명확)</p>
+</article>
+
+<article class="card">
+<h3>1-6. 인도 고객 — 처음 사는 고객이 많고, 할부로 산다</h3>
+<h4 style="margin-top:0">가전 보급률 (2023~2024, 출처마다 차이)</h4>
+<div class="bars">
+<div><div class="row-lab">냉장고</div><div class="row-bar"><div class="track"><div class="fill" style="margin-left:34%;width:4%"></div></div><span class="val">34~38%</span></div></div>
+<div><div class="row-lab">세탁기</div><div class="row-bar"><div class="track"><div class="fill" style="margin-left:17%;width:4%"></div></div><span class="val">17~21%</span></div></div>
+<div><div class="row-lab">에어컨</div><div class="row-bar"><div class="track"><div class="fill" style="margin-left:8%;width:4%"></div></div><span class="val">8~12%</span></div></div>
+</div>
+<p class="note">막대 전체 = 100%, 색칠한 구간 = 출처별 범위.</p>
+<ul>
+<li><b>할부 구매:</b> 가전 구매의 35~40%가 EMI(업계 추정, 고가 제품은 60~70%라는 업계 발언도 있음). 무이자 할부가 프리미엄 구매를 끌어올린다.</li>
+<li><b>LG 인식:</b> MySmartPrice 2026에서 '사후 서비스 최고' 브랜드. 다만 냉장고 사용 브랜드(삼성 26.2%, LG 25.5%)와 '서비스가 가장 좋은 브랜드'(삼성 32%, LG 25%)에서는 삼성과 박빙이다.</li>
+<li><b>LG 현지화:</b> 모기 퇴치 기능 에어컨·TV, 인도 요리 자동 조리 전자레인지, 140~295V에서 안정기 없이 쓰는 에어컨, 인도 전용 저가 라인 'Essential Series'.</li>
+<li><b>주방 공간 제약:</b> 뭄바이·벵갈루루 아파트는 모듈형 주방이 많아 큰 가전이 들어가기 어렵다는 쇼핑 가이드가 있다 <span class="tag">메트로</span></li>
+</ul>
+<div class="insight">→ 보급률이 낮아 이사·독립 시점의 '첫 구매'가 큰 기회다. 가격도 총액보다 <b>월 할부액</b>으로 보여주는 것이 인도 방식에 맞다.</div>
+</article>
+
+<article class="card">
+<h3>1-7. 인도 이사 현장 — 문·통로, 엘리베이터, 단지 규칙이 장벽</h3>
+<table class="tbl"><thead><tr><th>항목</th><th>내용</th><th>지역</th></tr></thead><tbody>
+<tr><td>세입자 비중</td><td>도시 가구의 27.5%가 세입(2011 센서스), 2018년 조사에서는 약 3분의 1. 인구 100만 이상 도시일수록 높다</td><td><span class="tag">전국 도시</span></td></tr>
+<tr><td>임대 유형</td><td>반가구 임대가 많아 가족·장기 세입자는 이사할 때 쓰던 냉장고·세탁기를 가져간다. 반면 벵갈루루 IT 밀집 지역에서는 완전 가구 매물이 늘고 있다</td><td><span class="tag">메트로</span></td></tr>
+<tr><td>단지 이사 규칙</td><td>단지가 정한 이사 절차를 지키지 않으면 트럭 출입과 엘리베이터 사용이 막힌다(아래 상자 참고)</td><td><span class="tag">벵갈루루</span> <span class="tag">구르가온</span></td></tr>
+<tr><td>반입 실패</td><td>엘리베이터·문 크기로 대형 가구·가전이 못 들어가면 외부 인양에 ₹10,000~20,000 추가. 온라인으로 산 양문형 냉장고가 현관을 못 통과한 사례도 보도됨</td><td><span class="tag">구르가온</span> <span class="tag">뭄바이</span></td></tr>
+<tr><td>파손·업체 신뢰</td><td>델리 세입자 설문에서 가구·가전 파손이 가장 큰 걱정(33%). 이사 업체 시장은 비조직화돼 1위 점유율이 5% 미만(업계 추정)</td><td><span class="tag">델리</span></td></tr>
+<tr><td>재설치</td><td>LG India는 에어컨 재설치를 유료 서비스로 안내하고, BEST Care는 운송·이사 중 파손을 보장하지 않는다. 이사 고객용 묶음 서비스는 찾지 못했다</td><td><span class="tag">전국</span></td></tr>
+</tbody></table>
+<p class="note">이사 성수기는 월말·토요일·월급 직후(벵갈루루 업체 안내). 가전 구매는 디왈리 등 축제 시즌에 몰린다.</p>
+<div class="callout" style="margin-top:10px"><b>'단지 이사 규칙'이란</b>
+<p style="margin:4px 0 0">인도 대도시 아파트 단지는 주민자치회(RWA, Resident Welfare Association)나 관리사무소가 이사 절차를 정해 둔다.</p>
+<ul>
+<li>24~72시간 전 신고와 이사 허가서(NOC) 제출</li>
+<li>엘리베이터 사용 예약</li>
+<li>평일 낮만 허용, 일요일·공휴일 금지</li>
+<li>이사 수수료</li>
+</ul>
+<p class="note" style="margin-top:4px">이 절차를 지키지 않으면 단지가 트럭 출입이나 엘리베이터 사용을 막을 수 있다. 한국·미국 근거에는 없던 인도 고유의 장벽이다.</p></div>
+<div class="callout" style="margin-top:12px"><b>반입 실패 사례와 배송 정책 — LG도 '고객이 확인하라'고 한다</b>
+<p style="margin:4px 0 0">인도에는 브라질의 Reclame Aqui 같은 공용 불만 창구가 없어, 공개 사례는 소비자 포럼·SNS에 흩어져 있다. 이번에 찾은 사례는 4건이다. 대신 <b>제조사의 배송 정책</b>이 문제의 구조를 더 분명하게 보여 준다.</p>
+<div class="scroll"><table class="tbl" style="margin-top:6px"><thead><tr><th>구분</th><th>내용</th><th>원인</th></tr></thead><tbody>
+<tr><td>사례 · 언론</td><td>온라인으로 산 양문형 냉장고가 현관을 통과하지 못함</td><td>문</td></tr>
+<tr><td>사례 · 포럼(DesiDime)</td><td>배송 기사가 양문형 냉장고를 단지 서비스 엘리베이터까지 옮길 수 없다며 배송을 거부</td><td>운송 거부 · 아파트</td></tr>
+<tr><td>사례 · SNS(첸나이)</td><td>엘리베이터가 냉장고보다 작다고 미리 알렸는데도 Flipkart 배송 기사가 그냥 돌아감</td><td>엘리베이터 · 아파트</td></tr>
+<tr><td>사례 · 소비자 불만(델리)</td><td>Croma 배송 기사가 냉장고를 1층에 두고 2층으로는 올리지 않겠다고 함</td><td>계단 · 운송 거부</td></tr>
+<tr><td><b>정책 · LG India</b></td><td>온라인 구매 화면에서 고객이 <b>"문·복도·계단·엘리베이터와 설치 공간을 직접 확인했다"</b>고 체크해야 한다. 공간이나 통로가 부족해 배송·설치를 못 하면 <b>추가 배송비나 반품 비용</b>이 붙을 수 있다</td><td>책임이 고객에게</td></tr>
+<tr><td><b>정책 · 삼성 India</b></td><td>1층(한국식 2층) 이상은 엘리베이터가 있고 제품이 들어갈 때만 배송한다. 엘리베이터가 없으면 계단으로 3개 층까지만, 그것도 계단 폭이 '제품 폭 + 양쪽 1피트'일 때만 옮긴다</td><td>계단·엘리베이터 조건</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:4px">사례가 적어 브라질처럼 주거 형태별로 나누지는 못했다. 사례는 '어떤 유형이 있나'를, 정책은 '누가 책임지나'를 보여 준다.</p></div>
+<div class="insight">→ 반입 실패는 <b>현관·문, 계단, 엘리베이터</b>에서 모두 생긴다. 관리 단지라면 <b>단지 이사 규칙</b>(사전 신고·엘리베이터 예약·이사 시간 제한)이 더해지는데, 이는 한국·미국 근거에는 없던 인도 고유의 장벽이다. 가장 눈에 띄는 것은 <b>LG India 스스로 통로 확인 책임을 고객에게 넘기고 있다</b>는 점이다. HomeReady가 이 확인을 대신하면, 지금 고객이 혼자 지는 부담을 LG가 덜어 주는 구조가 된다고 본다. 다만 인도 도시 가구 중 아파트 비중은 이번에 확인하지 못했고, 공개 사례도 4건뿐이라 실제 사용자 VOC로 교차 확인이 필요하다.</div>
+</article>
+</section>
+
+<section id="opp" class="sec s-opp">
+<h2>2. 기회 — HomeReady가 붙을 자리</h2>
+<p class="kicker">이사 고객을 위한 '가전 묶음 서비스'는 아직 없다. 직영 설치망 위에서 이 빈칸을 채울 수 있다.</p>
+<div class="grid2">
+<div class="card"><h3><b class="n">1</b>직영 설치망과 바로 연결된다</h3><p>설치를 법인이 직접 하므로 반입 판정 → 설치 기사 예약 → 사전 안내를 한 흐름으로 만들 수 있다. 다른 해외 법인보다 실행 장벽이 낮다.</p></div>
+<div class="card"><h3><b class="n">2</b>이사 묶음 서비스가 비어 있다</h3><p>LG India에는 이사 고객용 철거·재설치 묶음 상품이 보이지 않는다. 참고로 <mark><b>LG 말레이시아는 구독·렌탈 고객용 이전·재설치(Relocation) 서비스를 별도로 운영한다.</b></mark> 같은 LG 안에 참고할 선례가 있다.</p></div>
+<div class="card"><h3><b class="n">3</b>이사가 '첫 구매' 순간이다</h3><p>냉장고 보급률 30%대, 세탁기 20% 안팎이라 이사·독립 때 가전을 처음 사는 고객이 많다. 구매 전 '우리 집에 맞는지' 확인해 주는 경험이 차별점이 된다.</p></div>
+<div class="card"><h3><b class="n">4</b>반입이 어려운 제품이 LG의 강점이다</h3><p>양문형 냉장고 43.2%, 드럼세탁기 36.9%. 크고 비싼 제품일수록 반입 실패 위험도 커서, 해결할 문제와 LG 매출이 겹친다.</p></div>
+<div class="card"><h3><b class="n">5</b>정체된 가전 매출에 새 성장 논리</h3><p>FY26 가전·공조 매출이 줄었다. 이사 시점의 구매·교체 수요를 잡는 도구로 HomeReady를 설명하면 현업이 공감할 명분이 생긴다.</p></div>
+<div class="card"><h3><b class="n">6</b>'Made for India' 전략과 결이 맞다</h3><p>LG India는 인도 집의 문제(전압, 모기, 요리)를 기능으로 풀어 왔다. '인도 집의 반입 문제'를 푸는 HomeReady는 같은 논리로 설명된다.</p></div>
+</div>
+<div class="callout" style="margin-bottom:12px"><b>HomeReady의 반입 판정 = '경로 판정'</b> <p style="margin:4px 0 0">집 밖에서 설치 자리까지 가는 길 중 <b>가장 좁은 곳</b>을 찾는다. 집 형태에 따라 확인할 지점만 달라진다. 엘리베이터와 단지 규칙은 해당하는 집에서만 켜는 선택 항목이다.</p> <table class="tbl" style="margin-top:6px"><thead><tr><th>확인 지점</th><th>해당하는 집</th></tr></thead><tbody> <tr><td>현관·방문·주방 문, 복도 폭</td><td><b>모든 집 (기본)</b></td></tr> <tr><td>계단 폭·꺾임</td><td>단독주택, 저층 건물</td></tr> <tr><td>엘리베이터 크기</td><td>엘리베이터가 있는 건물 (선택)</td></tr> <tr><td>단지 이사 규칙</td><td>관리 단지 (선택)</td></tr> <tr><td>창문·발코니 인양</td><td>위 경로가 모두 막힐 때 대안</td></tr> </tbody></table></div>
+<article class="card">
+<h3>인도판 HomeReady — 한국·미국판과 달라야 할 점 <span class="badge judge">판단</span></h3>
+<table class="tbl"><thead><tr><th>항목</th><th>인도판에서 바뀔 점</th><th>근거</th></tr></thead><tbody>
+<tr><td>진입점</td><td>앱 + <b>매장 직원이 고객과 함께 쓰는 FIT CHECK</b></td><td>1-4, 1-1</td></tr>
+<tr><td>반입 판정</td><td><b>반입 경로 전체</b>(현관·방문·주방 → 계단 → 엘리베이터) 중 가장 좁은 곳을 판정. 엘리베이터는 해당될 때 추가</td><td>1-7</td></tr>
+<tr><td>새 단계</td><td><b>단지 이사 규칙 확인</b>(신고, 엘리베이터 예약, 시간대) — 관리 단지일 때</td><td>1-7</td></tr>
+<tr><td>재설치</td><td>직영 기사 예약을 이사 시간대에 맞춤</td><td>1-1, 1-7</td></tr>
+<tr><td>비용 표시</td><td>총액보다 <b>월 할부액</b> 중심</td><td>1-6</td></tr>
+<tr><td>추가 조건</td><td>전압(안정기 필요 여부)</td><td>1-6</td></tr>
+</tbody></table>
+<div class="insight">→ 페르소나 P7(인도 도시 간 전근 세입자) 시나리오에 위 단계를 그대로 넣을 수 있다.</div>
+</article>
+</section>
+
+<section id="risk" class="sec s-risk">
+<h2>3. 도전·한계 — 무엇이 걸림돌인가</h2>
+<p class="kicker">경쟁은 가전 브랜드보다 이사 플랫폼에서 온다. 근거 대부분이 정성적이라 VOC로 검증해야 한다.</p>
+<div class="grid2">
+<div class="card"><h3><b class="n">1</b>이사 플랫폼이 이미 가까이 와 있다</h3><p>NoBroker는 100개 이상 도시에서 이사를 중개하며 '파손·지연 100% 보상'을 내걸고, 세탁기·에어컨·정수기 철거·재설치(세탁기 각 ₹288~359)까지 판다. HomeReady의 차별점은 <b>제조사만 아는 규격·설치 조건으로 미리 판정</b>하는 데 두어야 한다.</p></div>
+<div class="card"><h3><b class="n">2</b>삼성과의 차이가 작다</h3><p>냉장고 사용 점유율과 서비스 인식 모두 박빙이다. 제품 스펙이 아닌 경험으로 차별화해야 하지만, 삼성도 공간 AI 기술이 있어 빠르게 따라올 수 있다.</p></div>
+<div class="card"><h3><b class="n">3</b>모든 세입자가 이사할 때 가전을 가져가지는 않는다</h3><p>젊은 1인 직장인은 완전 가구 매물을 고르는 경우가 늘고 있다. 반입 판정의 핵심 대상은 가족·장기 세입자이고, 1인 가구에는 구매 추천이 더 맞다.</p></div>
+<div class="card"><h3><b class="n">4</b>수익성 압박과 디지털 접점 불명</h3><p>FY26 순이익이 23.5% 줄어 새 서비스 투자 여력이 관건이다. 인도에서 ThinQ 앱을 얼마나 쓰는지도 공개 자료로 확인하지 못했다.</p></div>
+<div class="card"><h3><b class="n">5</b>개인정보 규제</h3><p>DPDP법 시행령이 2025년 11월 고시돼 18개월에 걸쳐 단계 적용된다. 도면·집 사진·주소는 모두 개인정보라 목적을 밝힌 동의 화면이 필요하다. 시연 단계에서는 문제없다.</p></div>
+<div class="card"><h3><b class="n">6</b>자료의 한계</h3><ul style="margin:0">
+<li>점유율은 LG가 의뢰한 보고서의 오프라인·금액 기준</li>
+<li>LG 채널별 매출은 비공개</li>
+<li>이사 문제 출처 대부분이 이사 업체 글(홍보성)이고, 공개 반입 실패 사례는 4건뿐</li>
+<li>공식 주거 통계는 2011~2018년 자료</li></ul></div>
+</div>
+</section>
+
+<section id="end" class="sec s-end">
+<h2>4. 결론 — 가설 판정과 시사점</h2>
+<div class="scroll"><table class="tbl"><thead><tr><th>가설</th><th>판정</th><th>근거</th></tr></thead><tbody>
+<tr><td>H1 LG India는 대형 가전 시장에서 기반이 탄탄하다</td><td><span class="badge ok">맞음</span></td><td>오프라인 1위, 접점 35,640곳, 경쟁사 중 최고 마진(FY25 약 13%). 단 FY26 성장 정체</td></tr>
+<tr><td>H2 인도에서도 이사 때 반입·재설치 문제가 생긴다</td><td><span class="badge ok">맞음(정성)</span></td><td>문·계단·엘리베이터 반입 실패 사례 4건, 단지 규칙, 파손 걱정. LG·삼성 배송 정책도 통로 문제를 전제로 함. 신뢰할 만한 수치는 없음</td></tr>
+<tr><td>H3 세입자는 이사할 때 쓰던 가전을 가져간다</td><td><span class="badge part">부분</span></td><td>가족·장기 세입자는 맞음, 젊은 1인 가구는 완전 가구 선택 증가</td></tr>
+<tr><td>H4 직영 설치망과 연결할 수 있다</td><td><span class="badge part">부분</span></td><td>설치 직영·재설치 서비스는 있으나 이사 묶음 상품은 없음</td></tr>
+<tr><td>H5 경쟁사는 이사+가전 서비스가 없다</td><td><span class="badge no">부분 틀림</span></td><td>가전 브랜드는 없지만 이사 플랫폼이 이사+가전 설치를 묶어 판매</td></tr>
+<tr><td>H6 고객은 오프라인 매장에서 구매를 결정한다</td><td><span class="badge ok">맞음</span></td><td>시장 약 78% 오프라인. 단 온라인이 빠르게 회복 중</td></tr>
+</tbody></table></div>
+<h3 style="font-size:16.5px;margin:18px 0 0">공통 점수표 — 다른 나라와 비교할 기준</h3>
+<p class="note" style="margin:0">모든 국가 리포트에 같은 5개 기준을 1~3점으로 매긴다. '경쟁 여유'는 비슷한 서비스가 적을수록 높다. 공개 자료 기준의 예비 점수다.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th>기준</th><th>질문</th><th>인도</th><th>근거</th></tr></thead><tbody>
+<tr><td>LG 기반</td><td>점유율·매출이 탄탄한가</td><td><span class="dots">●●●</span></td><td>대형 가전 오프라인 1위, 접점 35,640곳</td></tr>
+<tr><td>문제 존재</td><td>이사 때 반입·재설치 문제가 있나</td><td><span class="dots">●●<i>●</i></span></td><td>사례 4건, 단지 규칙, LG·삼성 배송 정책. 수치 근거는 약함</td></tr>
+<tr><td>실행 기반</td><td>붙일 설치·재설치 서비스가 있나</td><td><span class="dots">●●<i>●</i></span></td><td>설치 직영, 이사 묶음 상품은 없음</td></tr>
+<tr><td>데이터</td><td>도면·치수 데이터를 구할 수 있나</td><td><span class="dots">●<i>●●</i></span></td><td>공개 도면 데이터 확인 못 함, 문·엘리베이터 치수는 사용자 입력 필요</td></tr>
+<tr><td>경쟁 여유</td><td>비슷한 서비스가 적은가</td><td><span class="dots">●●<i>●</i></span></td><td>가전 브랜드는 없지만 NoBroker가 이사+가전 설치 판매</td></tr>
+<tr><td>합계</td><td></td><td><b>10 / 15</b></td><td>시장 기반은 강하고, 데이터 확보가 가장 약하다</td></tr>
+</tbody></table></div>
+<h3 style="font-size:18px;margin:22px 0 4px">시사점 — HomeReady 관점의 해석 <span class="badge judge">판단</span></h3>
+<p class="note" style="margin:0 0 8px">아래는 위의 가설 판정과 점수표에서 끌어낸 팀의 해석이다. 근거는 1~3장에 있다.</p>
+<div class="final"><b>결론.</b> 인도는 HomeReady의 첫 해외 시장 후보로 타당하다고 본다. LG India는 대형 가전 1위이고 설치를 직접 하며, 큰 가전의 반입 실패 문제는 실제로 있고, 이사 고객용 묶음 서비스는 비어 있다. 다만 인도판은 <b>매장 진입점 + 반입 경로 판정 + 단지 이사 규칙 확인(해당 시)</b>으로 현지화해야 하고, 이사 플랫폼이 못 하는 <b>'제조사 데이터로 미리 판정하기'</b>에 차별점을 둬야 한다.</div>
+<article class="card" style="--acc:var(--end);margin-top:14px">
+<h3>점수표가 보여주지 않는 것 — 수월함과 전략적 필요성</h3>
+<p>위 점수표는 <b>'지금 바로 붙이기 수월한가'</b>를 잰다. 그 기준으로는 인도가 앞선다. 하지만 <b>'LG가 이런 차별화 수단을 얼마나 필요로 하는가'</b>(전략적 필요성)로 보면 순서가 바뀐다. 두 기준을 함께 봐야 시장 순서를 정할 수 있다.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th>기준</th><th>인도</th><th>브라질(비교)</th></tr></thead><tbody>
+<tr><td><b>수월함</b><br><span class="note">지금 바로 붙일 수 있나</span></td><td><span class="badge ok">높음</span> 대형 가전 1위, 설치 직영, 오프라인 78%라 매장 FIT CHECK로 시작 가능</td><td><span class="badge part">낮음</span> 생활가전 3~4% 추격자, 설치는 외부 공인 서비스점</td></tr>
+<tr><td><b>전략적 필요성</b><br><span class="note">LG에게 이 서비스가 필요한가</span></td><td><span class="badge part">중간</span> 이미 1위라 '지키는 도구'. 다만 FY26 매출 정체와 삼성과의 박빙이 있어, 새 성장 논리로는 쓸모가 있다</td><td><span class="badge ok">높음</span> R$15억 공장·점유율 20% 목표, 가격 외 차별점 필요, 순이익 -70.9%</td></tr>
+<tr><td>이미 있는 씨앗</td><td>직영 설치·재설치 서비스. 구매 화면의 '통로 확인' 체크</td><td>설치 사전 상담(pré-consulta)</td></tr>
+<tr><td>진입점</td><td>매장 직원과 함께 쓰는 FIT CHECK</td><td>온라인 장바구니의 FIT CHECK</td></tr>
+</tbody></table></div>
+<p class="note" style="margin:0 0 8px">'전략적 필요성'은 매출·점유율·투자에서 읽어 낸 판단이다. LG가 이런 서비스가 필요하다고 직접 밝힌 적은 없다.</p>
+<div class="insight">→ <b>잠정 판단:</b> 첫 출시는 <b>수월한 인도</b>에서 HomeReady가 작동하는지 검증하고, 그 결과를 들고 <b>전략적 필요성이 큰 브라질</b>에서 점유율을 여는 도구로 쓴다. 최종 순서는 한국·아시아 구독 시장 리포트를 같은 두 기준으로 본 뒤 정한다.</div>
+</article>
+</section>
+
+<section id="src" class="sec s-src">
+<h2>출처와 기준</h2>
+<div class="callout"><b>기준</b><ul>
+<li><b>회계연도:</b> FY = 4월~다음 해 3월 (FY26 = 2025.4~2026.3). CY = 달력 연도</li>
+<li><b>단위:</b> ₹ crore (1 crore = 1,000만 루피). 연간 매출은 ₹ million을 crore로 환산</li>
+<li><b>점유율:</b> 오프라인 채널·금액 기준, Redseer 보고서(LG 의뢰). 표시 없으면 H1 CY25</li>
+<li><b>지역:</b> 이사 현장 자료는 대부분 메트로(벵갈루루, 델리·구르가온, 뭄바이)</li>
+<li><b>자료 성격:</b> 웹 검색으로 확인한 공개 자료. LG 내부 데이터 없음</li></ul></div>
+<div class="scroll"><table class="tbl links"><thead><tr><th>항목</th><th>출처</th></tr></thead><tbody id="links"></tbody></table></div>
+<p class="note">자료 기준일: 2026년 11월 24일</p>
+</section>
+</div>
+<script>{
+const L=[["LG India 구매 화면의 통로 확인 체크·추가 비용 안내","LG India","https://www.lg.com/in/refrigerators/double-door-refrigerators/glt3836tvrs/buy"],
+["삼성 India 대형 가전 배송 층·계단 조건","Samsung India","https://ushl.samsung.com/in/shop-faq/delivery-and-installations/is-doorstep-delivery-service-available"],
+["사례: 서비스 엘리베이터까지 배송 거부","DesiDime","https://www.desidime.com/discussions/how-is-this-side-by-side-refrigerator"],
+["사례: 엘리베이터가 작아 배송 기사 철수(첸나이)","X","https://x.com/tallstories/status/2010721016440566191"],
+["사례: 2층 반입 거부(Croma)","ConsumerComplaints.in","https://www.consumercomplaints.in/croma-refrigerator-whirlpool-delivery-c2974086"],
+["연간 매출 FY22~FY26","stockanalysis.com","https://stockanalysis.com/quote/nse/LGEINDIA/financials/income-statement/"],
+["FY26·Q4 실적","LG India 보도자료","https://www.lg.com/in/about-lg/press-and-media/lge-india-announces-its-q4-fy26-results/"],
+["FY27 1분기","LG India 보도자료(2026.8)","https://www.lg.com/content/dam/lge/in/migration/lginvestorrelations/IRPdf/Press-Release-dated-13th-August-2026.pdf"],
+["부문별 매출 FY26","Trendlyne","https://trendlyne.com/posts/5652382/whatsapp:/send"],
+["점유율·프리미엄 점유율","ICICI Direct(2026.1)","https://www.icicidirect.com/mailcontent/idirect_lgelectronics_convictionidea_jan26.pdf"],
+["점유율 H1 CY24·보급률","KED Global","https://www.kedglobal.com/newsView/ked202502250008"],
+["유통 접점·매출 구성","ICICI Direct IPO 리뷰","https://www.icicidirect.com/mailcontent/idirect_lgelectronicsindia_iporeview-oct25.pdf"],
+["경쟁사 대비 마진","증권사 리포트(Business Standard)","https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-01/17689013980.12508900.pdf"],
+["시장 78% 오프라인","IIFL(RHP 인용)","https://www.indiainfoline.com/news/ipo/lg-electronics-india-limited-ipo"],
+["설치 직영 구조","LG 글로벌 뉴스룸","https://www.lg.com/global/newsroom/lg-story/beyond-news/customers-at-heart-improving-customer-experience-with-enhanced-and-expanded-services/"],
+["온라인 전자제품 성장","Indian Television(Redseer)","https://indiantelevision.com/mam/online-electronics-growth-hits-20-per-cent-as-festive-demand-shifts-early/"],
+["소형 가전 온라인 비중","NewKerala(Redseer)","https://www.newkerala.com/news/a/indias-small-home-appliances-market-hit-rs-20000-345.htm"],
+["삼성 가전 매출","Communications Today","https://www.communicationstoday.co.in/samsung-india-fy26-profit-falls-36-to-%E2%82%B97228-crore/"],
+["냉장고 수량 점유율(참고)","Data Bridge","https://www.databridgemarketresearch.com/news/india-white-goods-market"],
+["Haier 지분 매각","Daily Excelsior","https://www.dailyexcelsior.com/?p=2129319"],
+["보급률","Asia Economy","https://www.asiae.co.kr/en/article/2026031107413017455"],
+["할부(EMI) 비중","NewsBytes","https://www.newsbytesapp.com/news/business/how-small-ticket-loans-are-driving-india-s-consumption-story/story"],
+["LG 인식 2026","MySmartPrice Trust Icons","https://www.mysmartprice.com/gear/appliances/appliances-features/mysmartprice-trust-icons-of-india-2026-winners-announced-lg-bosch-and-dyson-take-most-reliable-brand-honours/"],
+["LG 인식 2024","MySmartPrice","https://www.mysmartprice.com/gear/home-appliance-satisfaction-study-2024-refrigerator/"],
+["서비스 선호 브랜드","Digit Research","https://www.digit.in/features/home-appliances/digit-research-appliance-buyers-want-more-smart-features-but-less-energy-bill.html"],
+["현지화 제품","afaqs","https://www.afaqs.com/casestudy/ConsumerDurables/lg"],
+["Essential Series","LG 글로벌 뉴스룸","https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-unveils-essential-series-a-new-line-of-home-appliances-made-for-india/"],
+["에어컨 전압 범위","Digit","https://www.digit.in/news/general/lg-launches-essential-series-acs-in-india-with-inverter-tech-6-in-1-cooling-and-bee-2026-compliance.html"],
+["부품 창고·AMC","Tribune India","https://www.tribuneindia.com/news/business/lg-india-ceo-champions-made-in-india-made-for-india-strategy"],
+["도시 세입자 비중","ETV Bharat(센서스·NSSO 인용)","https://etvbharat.com/en/!opinion/dream-of-housing-for-all-and-the-potentials-of-rental-housing-in-indian-cities-enn24062005760"],
+["임대 유형","Square Yards","https://www.squareyards.com/post-property/to-rent/furnished-vs-unfurnished"],
+["벵갈루루 완전 가구 증가","Guarented","https://www.guarented.com/blog/why-tenants-are-fleeing-unfurnished-flats-in-hsr-and-indiranagar"],
+["단지 이사 규칙","NoBrokerHood","https://www.nobrokerhood.com/blog/shifting-charges-in-housing-society/"],
+["단지 이사 규칙(구르가온)","Boxnmove","https://boxnmove.com/blog/rwa-rules-packers-movers-gurgaon"],
+["엘리베이터·인양 비용","ShiftCompare","https://shiftcompare.pages.dev/blog/high-rise-apartment-moving-tips-gurgaon/"],
+["벵갈루루 세입자 실수","KOTS","https://www.kots.world/blog/movers-packers-bangalore-rental-mistakes"],
+["냉장고 반입 실패 사례","NDTV Shopping","https://www.ndtvshopping.com/appliances/8-tips-on-buying-a-refrigerator-online-and-from-samsung-godrej-to-lg-check-top-5-now-8658857"],
+["델리 세입자 설문","Boxnmove","https://boxnmove.com/blog/fears-about-packers-and-movers-in-delhi-2025"],
+["이사 업체 시장","SiliconIndia","https://startup.siliconindia.com/viewpoint/cxoinsights/pioneering-disruption-in-the-indian-relocation-market-nwid-41549.html"],
+["NoBroker 이사","Lokmat Times","https://www.lokmattimes.com/business/nobroker-packers-movers-sets-new-benchmark-with-100-damage-delay-protection/amp"],
+["NoBroker 가전 설치","NoBroker","https://www.nobroker.in/appliance-services-in-chennai"],
+["LG 에어컨 재설치","LG India","https://www.lg.com/in/magazine/ac-installation-service-repair-guide/"],
+["BEST Care 약관","Flipkart","https://www.flipkart.com/pages/lg-ew-tnc"],
+["LG 말레이시아 이전·재설치","LG Malaysia","https://www.lg.com/my/lg-subscribe/installation-and-reinstallation"],
+["개인정보(DPDP)","인도 정부 PIB","https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"]];
+const tb=document.getElementById('links');
+L.forEach(([k,n,u])=>{const tr=tb.insertRow();tr.insertCell().textContent=k;const td=tr.insertCell();const a=document.createElement('a');a.href=u;a.textContent=n;a.target='_blank';a.rel='noopener';td.append(a);});
+}</script>
+</body></html>

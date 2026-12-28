@@ -1,0 +1,348 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LG 동남아 시장 이해 — HomeReady 동남아 진입 검토</title>
+<style>
+/* VOICE 차분한 사내 리포트 · IDEA 인도·브라질 리포트와 같은 카드형 리포트(동남아판)
+   PICTURE 매출 막대·점유율 막대·가설 판정 배지 · COLOUR 흰 바탕, 장마다 강조색(현황 파랑·기회 초록·도전 주황·결론 보라)
+   TYPE Pretendard 계열 본문 + 명조 제목 · LAYOUT 1000px 단일 컬럼, 카드·콜아웃·인사이트 박스 */
+:root{color-scheme:light;--color-fg:#1f1e1c;--color-fg-muted:#6b6862;--color-panel:#faf9f7;--color-border-line:#e3e0da;
+--font-serif:'Noto Serif KR','Noto Serif CJK KR','AppleMyungjo','Batang',serif;--font-sans:'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif;
+--fs-cap:12.5px;--fs-body:14.5px;--fs-h:21px;--fs-title:30px;--radius:8px;--grid:#eeece8;--acc:#c8553d;
+--now:#3b6fd8;--opp:#3a8f5c;--risk:#d4772c;--end:#6b5bd2}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#fff;color:var(--color-fg);font-family:var(--font-sans);font-size:var(--fs-body);overflow-x:clip;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{display:flex;flex-direction:column;gap:26px;max-width:1000px;margin:0 auto;padding:32px 20px 60px}
+.eyebrow{color:var(--color-fg-muted);font-size:var(--fs-cap);margin:0}
+.title{font-family:var(--font-serif);font-weight:600;font-size:var(--fs-title);line-height:1.25;margin:4px 0 10px;text-wrap:balance}
+.lede{line-height:1.75;margin:0}
+.toc{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:var(--fs-cap)}
+.toc a{color:var(--color-fg-muted);text-decoration:none;border-bottom:1px solid var(--color-border-line)}
+.sec{display:flex;flex-direction:column;gap:14px}
+.sec h2{font-size:var(--fs-h);font-weight:600;margin:0;padding-bottom:6px;border-bottom:2px solid var(--acc)}
+.s-now{--acc:var(--now)}.s-opp{--acc:var(--opp)}.s-risk{--acc:var(--risk)}.s-end{--acc:var(--end)}.s-src{--acc:#8a867f}
+.kicker{color:var(--color-fg-muted);font-size:var(--fs-cap);margin:0}
+.card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--radius);padding:16px}
+.card h3{font-size:16.5px;font-weight:600;margin:0 0 8px}
+.card h4{font-size:var(--fs-body);font-weight:600;margin:14px 0 6px}
+.card p,.sec>p{line-height:1.7;margin:0 0 10px}
+.card ul,.callout ul{margin:4px 0 0;padding-left:18px;line-height:1.75}
+.note{color:var(--color-fg-muted);font-size:var(--fs-cap);line-height:1.55;margin:6px 0 0}
+.callout{border-left:3px solid var(--acc);padding:8px 12px;background:var(--color-panel);border-radius:0 var(--radius) var(--radius) 0;line-height:1.7}
+.insight{margin-top:8px;padding:10px 12px;border-radius:var(--radius);background:color-mix(in srgb,var(--acc) 10%,transparent);line-height:1.6}
+.glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.glance .card{border-top:4px solid var(--acc)}
+.glance b.lab{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bars{display:flex;flex-direction:column;gap:10px}
+.row-lab{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;line-height:1.35}
+.row-sub{color:var(--color-fg-muted);font-size:var(--fs-cap)}
+.row-bar{display:flex;align-items:center;gap:8px;margin-top:4px}
+.track{flex:1;height:13px;border-radius:3px;background:var(--grid);overflow:hidden;position:relative}
+.fill{height:100%;background:var(--c,var(--acc));border-radius:3px}
+.fill.muted{background:#bdb8ae}
+.val{min-width:84px;font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.tbl{border-collapse:collapse;width:100%;font-size:13px}
+.tbl th,.tbl td{padding:7px 8px;border-bottom:1px solid var(--color-border-line);text-align:left;vertical-align:top;line-height:1.5}
+.tbl thead th{font-weight:600;color:var(--color-fg-muted)}
+.tbl td:first-child{font-weight:600}
+.num{text-align:right!important;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:10.5px;line-height:1.5;padding:0 6px;border-radius:9px;border:1px solid var(--color-border-line);color:var(--color-fg-muted);background:#fff;white-space:nowrap;font-weight:400}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 9px;border-radius:10px;white-space:nowrap}
+.ok{background:#e5f4e4;color:#2c6e3f}.part{background:#f9eeda;color:#8a5a12}.no{background:#fbebeb;color:#a33a2b}
+.n{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px;background:var(--acc);color:#fff;font-size:12px;margin-right:6px;font-weight:600}
+.final{border:1px solid var(--color-border-line);border-radius:var(--radius);padding:16px;background:color-mix(in srgb,var(--end) 9%,var(--color-panel));font-size:15.5px;line-height:1.75}
+.links td{word-break:break-all;font-size:12px}.links td:first-child{word-break:keep-all;white-space:nowrap}
+.links a{color:inherit}
+.scroll{overflow-x:auto}
+.dots{letter-spacing:2px;color:var(--end);font-size:15px;white-space:nowrap}.dots i{color:#d8d4cc;font-style:normal}
+mark{background:#fff0a3;color:inherit;padding:1px 3px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+@media(max-width:760px){.glance,.grid2{grid-template-columns:minmax(0,1fr)}.links td:first-child{white-space:normal}}
+@media print{.page{display:block}.page>*{margin-bottom:24px}.card,.callout,.insight,.final,.tbl tr{break-inside:avoid}h2,h3{break-after:avoid}}
+.judge{background:#ece8f6;color:#5b4a9e}
+.guide{font-size:13px;color:#6b665d;background:#f4f2ee;border-radius:8px;padding:8px 12px;margin:10px 0 0}
+.guide .badge{font-size:11px}
+</style></head><body><div class="page">
+
+<header>
+<p class="eyebrow">LG HomeReady · 해외 진입 검토 · 동남아 시장(말레이시아·싱가포르 중심) · 공개 자료 기준 2026년 11월 24일</p>
+<h1 class="title">동남아에서 HomeReady는 '구독 고객의 이사'를 붙잡는 도구가 될 수 있는가</h1>
+<p class="lede">인도·브라질에서 HomeReady는 <b>가전을 사는 순간</b>에 붙는 서비스였다. 동남아는 다르다. LG는 이 지역에 <b>구독</b>으로 들어가 있다. 말레이시아에서는 2019년부터 구독을 운영해 누적 30만 대를 넘겼고, 태국·싱가포르·베트남으로 넓히고 있다. 구독에서는 가전이 LG 소유라서, 고객이 이사하면 <b>LG가 철거·재설치를 맡는다</b>. 그런데 지금 LG 말레이시아는 이 재설치를 유료로 하고, 접근이 어려운 곳은 거절할 수 있으며, 콘도·아파트는 익일 배송 대상에서 뺀다. <mark>그래서 동남아에서 HomeReady는 <b>신규 구독의 반입 판정</b>과 <b>구독 고객의 이사 지원</b>을 함께 맡는 도구로 본다. 말레이시아는 본격 검토, 싱가포르는 도면 데이터 시연 시장으로 본다.</mark></p>
+<p class="guide"><b>읽는 법</b> · 표와 목록은 출처가 있는 <b>사실</b>이다. '→' 상자와 <span class="badge judge">판단</span> 표시가 붙은 내용은 그 사실에서 끌어낸 <b>팀의 해석</b>이다. 해석은 4장 '시사점'에 모았다.</p>
+<nav class="toc"><a href="#glance">한눈에 보기</a><a href="#now">1. 현황</a><a href="#opp">2. 기회</a><a href="#risk">3. 도전·한계</a><a href="#end">4. 결론</a><a href="#src">출처와 기준</a></nav>
+</header>
+
+<section id="glance" class="sec">
+<h2>한눈에 보기</h2>
+<div class="glance">
+<div class="card s-now"><b class="lab">현황</b>LG는 동남아에 구독으로 자리 잡았다. 말레이시아 누적 30만 대·전용 매장 130곳, 태국 가입자 3만 명. 다만 정수기 렌탈은 코웨이가 말레이시아 계정 339만 개로 압도적이다.</div>
+<div class="card s-opp"><b class="lab">기회</b>구독 고객이 이사하면 LG가 재설치를 맡는 구조가 이미 있다. 싱가포르는 국민 77%가 사는 공공주택(HDB)의 도면을 누구나 살 수 있어, 반입 판정 데이터로 쓰기 좋다.</div>
+<div class="card s-risk"><b class="lab">도전·한계</b>나라마다 주거 형태가 크게 다르다(말레이시아 단독 73%, 베트남 단독 대부분, 싱가포르 공공아파트 77%). 반입 실패 사례는 공개 자료로 찾지 못해, 근거는 배송 정책 중심이다.</div>
+</div>
+<div class="callout" style="--acc:#8a867f"><b>범위와 검증한 가설</b>
+<ul>
+<li><b>깊게 본 나라:</b> 말레이시아(구독 1호 시장), 싱가포르(도면 데이터) · <b>짧게 본 나라:</b> 태국, 베트남, 인도네시아 · 대만은 동남아가 아니라 이번 범위에서 뺐다</li>
+<li>H1 LG는 동남아에서 구독 기반이 있다 · H2 이사 때 반입·재설치 문제가 생긴다 · H3 구독 고객이 이사하면 LG가 재설치를 맡는다</li>
+<li>H4 반입 판정에 쓸 도면 데이터가 있다 · H5 경쟁사는 이사·반입 판정 서비스가 없다 · H6 고객은 월 납부형 서비스에 익숙하다</li>
+</ul>판정은 4장에 있다.</div>
+</section>
+
+<section id="now" class="sec s-now">
+<h2>1. 현황 — LG 동남아 사업과 주거 환경</h2>
+<p class="kicker">LG는 동남아에서 가전을 '파는' 회사이자 '빌려주고 관리하는' 회사다. 주거 형태는 나라마다 크게 다르다.</p>
+
+<article class="card">
+<h3>1-1. LG 구독 사업 — 말레이시아에서 시작해 동남아로</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>나라</th><th>시작</th><th>규모</th><th>특징</th></tr></thead><tbody>
+<tr><td>말레이시아</td><td>2019년(정수기) → 2023년 대형 가전</td><td>누적 <b>30만 대</b>, 월 판매 1만 건 돌파(2025년 5월), 전용 매장 <b>130곳</b>(2026년 6월)</td><td>15개 제품군·60여 모델. 2025년 'LG Rent-Up'에서 'LG Subscribe'로 이름 변경. 말레이시아 최대 가전 구독 매장망</td></tr>
+<tr><td>태국</td><td>2024년 말 전후(2025년 1주년)</td><td>가입자 <b>3만 명</b>, 1년 만에 매출 10배</td><td>14개 제품군·약 100개 모델. 고객 절반 이상이 2개 이상 구독. 체험센터 6개 도시, 연말 오프라인 구독 채널 약 100곳 목표</td></tr>
+<tr><td>싱가포르</td><td>2025년 8월</td><td>첫 구독 전용 매장</td><td>스타일러·세탁기·냉장고·공기청정기 구독, 정기 관리 'LG 케어십'</td></tr>
+<tr><td>베트남</td><td>운영 중</td><td>규모 비공개</td><td>2026년 호찌민 '집들이 by LG' 체험 매장 운영</td></tr>
+<tr><td>인도네시아</td><td>—</td><td>구독 운영국 목록에 없음</td><td>2026년 '집들이 by LG' 캠페인 대상</td></tr>
+</tbody></table></div>
+<p class="note">LG전자 전체 구독 매출은 2025년 약 2.5조 원(+29%). 해외 구독은 2025년 약 40% 성장. 2030년 6조 원 이상이 목표다.</p>
+<div class="insight">→ 동남아에서 LG의 진입점은 매장 판매보다 <b>구독</b>이다. 말레이시아는 LG가 '구독 성공 모델'로 정리해 다른 나라로 옮기려는 기준 시장이다.</div>
+</article>
+
+<article class="card">
+<h3>1-2. 법인 규모와 시장 위치</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>법인(2025)</th><th>매출</th><th>순이익</th><th>메모</th></tr></thead><tbody>
+<tr><td>베트남</td><td class="num">5조 9,679억 원 (+5.9%)</td><td class="num">2,049억 원 (+17.9%)</td><td>하이퐁 생산 거점</td></tr>
+<tr><td>인도네시아</td><td class="num">3조 3,300억 원 (+0.8%)</td><td class="num">795억 원 (+0.2%)</td><td>탕그랑·베카시 공장(냉장고·세탁기·TV 등)</td></tr>
+<tr><td>태국</td><td class="num">2조 359억 원 (+12.9%)</td><td class="num">637억 원 (-9.3%)</td><td>세탁기 <b>26년 연속 1위(34.9%)</b>, 양문형 냉장고 27.7%(LG 태국 발표)</td></tr>
+<tr><td>말레이시아·싱가포르</td><td colspan="2">공개 수치 없음</td><td>판매 법인. 2000년 설립(말레이시아)</td></tr>
+</tbody></table></div>
+<p class="note">베트남·인도네시아·태국은 LG전자가 공개하는 주요 생산 법인 실적이라 수출분이 섞여 있다. 나라별 내수 판매 규모와는 다르다.</p>
+<ul>
+<li><b>TV:</b> 동남아 TV 시장에서 LG·삼성 합산 <b>50.4%</b>(Euromonitor, 판매량).</li>
+<li><b>중국계의 추격:</b> 동남아 냉장고 44.7%(2020년 30.1%), 세탁·건조기 21.2%. 말레이시아 TV는 36.1%(5년 전 15.1%). 반면 싱가포르의 주요 가전은 4.3%에 머문다.</li>
+</ul>
+<div class="insight">→ 태국은 LG가 세탁기 1위인 '인도형' 시장이다. 말레이시아·싱가포르는 판매 점유율이 공개되지 않아, 구독 지표로 LG의 기반을 판단할 수밖에 없다.</div>
+</article>
+
+<article class="card">
+<h3>1-3. 말레이시아 시장 — 렌탈 문화가 먼저 있었다</h3>
+<ul>
+<li><b>코웨이:</b> 2006년 진출해 18년째 정수기 렌탈 1위. 2025년 말레이시아 법인 매출 <b>1조 4,095억 원</b>, 해외 계정 402만 개 중 <b>339만 개</b>가 말레이시아(2025년 상반기). 최근 에어컨·세탁건조기로 넓히고 있다.</li>
+<li><b>쿠쿠:</b> 말레이시아 법인이 2025년 현지 증시에 상장. 1분기 매출 962억 원.</li>
+<li><b>LG의 차별점(LG 설명):</b> 최대 구독 매장망 + 가장 넓은 제품 구성. 정수기 중심이던 시장에 냉장고·세탁기·에어컨을 넣었다.</li>
+<li><b>판매 채널:</b> 대형 가전은 상담·설치 때문에 오프라인 판매점이 여전히 주도하고, 온라인이 가격 경쟁으로 커지고 있다(Euromonitor).</li>
+</ul>
+<div class="insight">→ 말레이시아 고객은 '월 납부 + 방문 관리'에 이미 익숙하다(H6). 경쟁은 가전 브랜드보다 <b>렌탈 회사</b>와 벌어진다.</div>
+</article>
+
+<article class="card">
+<h3>1-4. 말레이시아 주거·이사 — 단독주택이 많고, 고층은 수도권에 몰려 있다</h3>
+<table class="tbl"><thead><tr><th>항목</th><th>내용</th><th>지역</th></tr></thead><tbody>
+<tr><td>주거 형태</td><td>주거 단위 중 <b>단독(landed) 73.1%</b>, 고층(high-rise) 22.8%, 기타 4.1%(2020 센서스). 고층은 셀랑고르·쿠알라룸푸르·페낭에 몰려 있다</td><td><span class="tag">전국</span> <span class="tag">수도권</span></td></tr>
+<tr><td>세입 비중</td><td>가구의 19.7%가 세입(2024)</td><td><span class="tag">전국</span></td></tr>
+<tr><td>단지 이사 규칙</td><td>콘도는 '공동관리기구(JMB)·관리법인(MC)'이 지역 법(Strata Management Act 2013) 아래 자체 규칙을 정한다. 이사 때 <b>엘리베이터 예약과 이사 보증금</b>을 관리사무소에 내는 것이 일반적이다(보증금 RM300 예시)</td><td><span class="tag">콘도</span></td></tr>
+</tbody></table>
+<div class="callout" style="margin-top:12px"><b>배송·재설치 정책 — LG 말레이시아도 '고객이 확인하라'고 한다</b>
+<div class="scroll"><table class="tbl" style="margin-top:6px"><thead><tr><th>정책</th><th>내용</th></tr></thead><tbody>
+<tr><td>LG 익일 배송·설치</td><td>클랑밸리 일부 지역 대상. <b>콘도, 아파트, 오피스 건물, 경비가 있는 단지, 특별 허가가 필요한 곳은 제외</b>. 관리사무소 허가·출입·주차 준비는 <b>전적으로 고객 책임</b>이고, 출입 문제로 배송을 못 하면 추가 비용이 붙을 수 있다</td></tr>
+<tr><td>LG 구독 재설치(이사)</td><td>대형 가전은 LG 공인 업체나 LG 기사가 맡는다. 냉장고·세탁기의 철거·재설치는 <b>유료</b>. 엘리베이터 없는 건물 1층(한국식 2층) 이상은 RM100 추가. 직접 옮기면 LG에 새 주소를 알려야 하고, 접근 제한 지역으로의 이전은 <b>LG가 거절할 수 있다</b></td></tr>
+<tr><td>삼성 말레이시아</td><td>제품이 들어가는지 확인하는 것은 <b>고객 책임</b>. 엘리베이터가 없으면 층수에 따라 RM50~80 추가(동말레이시아 설치 기준)</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:4px">반입 실패 사례(불만 글)는 공개 자료로 찾지 못했다. 이 표는 '문제가 있다'는 직접 증거가 아니라, 제조사들이 통로·층수·단지 조건을 <b>위험 요인으로 보고 정책에 써 넣었다</b>는 근거다.</p></div>
+<div class="insight">→ 인도와 같은 패턴이다. LG는 통로·단지 조건의 확인 책임을 고객에게 두고, 위험한 곳(콘도·아파트)은 빠른 배송에서 뺀다. 구독 고객이 이사할 때도 재설치는 유료이고 거절될 수 있다(H3: 맞음, 단 유료).</div>
+</article>
+
+<article class="card">
+<h3>1-5. 싱가포르 — 도면이 표준화된 나라</h3>
+<table class="tbl"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>가구·주거</td><td>거주 가구 148.7만(2025). <b>77.2%가 공공주택(HDB)</b>, 그중 4룸이 31.2%로 가장 많다. 자가 비율 91.2%</td></tr>
+<tr><td>도면 데이터</td><td>HDB 도면은 <b>HDB 온라인 서비스에서 세대별로 구매</b>할 수 있다(약 5~6 싱가포르 달러, 대부분 즉시 다운로드). 공공 재판매 매물 목록에도 <b>원래 도면</b>이 함께 올라간다</td></tr>
+<tr><td>통로 크기</td><td>HDB 엘리베이터 문 폭은 보통 약 0.8m, 현관문은 약 0.9m(가구 판매사 안내). 오래된 동은 더 좁을 수 있다</td></tr>
+<tr><td>이사 규칙</td><td>HDB 화물 엘리베이터는 <b>타운 카운슬</b>에 미리 예약하고 보증금을 내는 경우가 많다. 콘도도 엘리베이터 예약 보증금과 정해진 시간대가 있다</td></tr>
+<tr><td>LG 설치 요금표</td><td>HDB 계단 2개 층까지 무료, 3층부터 층당 10달러. 단독주택 2층부터 30달러. <b>창문 반입이나 좁은 계단으로 4~8명이 필요하면 30~200달러(현장 견적)</b></td></tr>
+<tr><td>LG 구독</td><td>2025년 8월 첫 구독 전용 매장 개점</td></tr>
+</tbody></table>
+<div class="insight">→ 싱가포르는 <b>집 도면과 통로 기준이 공공 데이터로 표준화</b>돼 있고, LG도 창문 반입까지 <b>작업별 가격표</b>를 이미 갖고 있다. 판정과 작업 할당을 함께 시연하기 가장 좋은 환경이다(H4: 싱가포르만 맞음). 다만 시장은 작다(148.7만 가구).</div>
+</article>
+
+<article class="card">
+<h3>1-6. 태국·베트남·인도네시아 — 짧은 프로필</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>나라</th><th>LG 위치</th><th>주거·시장 메모</th><th>HomeReady 관점</th></tr></thead><tbody>
+<tr><td>태국</td><td>세탁기 1위(34.9%), 구독 3만 명·빠른 성장</td><td>세탁·건조기 중국계 23.2%로 상승. 구독에 세탁조 고압 세척 등 현지형 관리 포함</td><td>말레이시아 다음 후보. 구독 고객 이사 지원 모델을 옮기기 쉽다</td></tr>
+<tr><td>베트남</td><td>생산 거점, 구독 운영 중</td><td>2019 센서스 기준 아파트 거주 2.2%. 호찌민도 단독주택 86.1%, 아파트 6.9%. 다만 하노이·호찌민에서 아파트 공급이 크게 늘고 있다</td><td>단독주택의 문·계단 판정이 기본. 아파트는 성장 중인 선택 항목</td></tr>
+<tr><td>인도네시아</td><td>35년 진출, 현지 공장</td><td>2조식 세탁기·2도어 냉장고 수요가 여전하고, 드럼세탁기·양문형 수요도 함께 큰다. 에어컨은 중국계가 34.5%로 일본계를 앞질렀다</td><td>구독이 아직 없어 우선순위 낮음</td></tr>
+</tbody></table></div>
+</article>
+</section>
+
+<section id="opp" class="sec s-opp">
+<h2>2. 기회 — HomeReady가 붙을 자리</h2>
+<p class="kicker">구독은 LG가 이사까지 책임지는 구조다. HomeReady는 그 책임을 미리 예측 가능한 서비스로 바꿀 수 있다.</p>
+<div class="grid2">
+<div class="card"><h3><b class="n">1</b>구독 고객 기반이 이미 있다</h3><p>말레이시아 누적 30만 대, 태국 3만 명. 이 고객들은 이사할 때 <mark><b>LG에 재설치를 요청해야 하는</b></mark> 사람들이다. 새로 모아야 하는 고객이 아니다.</p></div>
+<div class="card"><h3><b class="n">2</b>재설치 서비스가 이미 있다</h3><p>LG 말레이시아는 구독 가전의 철거·재설치를 운영한다. 지금은 유료이고 현장에서 비용이 정해진다. HomeReady가 새 집의 반입 경로를 미리 판정하면, <b>작업과 비용을 이사 전에 확정</b>할 수 있다.</p></div>
+<div class="card"><h3><b class="n">3</b>LG가 고객에게 넘긴 확인 책임</h3><p>콘도·아파트는 익일 배송에서 빠지고, 관리사무소 허가는 고객 몫이다. 인도와 같은 공백이다. HomeReady가 '단지 규칙·엘리베이터 예약'까지 안내하면 콘도 고객도 빠른 배송 대상에 넣을 수 있다.</p></div>
+<div class="card"><h3><b class="n">4</b>싱가포르는 도면 데이터 시연에 최적</h3><p>국민 77%가 사는 HDB의 도면을 세대별로 구할 수 있다. <b>'주소만 넣으면 반입 판정'</b>을 실제 데이터로 보여 줄 수 있는 거의 유일한 시장이다.</p></div>
+<div class="card"><h3><b class="n">5</b>LG가 이미 '구독 운영 고도화'를 확산 중</h3><p>LG는 말레이시아에서 배송·설치 약속 이행률을 높이고(첫 방문 81%→84%, 최종 설치 93.2%→99.7%), 고객 만족 지표(T-NPS)와 '안심 리포트'를 태국·싱가포르·베트남으로 옮기려 한다. HomeReady는 그 운영 체계 위에 얹을 수 있다.</p></div>
+<div class="card"><h3><b class="n">6</b>설치 작업별 가격표가 있다</h3><p>싱가포르 LG는 계단 층수, 창문 반입, 인력 4~8명 작업까지 요금표를 공개한다. 브라질 리포트에서 제안한 '표준 작업 목록과 가격'이 여기에는 <b>이미 있다</b>.</p></div>
+</div>
+<article class="card">
+<h3>동남아판 HomeReady — 인도·브라질판과 달라야 할 점 <span class="badge judge">판단</span></h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>항목</th><th>동남아판(말레이시아·싱가포르)</th><th>인도판 / 브라질판</th></tr></thead><tbody>
+<tr><td>핵심 고객</td><td><b>구독 신규 고객 + 이사하는 기존 구독 고객</b></td><td>가전을 사는 고객</td></tr>
+<tr><td>진입점</td><td>구독 매장 상담 + 구독 고객 이사 신청 화면</td><td>매장 FIT CHECK / 온라인 장바구니</td></tr>
+<tr><td>반입 판정</td><td>말레이시아: 단독주택 문·계단 기본 + 콘도 규칙 · 싱가포르: HDB 도면 자동 판정</td><td>반입 경로 판정(사용자 입력 중심)</td></tr>
+<tr><td>새 단계</td><td>콘도 엘리베이터 예약·보증금, HDB 타운 카운슬 화물 엘리베이터 예약 안내</td><td>단지 이사 규칙(인도) / 인양 일정(브라질)</td></tr>
+<tr><td>실행</td><td>구독 설치·재설치 조직(LG 기사 + 공인 업체)</td><td>직영 기사(인도) / 공인 업체 할당(브라질)</td></tr>
+<tr><td>성과 지표</td><td><b>이사 후 구독 유지율</b>, 재설치 1회 완료율</td><td>반품·설치 실패 감소, 구매 전환</td></tr>
+</tbody></table></div>
+</article>
+</section>
+
+<section id="risk" class="sec s-risk">
+<h2>3. 도전·한계 — 무엇이 걸림돌인가</h2>
+<p class="kicker">렌탈 강자와의 경쟁, 나라마다 다른 주거, 그리고 이사 문제의 직접 근거 부족이 걸림돌이다.</p>
+<div class="grid2">
+<div class="card"><h3><b class="n">1</b>렌탈 강자가 있다</h3><p>코웨이는 말레이시아에서만 계정 339만 개로 LG 누적 30만 대의 10배가 넘는다. 에어컨·세탁건조기로 영역을 넓히고 있어, 대형 가전 구독에서도 경쟁이 커질 수 있다.</p></div>
+<div class="card"><h3><b class="n">2</b>중국계의 가격 공세</h3><p>동남아 냉장고에서 중국계 비중이 44.7%로 올랐고, 태국 세탁·건조기와 인도네시아 에어컨에서도 빠르게 늘었다. 구독료도 가격 비교 대상이 된다.</p></div>
+<div class="card"><h3><b class="n">3</b>나라마다 주거가 다르다</h3><p>말레이시아는 단독 73%, 베트남은 단독이 대부분, 싱가포르는 공공아파트 77%다. 한 서비스로 묶되 <b>나라별로 판정 항목과 데이터 출처를 바꿔야</b> 한다.</p></div>
+<div class="card"><h3><b class="n">4</b>이사 비용을 누가 내나</h3><p>지금 재설치는 유료다. 무료로 바꾸면 LG 비용이 늘고, 유료로 두면 이사가 구독 해지 사유가 될 수 있다. 가격 설계가 필요하다.</p></div>
+<div class="card"><h3><b class="n">5</b>개인정보 규제</h3><p>도면·주소·집 사진은 개인정보다. 말레이시아·싱가포르·태국·베트남 모두 개인정보보호법이 있어 나라별 동의 설계가 필요하다(별도 검토).</p></div>
+<div class="card"><h3><b class="n">6</b>자료의 한계</h3><ul style="margin:0">
+<li>말레이시아·싱가포르 법인 매출과 가전 점유율은 공개 수치 없음</li>
+<li>반입 실패 사례는 찾지 못함. 근거는 제조사 배송·재설치 정책</li>
+<li>'이사가 구독 해지 사유가 된다'는 확인되지 않은 가설</li>
+<li>베트남·인도네시아·태국 법인 실적은 생산 법인 기준(수출 포함)</li></ul></div>
+</div>
+</section>
+
+<section id="end" class="sec s-end">
+<h2>4. 결론 — 가설 판정과 시사점</h2>
+<div class="scroll"><table class="tbl"><thead><tr><th>가설</th><th>판정</th><th>근거</th></tr></thead><tbody>
+<tr><td>H1 LG는 동남아에서 구독 기반이 있다</td><td><span class="badge ok">맞음</span></td><td>말레이시아 누적 30만 대·매장 130곳, 태국 3만 명. 단 코웨이보다 훨씬 작다</td></tr>
+<tr><td>H2 이사 때 반입·재설치 문제가 생긴다</td><td><span class="badge part">부분(정책 근거)</span></td><td>LG·삼성 정책에 층수·엘리베이터·콘도 조건과 추가 비용이 명시됨. 사례 근거는 없음</td></tr>
+<tr><td>H3 구독 고객이 이사하면 LG가 재설치를 맡는다</td><td><span class="badge ok">맞음(유료)</span></td><td>LG 말레이시아 재설치 서비스. 유료이고 접근 제한 지역은 거절 가능</td></tr>
+<tr><td>H4 반입 판정에 쓸 도면 데이터가 있다</td><td><span class="badge part">부분</span></td><td>싱가포르 HDB 도면은 세대별 구매 가능. 말레이시아 등은 확인 못 함</td></tr>
+<tr><td>H5 경쟁사는 이사·반입 판정 서비스가 없다</td><td><span class="badge part">부분(미확인)</span></td><td>렌탈 회사는 관리 중심. 반입 판정 서비스는 찾지 못함</td></tr>
+<tr><td>H6 고객은 월 납부형 서비스에 익숙하다</td><td><span class="badge ok">맞음</span></td><td>말레이시아 렌탈 문화(코웨이 18년 1위), 태국 구독 빠른 성장</td></tr>
+</tbody></table></div>
+<h3 style="font-size:16.5px;margin:18px 0 0">공통 점수표 — 네 나라 비교</h3>
+<p class="note" style="margin:0">5개 기준을 1~3점으로 매긴다. '경쟁 여유'는 비슷한 서비스가 적을수록 높다. 공개 자료 기준 예비 점수이며, <b>시장 크기는 점수에 들어가지 않는다</b>(싱가포르는 148.7만 가구).</p>
+<div class="scroll"><table class="tbl"><thead><tr><th>기준</th><th>인도</th><th>브라질</th><th>말레이시아</th><th>싱가포르</th><th>말레이시아·싱가포르 근거</th></tr></thead><tbody>
+<tr><td>LG 기반</td><td><span class="dots">●●●</span></td><td><span class="dots">●<i>●●</i></span></td><td><span class="dots">●●<i>●</i></span></td><td><span class="dots">●<i>●●</i></span></td><td>말: 구독 30만 대·매장 130곳, 판매 점유율 비공개 · 싱: 구독 2025년 시작</td></tr>
+<tr><td>문제 존재</td><td><span class="dots">●●<i>●</i></span></td><td><span class="dots">●●<i>●</i></span></td><td><span class="dots">●●<i>●</i></span></td><td><span class="dots">●●<i>●</i></span></td><td>둘 다 정책 근거(콘도 제외, 층수·창문 반입 요금). 사례 없음</td></tr>
+<tr><td>실행 기반</td><td><span class="dots">●●<i>●</i></span></td><td><span class="dots">●●<i>●</i></span></td><td><span class="dots">●●●</span></td><td><span class="dots">●●●</span></td><td>말: 구독 설치·재설치 조직, 전담 차량 · 싱: 작업별 가격표</td></tr>
+<tr><td>데이터</td><td><span class="dots">●<i>●●</i></span></td><td><span class="dots">●<i>●●</i></span></td><td><span class="dots">●<i>●●</i></span></td><td><span class="dots">●●●</span></td><td>싱: HDB 도면 세대별 구매 가능 · 말: 공개 도면 확인 못 함</td></tr>
+<tr><td>경쟁 여유</td><td><span class="dots">●●<i>●</i></span></td><td><span class="dots">●●<i>●</i></span></td><td><span class="dots">●●<i>●</i></span></td><td><span class="dots">●●<i>●</i></span></td><td>렌탈 강자는 있으나 반입 판정 서비스는 찾지 못함</td></tr>
+<tr><td>합계</td><td><b>10 / 15</b></td><td><b>8 / 15</b></td><td><b>10 / 15</b></td><td><b>11 / 15</b></td><td>싱가포르는 데이터로, 말레이시아는 실행 기반으로 점수를 얻는다</td></tr>
+</tbody></table></div>
+
+<h3 style="font-size:18px;margin:22px 0 4px">시사점 — HomeReady 관점의 해석 <span class="badge judge">판단</span></h3>
+<p class="note" style="margin:0 0 8px">아래는 위의 가설 판정과 점수표에서 끌어낸 팀의 해석이다. 근거는 1~3장에 있다.</p>
+<div class="final"><b>결론.</b> 동남아에서 HomeReady는 <b>'구독 고객이 이사해도 계약을 이어가게 하는 도구'</b>로 볼 수 있다. 말레이시아는 구독 고객 30만 대와 재설치 조직이 이미 있어 <b>인도와 첫 시장 자리를 다툴 만하다</b>고 본다. 싱가포르는 시장은 작지만 HDB 도면과 작업별 가격표가 있어 <b>'주소만 넣으면 판정'을 시연하는 데이터 시장</b>으로 적합하다. <mark>권장 위치: 말레이시아는 인도와 함께 1차 후보, 싱가포르는 시연(데모) 시장, 태국은 말레이시아 다음 확장 후보.</mark></div>
+
+<article class="card" style="--acc:var(--opp)">
+<h3>HomeReady의 동남아 역할 — 구독을 이사 너머로 잇는 도구</h3>
+<p><mark><b>"인도에서는 1위를 지키는 도구, 브라질에서는 점유율을 여는 도구, 동남아에서는 구독을 이어가게 하는 도구."</b></mark></p>
+<ol style="margin:0 0 8px;padding-left:18px;line-height:1.75">
+<li><b>구조:</b> 구독 가전은 LG 소유라서, 고객이 이사하면 LG가 철거·재설치를 해야 한다.</li>
+<li><b>지금의 공백:</b> 재설치는 유료이고, 새 집에 들어가는지는 현장에서 알게 되며, 접근이 어려우면 거절될 수 있다.</li>
+<li><b>위험(가설):</b> 이 과정이 번거롭거나 비싸면 이사가 <b>구독 해지 시점</b>이 될 수 있다.</li>
+<li><b>해법:</b> 이사 전에 새 집 반입 경로·단지 규칙을 판정하고, 철거·재설치 일정과 비용을 확정해 준다.</li>
+<li><b>결과:</b> 이사가 해지 사유가 아니라 <b>추가 구독의 기회</b>(새 집에 맞는 제품 추천)가 된다.</li>
+</ol>
+<p class="note" style="margin:0">'이사가 구독 해지로 이어진다'는 공개 자료로 확인되지 않았다. 멘토링에서 이사 관련 해지 비율을 확인해야 하는 핵심 가설이다.</p>
+</article>
+
+<article class="card" style="--acc:var(--end);margin-top:14px">
+<h3>점수표가 보여주지 않는 것 — 수월함과 전략적 필요성</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>나라</th><th>수월함</th><th>전략적 필요성</th><th>역할</th></tr></thead><tbody>
+<tr><td>인도</td><td><span class="badge ok">높음</span> 1위, 설치 직영, 매장 진입</td><td><span class="badge part">중간</span> 1위 수성, 매출 정체 돌파</td><td>첫 출시 후보(판매형 검증)</td></tr>
+<tr><td>말레이시아</td><td><span class="badge ok">높음</span> 구독 30만 대, 재설치 조직</td><td><span class="badge ok">높음</span> 구독은 LG의 핵심 성장 사업(2030년 6조 원 목표), 이사 시 구독 유지가 걸림</td><td><b>첫 출시 후보(구독형 검증)</b></td></tr>
+<tr><td>싱가포르</td><td><span class="badge ok">높음</span> 도면·가격표 완비</td><td><span class="badge part">낮음~중간</span> 시장이 작고 구독 초기</td><td>데이터 시연 시장</td></tr>
+<tr><td>브라질</td><td><span class="badge part">낮음</span> 추격자, 외부 설치</td><td><span class="badge ok">높음</span> 공장 투자·점유율 20% 목표</td><td>2차 확장 시장</td></tr>
+</tbody></table></div>
+<p class="note" style="margin:6px 0 8px">'전략적 필요성'은 투자·목표·실적에서 읽어 낸 판단이다. LG가 이런 서비스가 필요하다고 직접 밝힌 적은 없다.</p>
+<div class="insight">→ <b>잠정 판단:</b> 첫 출시는 두 갈래로 검증할 수 있다. <b>인도</b>에서는 '살 때 판정'(판매형), <b>말레이시아</b>에서는 '이사할 때 판정'(구독형)을 검증한다. 싱가포르는 HDB 도면으로 자동 판정 데모를 만든다. 최종 순서는 한국(MVP 기준점) 리포트까지 같은 두 기준으로 본 뒤 정한다.</div>
+</article>
+
+<article class="card" style="--acc:var(--end);margin-top:14px">
+<h3>정리 — 이 리포트가 주는 인사이트와 돕는 의사결정 <span class="badge judge">판단</span></h3>
+<h4 style="margin-top:4px">인사이트</h4>
+<ol style="margin:0 0 6px;padding-left:18px;line-height:1.75">
+<li><b>HomeReady가 붙는 시점이 '구매'에서 '이사'로 바뀐다.</b> 인도·브라질에서 LG는 가전을 파는 회사라 HomeReady는 구매 순간의 반입 판정 도구였다. 동남아에서 LG는 가전을 빌려주고 관리하는 구독 회사다. 구독 가전은 LG 소유라 고객이 이사하면 LG가 철거·재설치를 해야 하는데, 지금은 그 과정이 <b>비싸고(유료), 예측할 수 없고(현장 판단), 거절될 수도 있다(접근 제한 지역)</b>.</li>
+<li><b>LG가 스스로 만든 공백.</b> 콘도·아파트는 빠른 배송에서 빼고, 통로 확인은 고객 몫으로 넘긴다. 인도와 같은 패턴이다.</li>
+<li><b>싱가포르는 데이터가 이미 준비된 나라.</b> 공공주택 도면이 표준화돼 있고, LG의 작업별 요금표도 공개돼 있다.</li>
+</ol>
+<h4>시사점</h4>
+<ol style="margin:0 0 6px;padding-left:18px;line-height:1.75">
+<li><b>HomeReady의 가치를 두 가지로 설명할 수 있다.</b> 판매형(인도·브라질)은 반품과 설치 실패를 줄이고, 구독형(동남아)은 이사 후에도 구독이 이어지게 한다. 구독이 LG의 핵심 성장 사업이라 후자가 LG 내부에 더 설득력 있을 수 있다.</li>
+<li><b>말레이시아는 인도와 첫 시장 자리를 다툴 만하다.</b> 구독 고객 30만 대와 재설치 조직이 이미 있어 새로 만들 것이 적다.</li>
+<li><b>싱가포르는 '보여 주는' 시장이다.</b> 매출보다 "주소만 넣으면 판정된다"는 데모를 실제 데이터로 만들 수 있다.</li>
+</ol>
+<h4>돕는 의사결정</h4>
+<div class="scroll"><table class="tbl"><thead><tr><th>결정</th><th>이 리포트가 주는 답</th></tr></thead><tbody>
+<tr><td>첫 출시 시장은 어디인가</td><td>인도(판매형)와 말레이시아(구독형)를 함께 후보로 두고 검증</td></tr>
+<tr><td>데모·MVP를 어디서 만드나</td><td>싱가포르 HDB 도면으로 자동 판정 데모</td></tr>
+<tr><td>HomeReady를 무엇으로 설득하나</td><td>판매 증대만이 아니라 <b>구독 유지율</b>이라는 지표로 설명</td></tr>
+<tr><td>다음 확장 순서</td><td>말레이시아 → 태국(LG 세탁기 1위, 구독 빠른 성장)</td></tr>
+<tr><td>멘토링에서 무엇을 물어야 하나</td><td>"이사 때문에 구독을 해지하는 비율이 얼마나 되나"</td></tr>
+</tbody></table></div>
+<div class="insight">→ <b>이 판단의 전제:</b> 이사가 실제로 구독 해지로 이어지는지는 확인되지 않았다. 맞다면 말레이시아의 우선순위가 크게 올라가고, 아니라면 싱가포르 데모와 신규 구독의 반입 판정 정도로 역할이 줄어든다. 그래서 이 리포트는 결론을 내리기보다, <b>멘토링에서 확인할 질문 하나로 의사결정을 좁혀 주는 문서</b>다.</div>
+</article>
+</section>
+
+<section id="src" class="sec s-src">
+<h2>출처와 기준</h2>
+<div class="callout"><b>기준</b><ul>
+<li><b>통화:</b> 법인 실적은 원화(LG전자 공시 인용 보도). RM = 말레이시아 링깃, S$ = 싱가포르 달러</li>
+<li><b>구독 수치:</b> LG 발표·보도 기준. 말레이시아 '누적 30만 대'는 설치 기준 누적 판매</li>
+<li><b>점유율:</b> 중국계·한국계 비중은 Euromonitor(판매량) 인용 보도. 태국 세탁기 34.9%는 LG 태국 발표</li>
+<li><b>주거:</b> 말레이시아 통계청(DOSM) 2020 센서스·2024 조사, 싱가포르 통계청(SingStat) 2025, 베트남 2019 센서스 인용 보도</li>
+<li><b>자료 성격:</b> 웹 검색으로 확인한 공개 자료. LG 내부 데이터 없음. 반입 실패 사례는 찾지 못해 배송·재설치 정책으로 대신함</li></ul></div>
+<div class="scroll"><table class="tbl links"><thead><tr><th>항목</th><th>출처</th></tr></thead><tbody id="links"></tbody></table></div>
+<p class="note">자료 기준일: 2026년 11월 24일</p>
+</section>
+</div>
+
+<script>{
+const L=[["말레이시아 구독 누적 30만·매장 130곳","헤럴드경제","https://www.heraldk.com/article/2026062516151380463"],
+["말레이시아 구독 시작 2019·대형 가전 확대","Korea Herald(헤럴드)","https://mbiz.heraldcorp.com/article/10788932"],
+["말레이시아 15개 제품군·60여 모델·최대 매장망","Bernama","https://bernama.com/en/general/news.php?id=2573188"],
+["LG Rent-Up → LG Subscribe(2025)","LG 말레이시아","https://www.lg.com/my/about-lg/press-and-media/lg-transforms-the-future-of-home-living-with-groundbreaking-subs"],
+["말레이시아 월 판매 1만 건(2025년 5월)·싱가포르 구독 매장","LG 보도자료","https://lg.co.kr/media/release/29250"],
+["태국 구독 3만 명·매출 10배·14개 제품군","머니투데이","https://www.mt.co.kr/industry/2026/03/08/2026030711364594202"],
+["구독 운영국(태국·말레이시아·베트남·싱가포르·인도)·집들이 캠페인","아이뉴스24","https://www.inews24.com/view/1970358"],
+["해외 구독 약 40% 성장·말레이시아 누적 30만","뉴스토마토","https://newstomato.com/ReadNews.aspx?no=1305010"],
+["구독 매출 2.5조(+29%)","LG 글로벌 뉴스룸","https://www.lg.com/global/newsroom/news/corporate/lg-electronics-releases-fourth-quarter-and-full-year-2025-financial-results/"],
+["말레이시아 구독 운영 고도화·T-NPS·2030 6조 목표","전자신문","https://m.etnews.com/20260724000065"],
+["베트남·인도네시아·태국 법인 실적 2025","딜사이트","https://dealsite.co.kr/articles/158694"],
+["태국 세탁기 34.9%·양문형 27.7%","LG 태국","https://www.lg.com/th/about-lg/press-media/a_life_that_s_truly_good_en/"],
+["동남아 중국계·한국계 점유율(Euromonitor)","KrASIA","https://kr-asia.com/chinese-appliance-brands-gain-ground-in-southeast-asia"],
+["인도네시아 공장·35년","LG 뉴스룸","https://www.lgnewsroom.com/2025/11/executive-corner-partnering-in-progress-35-years-of-growth-with-indonesia"],
+["인도네시아 시장 이원화","Qoo10 Indonesia","https://www.qoo10.co.id/en/gadget/84081/lg-bets-on-two-layer-strategy-two-tub-washers-and-double-door-fridges-still-sell/"],
+["코웨이 말레이시아 2025 매출","뉴스1","https://www.news1.kr/industry/sb-founded/6065177"],
+["코웨이 말레이시아 계정 339만","파이낸셜뉴스","https://www.fnnews.com/news/202508260603267898"],
+["코웨이 18년 1위·쿠쿠 상장","뉴데일리","https://biz.newdaily.co.kr/site/data/html/2025/06/26/2025062600180.html"],
+["말레이시아 가전 채널(오프라인 우세)","Euromonitor","https://www.giiresearch.com/report/eo1169008-consumer-appliances-malaysia.html"],
+["말레이시아 주거 형태(단독 73.1%)","말레이시아 통계청(DOSM)","https://www.dosm.gov.my/uploads/release-content/file_20260423112655.pdf"],
+["고층 주거 상위 주","말레이시아 통계청(DOSM)","https://www.dosm.gov.my/uploads/release-content/file_20260423102527.pdf"],
+["말레이시아 세입 19.7%(2024)","말레이시아 통계청(DOSM)","https://www.dosm.gov.my/portal-main/release-content/basic-amenities-survey-report-malaysia-2024"],
+["콘도 규칙(Strata Management Act 2013, JMB·MC)","SAYS","https://says.com/my/lifestyle/home-and-living/condo-renovation-malaysia"],
+["이사 시 엘리베이터 예약·보증금","SPEEDHOME","https://speedhome.com/blog/move-in-move-out-checklist-malaysia"],
+["콘도 이사 보증금 예시(RM300)","단지 하우스 룰","https://groups.google.com/group/sinaranukay/attach/73e17dba7592930c/HOUSE%20RULES%20SUK%20EDITTED%20BY%20OM%20ON%205%20JUNE%20%281%29.pdf?part=0.1"],
+["LG 말레이시아 익일 배송 제외 대상","LG 말레이시아 약관","https://www.lg.com/my/lg-online-brand-store-delivery-and-basic-installation/terms/"],
+["LG 구독 설치·재설치 요금","LG 말레이시아","https://www.lg.com/my/lg-subscribe/installation-and-reinstallation"],
+["LG 구독 이전 거절 조항","LG 말레이시아 약관","https://www.lg.com/my/terms-and-conditions-of-lg-subscribe"],
+["삼성 말레이시아 층수 요금","Samsung 말레이시아","https://www.samsung.com/my/shop-faq/delivery-and-installations/what-is-the-service-scope-included-for-installation-services-in-east-malaysia"],
+["삼성 말레이시아 '들어가는지 고객 확인'","Samsung 말레이시아","https://images.samsung.com/is/content/samsung/assets/my/tnc/2-SFS-TnC-CE-products-2025.pdf"],
+["싱가포르 가구·HDB 77.2%","싱가포르 통계청(SingStat)","https://www.singstat.gov.sg/find-data/explore-data-themes/households/resident-households/latest-news-data"],
+["싱가포르 자가 91.2%","싱가포르 통계청(SingStat)","https://www.singstat.gov.sg/files/29bce4c5-9d5d-4833-acb9-3ba8742f5adb.pdf"],
+["HDB 재판매 매물에 원래 도면 포함","HDB","https://www.hdb.gov.sg/cs/infoweb/residential/buying-a-flat/finding-a-flat"],
+["HDB 도면 구매(약 5~6달러)","PropertyGuru","https://www.propertyguru.com.sg/property-investment-questions/how-to-download-my-hdb-floor-plan-469123"],
+["HDB 도면 즉시 다운로드","Qanvast","https://qanvast.com/sg/articles/how-do-i-download-my-hdb-floor-plan-for-both-bto-and-resale-flats-3635"],
+["HDB 엘리베이터 약 0.8m·화물 엘리베이터 예약","Megafurniture","https://megafurniture.sg/blogs/articles/will-furniture-fit-lift-resale-hdb-delivery-checklist"],
+["HDB 현관문 약 0.9m","Megafurniture","https://megafurniture.sg/apps/aeo/ai/md/default/articles/742922453107.md"],
+["콘도 엘리베이터 예약 보증금","Megafurniture","https://megafurniture.sg/blogs/articles/will-it-fit-the-lift-a-delivery-day-checklist-for-shoebox-unit-homes"],
+["LG 싱가포르 설치 추가 요금표","LG 싱가포르","https://www.lg.com/sg/support/additional-installation-coverage"],
+["베트남 아파트 거주 2.2%(2019 센서스)","VnExpress","https://e.vnexpress.net/news/perspectives/the-housing-paradox-in-vietnam-4565703.html"],
+["호찌민 단독 86.1%·아파트 6.9%","VietNamNet","https://vietnamnet.vn/en/nearly-34-of-hcmc-households-unable-to-afford-housing-improvements-2355893.html"],
+["베트남 주택 공급 2배(아파트 중심)","The Investor","https://theinvestor.vn/vietnams-housing-supply-doubles-in-2024-dominated-by-high-end-apartments-report-d13963.html"]];
+const tb=document.getElementById('links');
+L.forEach(([k,n,u])=>{const tr=tb.insertRow();tr.insertCell().textContent=k;const td=tr.insertCell();const a=document.createElement('a');a.href=u;a.textContent=n;a.target='_blank';a.rel='noopener';td.append(a);});
+}</script>
+
+</body></html>
