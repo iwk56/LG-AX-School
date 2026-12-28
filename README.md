@@ -35,7 +35,7 @@ LG전자가 운영하는 <strong>AI 엔지니어 양성 과정(1기)</strong>에
 
 세 번의 프로젝트를 거치며 <strong>아이디어를 만드는 것보다 문제를 근거로 정의하고, 해결책이 고객과 회사에 어떤 가치를 만드는지 검증하는 과정이 더 중요하다</strong>는 것을 배웠습니다.
 
-### <img src="assets/bar.svg" height="20" align="absmiddle" alt="">&nbsp; 1. 아이디어보다 먼저, 해결해야 할 문제를 증명해야 합니다
+### <img src="assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 1. 아이디어보다 먼저, 해결해야 할 문제를 증명해야 합니다
 
 <strong>1차 LIV:ON</strong>에서는 새로운 아이디어를 만드는 데 집중했지만, 멘토링을 통해 <strong>“왜 이 문제를 LG가 해결해야 하는가?”</strong>, <strong>“실제로 고객에게 중요한 문제인가?”</strong>를 충분한 근거로 설명하는 것이 더 중요하다는 것을 배웠습니다.
 
@@ -45,7 +45,7 @@ LG전자가 운영하는 <strong>AI 엔지니어 양성 과정(1기)</strong>에
 - <strong>2차:</strong> 커뮤니티 글 4,616개를 직접 수집·분석해 고객의 실제 언어에서 이탈 원인을 검증
 - <strong>3차:</strong> 공개 VOC 879건을 수집하고 국가 근거가 확인되는 544건을 분석해 반입·급배수·전력·공간 문제를 구체화
 
-### <img src="assets/bar.svg" height="20" align="absmiddle" alt="">&nbsp; 2. 좋은 기획은 고객 가치와 회사의 가치를 함께 설명해야 합니다
+### <img src="assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 2. 좋은 기획은 고객 가치와 회사의 가치를 함께 설명해야 합니다
 
 고객에게 유용한 서비스라고 해서 반드시 회사가 해야 할 사업이 되는 것은 아니었습니다.
 
@@ -55,7 +55,7 @@ LG전자가 운영하는 <strong>AI 엔지니어 양성 과정(1기)</strong>에
 
 이를 통해 사업성은 새로운 매출을 만드는 것만이 아니라 <strong>기존 과정의 비용과 비효율을 줄이는 것에서도 만들어질 수 있다</strong>는 것을 배웠습니다.
 
-### <img src="assets/bar.svg" height="20" align="absmiddle" alt="">&nbsp; 3. 데이터가 많다는 것보다, 그 데이터가 무엇을 증명하는지가 중요합니다
+### <img src="assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 3. 데이터가 많다는 것보다, 그 데이터가 무엇을 증명하는지가 중요합니다
 
 2차에서는 커뮤니티 데이터를 대량으로 수집했지만, 분석해보니 상당수가 계약 전후의 비교·상담에 집중되어 있었고 실제로 알고 싶었던 <strong>해지 직전 고객의 경험을 충분히 보여주지 못했습니다.</strong>
 
@@ -65,7 +65,7 @@ LG전자가 운영하는 <strong>AI 엔지니어 양성 과정(1기)</strong>에
 
 <strong>리서치는 정답을 찾는 과정이 아니라, 의사결정에 필요한 가설을 세우고 그 가설을 지지하거나 반박할 근거를 만드는 과정</strong>이라는 관점을 갖게 되었습니다.
 
-### <img src="assets/bar.svg" height="20" align="absmiddle" alt="">&nbsp; 4. AI를 사용하는 것보다, 어디까지 맡길지를 결정하는 것이 중요합니다
+### <img src="assets/bar-rose.svg" height="20" align="absmiddle" alt="">&nbsp; 4. AI를 사용하는 것보다, 어디까지 맡길지를 결정하는 것이 중요합니다
 
 프로젝트를 진행하며 생성형 AI를 리서치 정리, 초안 작성, 반복 작업 등에 적극적으로 활용했습니다. 동시에 <strong>AI가 생성한 결과를 그대로 의사결정으로 사용하는 것과 업무를 보조하도록 사용하는 것은 다르다</strong>는 점도 배웠습니다.
 
